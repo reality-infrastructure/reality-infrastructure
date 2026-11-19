@@ -1,5 +1,5 @@
 {
- "last_fill_poll_ms": 1795068357213,
+ "last_fill_poll_ms": 1795071957455,
  "tape_offsets": {
   "2026-10-30": 2240081,
   "2026-10-31": 2304049,
@@ -21,7 +21,7 @@
   "2026-11-16": 2285662,
   "2026-11-17": 2284619,
   "2026-11-18": 2275190,
-  "2026-11-19": 584495
+  "2026-11-19": 681520
  },
  "open": {
   "F4:HYPE": {
@@ -41,40 +41,6 @@
    "entry_spread_source": "l2Book:fcba769a6a361ffc541cffd40e8090703542f45ebbf094b6ff9f72606d09cc98",
    "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
   },
-  "F4:SOL": {
-   "family": "F4",
-   "coin": "SOL",
-   "direction": -1,
-   "entry_ms": 1795063267006,
-   "entry_px": 74.8175,
-   "signal_ms": 1795063251786,
-   "signal": {
-    "leader": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
-    "leader_px": 74.812,
-    "leader_sz": 169.53,
-    "leader_notional": 12682.878359999999
-   },
-   "entry_spread_bps": 0.06687039848102384,
-   "entry_spread_source": "l2Book:d23e2bb1f89519e4df9928db3fcb4977d2fcbf7c1522fa748a278b7ea74d58d5",
-   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
-  },
-  "F4:ETH": {
-   "family": "F4",
-   "coin": "ETH",
-   "direction": -1,
-   "entry_ms": 1795063811273,
-   "entry_px": 1800.75,
-   "signal_ms": 1795063794409,
-   "signal": {
-    "leader": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
-    "leader_px": 1801.2,
-    "leader_sz": 9.111,
-    "leader_notional": 16410.733200000002
-   },
-   "entry_spread_bps": 0.2777392028882351,
-   "entry_spread_source": "l2Book:9f1a84baa2844ce3a8376b8bd125228a062bd342badc6dc9dad6352ab36e163d",
-   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
-  },
   "F4:BTC": {
    "family": "F4",
    "coin": "BTC",
@@ -90,6 +56,89 @@
    },
    "entry_spread_bps": 0.0788264320792048,
    "entry_spread_source": "l2Book:d0e26afdd43160a17e30e2384a235462e7cab4b34fb42888fbcd7ff56740c3fa",
+   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
+  },
+  "F4:ZEC": {
+   "family": "F4",
+   "coin": "ZEC",
+   "direction": -1,
+   "entry_ms": 1795070029474,
+   "entry_px": 946.045,
+   "signal_ms": 1795070006642,
+   "signal": {
+    "leader": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+    "leader_px": 946.21,
+    "leader_sz": 11.09,
+    "leader_notional": 10493.4689
+   },
+   "entry_spread_bps": 0.05288962464228581,
+   "entry_spread_source": "l2Book:45c2307982209a463e5ccef7dd411bfe805beeb20479f02a65fe4191f08a6372",
+   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
+  },
+  "F4:ETH": {
+   "family": "F4",
+   "coin": "ETH",
+   "direction": -1,
+   "entry_ms": 1795070708326,
+   "entry_px": 1804.75,
+   "signal_ms": 1795070682209,
+   "signal": {
+    "leader": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+    "leader_px": 1804.2,
+    "leader_sz": 6.2784,
+    "leader_notional": 11327.489280000002
+   },
+   "entry_spread_bps": 0.2770159838220146,
+   "entry_spread_source": "l2Book:3b5cb63bc208ca12f3265337eb4b90ddc4b07eaaf088f8b0c4951cb1b6594207",
+   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
+  },
+  "F4:SOL": {
+   "family": "F4",
+   "coin": "SOL",
+   "direction": -1,
+   "entry_ms": 1795071174286,
+   "entry_px": 75.0755,
+   "signal_ms": 1795071126741,
+   "signal": {
+    "leader": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+    "leader_px": 75.031,
+    "leader_sz": 175.29,
+    "leader_notional": 13152.18399
+   },
+   "entry_spread_bps": 0.06658809271757825,
+   "entry_spread_source": "l2Book:80faa0c9acd470dddfd74485081bf50845e4c5266c77b6fb5e9e1d904bf11624",
+   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
+  },
+  "F7:BTC": {
+   "family": "F7",
+   "coin": "BTC",
+   "direction": -1,
+   "entry_ms": 1795071248153,
+   "entry_px": 63589.5,
+   "signal_ms": 1795071234350,
+   "signal": {
+    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+    "leader_px": 63577.0,
+    "leader_sz": 0.5,
+    "leader_notional": 31788.5
+   },
+   "entry_spread_bps": 0.07860337522893233,
+   "entry_spread_source": "l2Book:826b7e8a18e3885da12e7fee3ebe7bc61f89046fc0002112f2da96f4717149e7",
+   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
+  },
+  "C1:ZEC": {
+   "family": "C1",
+   "coin": "ZEC",
+   "direction": -1,
+   "entry_ms": 1795071646739,
+   "entry_px": 941.675,
+   "signal_ms": 1795071600000,
+   "signal": {
+    "minute": 420,
+    "long_share": 0.26893576222435284
+   },
+   "entry_spread_bps": 0.3180897649313744,
+   "entry_spread_source": "l2Book:839ac618c7d6af17506c2893a42c429a7512145465eacd97e56d493a000a51fe",
    "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
   }
  },
@@ -678,6 +727,11 @@
    "minute": 301,
    "direction": -1,
    "long_share": 0.14357682619647355
+  },
+  "2026-11-19:ZEC": {
+   "minute": 420,
+   "direction": -1,
+   "long_share": 0.26893576222435284
   }
  },
  "void_days": [
@@ -175651,35 +175705,269 @@
    1,
    1,
    1,
-   1
+   1,
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   1,
+   -1,
+   -1,
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   1,
+   1,
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
   ]
  },
  "seed": "37ee0a556814e53273db164e3b074bac29bc42ad",
  "keep_closes": [
-  {
-   "ms": 1794379436852,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.57,
-   "sz": 100.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794379499449,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "ETH",
-   "px": 2056.0,
-   "sz": 20.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794380621634,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "ETH",
-   "px": 2051.6,
-   "sz": 20.0,
-   "dir": "Close Short"
-  },
   {
    "ms": 1794380766050,
    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
@@ -469310,6 +469598,1598 @@
    "coin": "BTC",
    "px": 63408.0,
    "sz": 0.04187,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068406937,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63457.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068407069,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63457.0,
+   "sz": 0.38385,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068428054,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63452.0,
+   "sz": 0.38385,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068428054,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63452.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068448122,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63453.0,
+   "sz": 0.38385,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068479002,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63436.0,
+   "sz": 0.38385,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068479002,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63436.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068483004,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63432.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068483004,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63432.0,
+   "sz": 0.38385,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068488034,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63436.0,
+   "sz": 0.38385,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068488034,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63436.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068497020,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63435.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068497020,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63435.0,
+   "sz": 0.38385,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068509027,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63440.0,
+   "sz": 0.38385,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068509027,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63440.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068513034,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63430.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068513034,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63430.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068513780,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63430.0,
+   "sz": 0.00988,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068515004,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63430.0,
+   "sz": 0.04765,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068518064,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63430.0,
+   "sz": 0.15011,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068518064,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63430.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068518064,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63430.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068527044,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63430.0,
+   "sz": 0.00988,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068569061,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63433.0,
+   "sz": 0.00988,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068569061,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63433.0,
+   "sz": 0.04765,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068569061,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63433.0,
+   "sz": 0.07964,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068569535,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63433.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068569880,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63433.0,
+   "sz": 0.00659,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068570079,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63433.0,
+   "sz": 0.00394,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068578017,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63429.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068578017,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63429.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068578017,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63429.0,
+   "sz": 0.07964,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068578017,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63429.0,
+   "sz": 0.05233,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068578017,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63429.0,
+   "sz": 0.04765,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068578017,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63429.0,
+   "sz": 0.00659,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068578017,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63429.0,
+   "sz": 0.00394,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068578017,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63429.0,
+   "sz": 0.00988,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068578017,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63429.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068603032,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.04765,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068603032,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.07964,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068603032,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.05233,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068603032,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00659,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068603032,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00394,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068603032,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068603032,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00988,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068603032,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068603032,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068608021,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00394,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068608021,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.05233,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068608021,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068608021,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068608021,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068608021,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00988,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068608021,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068608446,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068609937,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 1e-05,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068610551,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.01155,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068610884,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.0216,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068610884,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00804,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068612082,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.03818,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068612845,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 1e-05,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068614729,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00139,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068615135,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 3e-05,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068615135,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00659,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00394,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00988,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.05233,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.01156,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.0216,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.00804,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068617038,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63421.0,
+   "sz": 0.03818,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.02538,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.03818,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.0216,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.05233,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.00662,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.11615,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.00804,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068706967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63407.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068723029,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63352.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068723029,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63352.0,
+   "sz": 0.00662,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068755451,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "HYPE",
+   "px": 67.854,
+   "sz": 100.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795068927980,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "NEAR",
+   "px": 3.3989,
+   "sz": 1000.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069141410,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63475.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069141410,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63475.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069141410,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63475.0,
+   "sz": 0.03818,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069141410,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63475.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069141410,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63475.0,
+   "sz": 0.13775,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069141410,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63475.0,
+   "sz": 0.00804,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069141410,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63475.0,
+   "sz": 0.08433,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069141410,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63475.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069141410,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63475.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069151699,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63479.0,
+   "sz": 0.08433,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069151699,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63479.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069156146,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069156146,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.08433,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069156146,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.03818,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069156146,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069156146,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.00804,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069156146,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069156146,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069156146,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069156146,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.13775,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069161849,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63464.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069161849,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63464.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069161849,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63464.0,
+   "sz": 0.08433,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069161849,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63464.0,
+   "sz": 0.13775,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069161849,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63464.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069161849,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63464.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069161849,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63464.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069161849,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63464.0,
+   "sz": 0.03818,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069161849,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63464.0,
+   "sz": 0.00804,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069266066,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63501.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069266066,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63501.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069370629,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63493.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069370629,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63493.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069370629,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63493.0,
+   "sz": 0.08433,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069370629,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63493.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069370629,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63493.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069370629,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63493.0,
+   "sz": 0.00804,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069370629,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63493.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069370629,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63493.0,
+   "sz": 0.03818,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069370629,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63493.0,
+   "sz": 0.13775,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069630943,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63517.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069630943,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63517.0,
+   "sz": 0.00804,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069630943,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63517.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069630943,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63517.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069630943,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63517.0,
+   "sz": 0.03818,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069630943,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63517.0,
+   "sz": 0.13775,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069630943,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63517.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069630943,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63517.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069630943,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63517.0,
+   "sz": 0.08433,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069894812,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63559.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069894812,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63559.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069894812,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63559.0,
+   "sz": 0.13775,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069894812,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63559.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069905132,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63550.0,
+   "sz": 0.5,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069908967,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63550.0,
+   "sz": 0.5,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069909784,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63550.0,
+   "sz": 0.5,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069910399,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63550.0,
+   "sz": 0.5,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069911095,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63550.0,
+   "sz": 0.5,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069966912,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63593.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069966912,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63593.0,
+   "sz": 0.04622,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069966912,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63593.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069966912,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63593.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069966912,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63593.0,
+   "sz": 0.13775,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069966912,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63593.0,
+   "sz": 0.08433,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069966912,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63593.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795069966912,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63593.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070418044,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63531.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070418044,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63531.0,
+   "sz": 0.04622,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070418044,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63531.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070418044,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63531.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070418044,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63531.0,
+   "sz": 0.08433,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070418044,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63531.0,
+   "sz": 0.13775,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070418044,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63531.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070418044,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63531.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070597579,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070597579,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070597579,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.13775,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070597579,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.04622,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070597579,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070597579,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070597579,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070597579,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.04502,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070598256,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.01607,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070599010,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.0002,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070601997,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63511.0,
+   "sz": 0.02304,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.04611,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.13775,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.00761,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.04502,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.0002,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.04622,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.01607,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070669232,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63507.0,
+   "sz": 0.02304,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070931576,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.01607,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070931576,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.04502,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070931576,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.00037,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070931576,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.02304,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070931576,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.17621,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070931576,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.14556,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070931576,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.09233,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795070931576,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 63481.0,
+   "sz": 0.0014,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795071649581,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "ZEC",
+   "px": 941.98,
+   "sz": 10.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795071657172,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "ZEC",
+   "px": 942.31,
+   "sz": 10.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1795071657373,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "ZEC",
+   "px": 942.31,
+   "sz": 10.0,
    "dir": "Close Short"
   }
  ]
