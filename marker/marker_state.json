@@ -1,5 +1,5 @@
 {
- "last_fill_poll_ms": 1795309563688,
+ "last_fill_poll_ms": 1795313179255,
  "tape_offsets": {
   "2026-10-30": 2240081,
   "2026-10-31": 2304049,
@@ -24,7 +24,7 @@
   "2026-11-19": 2286722,
   "2026-11-20": 2259601,
   "2026-11-21": 2266452,
-  "2026-11-22": 106774
+  "2026-11-22": 204363
  },
  "open": {
   "F7:BTC": {
@@ -59,40 +59,6 @@
    },
    "entry_spread_bps": 1.4896469536719799,
    "entry_spread_source": "l2Book:c06611fe9f42f1afe2d467b90d116865885123b3b5eb8fcad872e7a081fd2aca",
-   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
-  },
-  "F4:HYPE": {
-   "family": "F4",
-   "coin": "HYPE",
-   "direction": -1,
-   "entry_ms": 1795293529357,
-   "entry_px": 61.6705,
-   "signal_ms": 1795293445090,
-   "signal": {
-    "leader": "0x023a3d058020fb76cca98f01b3c48c8938a22355",
-    "leader_px": 61.684,
-    "leader_sz": 264.19,
-    "leader_notional": 16296.29596
-   },
-   "entry_spread_bps": 0.08107472657529567,
-   "entry_spread_source": "l2Book:1cf0dcf22d2c5cb990da9764601f106574aec2675db195a2075f41a0e7998d51",
-   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
-  },
-  "F6:HYPE": {
-   "family": "F6",
-   "coin": "HYPE",
-   "direction": -1,
-   "entry_ms": 1795294817505,
-   "entry_px": 61.7445,
-   "signal_ms": 1795294805202,
-   "signal": {
-    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-    "leader_px": 61.724,
-    "leader_sz": 199.59,
-    "leader_notional": 12319.49316
-   },
-   "entry_spread_bps": 0.08107078290036153,
-   "entry_spread_source": "l2Book:6f63a10bd72e94e4f4c07e9a2a536f85b61abaa0517d3ffc5f098ffd22261cb3",
    "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
   },
   "F4:ZEC": {
@@ -178,6 +144,23 @@
    },
    "entry_spread_bps": 0.08302269010120465,
    "entry_spread_source": "l2Book:1554a62a0694c49191c8d8fa289b4fcad92136c5ebce0dd196f7598a43d9961b",
+   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
+  },
+  "F6:ETH": {
+   "family": "F6",
+   "coin": "ETH",
+   "direction": -1,
+   "entry_ms": 1795310358720,
+   "entry_px": 1686.25,
+   "signal_ms": 1795310358712,
+   "signal": {
+    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+    "leader_px": 1686.3,
+    "leader_sz": 20.0,
+    "leader_notional": 33726.0
+   },
+   "entry_spread_bps": 0.29623485499344265,
+   "entry_spread_source": "l2Book:bbea5c956b302de736cc97ecc99345b9ae13de4ef5cc3d81f891d3ee851eb639",
    "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
   }
  },
@@ -200200,539 +200183,92 @@
    1,
    1,
    1,
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   1,
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
    1
   ]
  },
  "seed": "37ee0a556814e53273db164e3b074bac29bc42ad",
  "keep_closes": [
-  {
-   "ms": 1794618845224,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.251,
-   "sz": 92.76,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794619034720,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.285,
-   "sz": 7.24,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794619034720,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.285,
-   "sz": 92.76,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794619136126,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.289,
-   "sz": 92.76,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794619136126,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.289,
-   "sz": 7.24,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794619421646,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "SOL",
-   "px": 77.371,
-   "sz": 100.0,
-   "dir": "Close Long"
-  },
-  {
-   "ms": 1794619886181,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "NEAR",
-   "px": 3.4205,
-   "sz": 281.4,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794619995195,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "NEAR",
-   "px": 3.4175,
-   "sz": 281.4,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794619995195,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "NEAR",
-   "px": 3.4175,
-   "sz": 138.6,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794620623849,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "SOL",
-   "px": 77.443,
-   "sz": 100.0,
-   "dir": "Close Long"
-  },
-  {
-   "ms": 1794620678707,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.389,
-   "sz": 100.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794620679179,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.385,
-   "sz": 100.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621278527,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.188,
-   "sz": 100.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 4.93,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 10.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 10.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 10.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 10.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 10.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 10.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 10.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 10.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 10.0,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621346329,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.139,
-   "sz": 5.07,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 4.54,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 5.46,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 4.54,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 5.46,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 4.54,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 5.46,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 4.54,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 4.93,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621347717,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.126,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621385743,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.14,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621385743,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.14,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621385743,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.14,
-   "sz": 10.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621385743,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.14,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621385743,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.14,
-   "sz": 44.93,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621385743,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.14,
-   "sz": 15.07,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621385743,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.14,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621385743,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.14,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621433730,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.163,
-   "sz": 10.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621433730,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.163,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621433730,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.163,
-   "sz": 44.93,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621433730,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.163,
-   "sz": 15.07,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621433730,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.163,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621433730,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.163,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621433730,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.163,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621433730,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.163,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621448672,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.158,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621448672,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.158,
-   "sz": 9.47,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621448672,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.158,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621448672,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.158,
-   "sz": 0.53,
-   "dir": "Close Short"
-  },
-  {
-   "ms": 1794621448672,
-   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-   "coin": "HYPE",
-   "px": 71.158,
-   "sz": 5.57,
-   "dir": "Close Short"
-  },
   {
    "ms": 1794622000320,
    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
@@ -530508,6 +530044,14 @@
    "px": 60119.0,
    "sz": 0.5,
    "dir": "Close Short"
+  },
+  {
+   "ms": 1795310729207,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "NEAR",
+   "px": 2.9037,
+   "sz": 1000.0,
+   "dir": "Close Long"
   }
  ]
 }
