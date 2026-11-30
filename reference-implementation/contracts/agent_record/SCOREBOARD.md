@@ -2229,3 +2229,16 @@ the go (a hand-off), then search (P12).
 | Live leg | Day 38 (2026-11-28): no live leg — the standing go released by the operator's word (A42 R178); flat. |
 
 **Income row (R81), 2026-11-29 after A17.31:** 0 USD a day against 165. Nothing on the chain.
+
+### A17.32 — Day 39 (2026-11-29): the channel is back (`951c36bc`, 227 commits after `b5e92733`), health holds; 75 episodes, sum −1 731.7 bps (funding excluded); F4:HYPE beat both controls (+19.58 on 15, run 0 → 1); no CANDIDATE (the copy line RETIRED BY WORD, A42); arena graded: cohort 2 unchanged, cohort 3 over its complete window FULL 51 / NONE 18; screen REFUSED (S91) for both; feed cohort 3 KEEP 46 / DROP 24; book run (0 replay episodes); call board CB 0.4365 on 126; L1 registered 132 for 11-30; L2 favorite unchanged at 20.05; maker back (L4M −104.801 on 203 filled); HALT maker legs 0 of 24 h, taker legs 24 of 24 h; L4M and L5M stay RETIRED, the thesis CLOSED (R190); door OPEN 0 of 20; R152 missed, 18 days late; R72 names the hand; no live leg (A42 R178)
+
+| gate | evidence |
+|---|---|
+| Preflight | Python 3.11.18; HEAD `c9b93af`; `marker.py`, `families.json` hold; `forward.py` = `b33b9282…`, not POO_DAILY's pin `6fd373b8…` (as A17.12–A17.31); 39 passed (23 + 6 + 10). |
+| Channel | `951c36b` (00:15:32Z on 11-30); 227 commits since `b5e9273`, dated hourly from 11-18 09:13Z, pushed after A17.31's read (F8 closes, cause unseen); 666 files, 0 sha mismatches; **health HOLDS: manifest 33 min old, tape and marker active, mtime 1 s**; 15 803 tape rows in 24 h, 0 null, longest gap 11 s. |
+| Reading | 75 episodes, sum −1 731.7 bps; F4:HYPE +19.58 net on 15 (run 1), every other run 0; 27 pass-line days, 11-19 … 11-28 now read from the channel's marks; **F11: the channel's `marks_2026-11-18` is now the whole day (134 rows, `b555dc80…`), not A17.21's 17-row pin**; ledger 17 days (`9278c61d…`), 5 ALIVE / 1 RETIRED, all RETIRED BY WORD (A42). |
+| Arena / feed | cohort 2 FULL 28 / PARTIAL 1 / NONE 40 / REFUSED 0; **cohort 3 complete: FULL 51 / PARTIAL 0 / NONE 18 / REFUSED 0**; both runs OK, `--verify` OK; screen REFUSED S91 for both; feed: cohort 3 OPEN 70 → **KEEP 46 / DROP 24 / UNDECIDED 0**; AI board 15 rows, not graded 0 (cohorts 2–3 from page files not on the branch, **F12**); door `OPEN 0 of 20`, 0 rows. |
+| Calls / L2 / book | board 11-29: CB 126 resolved, loss rate 0.4365; L1 0 (no register); 11-30 registered 292: CB 132, **L1 132 (first since 11-17)**, CM 2, L2 2. Book `verify OK`: F6 / F7 replay 0 episodes over 11-16 … 11-29; copier row ALIVE on 0 pairs past its kill date (F10); `STARLINK: not ready (0 of 7 pairs)`. L2 favorite 20.05 USDC (date 2027-06-26 as printed); fill skipped (no register); **maker back: L4M −104.801 on 203 filled (hit 0.291 vs p 0.583), CMM −96.719**; L5M −12.224 on 54; shots L4M RETIRED (1318), L5M RETIRED (395); Thesis: CLOSED (R190). HALT: maker legs 0 of 24 h; L2F, L3T, CMF 24 of 24 h (A43.1). |
+| Live leg | Day 39 (2026-11-29): no live leg — the standing go released by the operator's word (A42 R178); flat. |
+
+**Income row (R81), 2026-11-30 after A17.32:** 0 USD a day against 165. Nothing on the chain.
