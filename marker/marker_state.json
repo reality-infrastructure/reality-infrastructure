@@ -1,5 +1,5 @@
 {
- "last_fill_poll_ms": 1796011554090,
+ "last_fill_poll_ms": 1796015157551,
  "tape_offsets": {
   "2026-10-30": 2240081,
   "2026-10-31": 2304049,
@@ -32,7 +32,7 @@
   "2026-11-27": 2307050,
   "2026-11-28": 2293364,
   "2026-11-29": 2296666,
-  "2026-11-30": 390705
+  "2026-11-30": 486559
  },
  "open": {
   "F7:BTC": {
@@ -120,57 +120,6 @@
    "entry_spread_source": "l2Book:d52bb58d9457f85a7699f39c42f732f5693b994afb53881736cd4ac5bc8b6820",
    "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
   },
-  "F7:HYPE": {
-   "family": "F7",
-   "coin": "HYPE",
-   "direction": -1,
-   "entry_ms": 1796010371753,
-   "entry_px": 67.583,
-   "signal_ms": 1796010361252,
-   "signal": {
-    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-    "leader_px": 67.542,
-    "leader_sz": 191.83,
-    "leader_notional": 12956.581860000002
-   },
-   "entry_spread_bps": 0.5177782873366811,
-   "entry_spread_source": "l2Book:9e4ee7d6b62709c7f743b7166f6d076ca0f56499bfe12d382fa8af147b6e1fe6",
-   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
-  },
-  "F4:ETH": {
-   "family": "F4",
-   "coin": "ETH",
-   "direction": -1,
-   "entry_ms": 1796010563439,
-   "entry_px": 1673.95,
-   "signal_ms": 1796010564159,
-   "signal": {
-    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-    "leader_px": 1673.4,
-    "leader_sz": 9.9125,
-    "leader_notional": 16587.5775
-   },
-   "entry_spread_bps": 0.29839166890501123,
-   "entry_spread_source": "l2Book:0e7ad9f0a6b6a614f3b31a65657025ac435d89c270717ca21a29052d2e4dc323",
-   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
-  },
-  "F6:ETH": {
-   "family": "F6",
-   "coin": "ETH",
-   "direction": -1,
-   "entry_ms": 1796010563439,
-   "entry_px": 1673.95,
-   "signal_ms": 1796010564159,
-   "signal": {
-    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-    "leader_px": 1673.4,
-    "leader_sz": 9.9125,
-    "leader_notional": 16587.5775
-   },
-   "entry_spread_bps": 0.29839166890501123,
-   "entry_spread_source": "l2Book:0e7ad9f0a6b6a614f3b31a65657025ac435d89c270717ca21a29052d2e4dc323",
-   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
-  },
   "F4:BTC": {
    "family": "F4",
    "coin": "BTC",
@@ -205,21 +154,55 @@
    "entry_spread_source": "l2Book:98d7c0ba7d59595bae17e138858b1351314609554e555bd880568b21952589ad",
    "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
   },
+  "F4:ETH": {
+   "family": "F4",
+   "coin": "ETH",
+   "direction": -1,
+   "entry_ms": 1796013586671,
+   "entry_px": 1678.45,
+   "signal_ms": 1796013534007,
+   "signal": {
+    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+    "leader_px": 1680.0,
+    "leader_sz": 8.396,
+    "leader_notional": 14105.28
+   },
+   "entry_spread_bps": 0.2980537092781409,
+   "entry_spread_source": "l2Book:2144c9583971b90c459fa7ef6e4a237d988d62140169e9dbdd71e9d894c4b98f",
+   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
+  },
+  "F6:ETH": {
+   "family": "F6",
+   "coin": "ETH",
+   "direction": -1,
+   "entry_ms": 1796013586671,
+   "entry_px": 1678.45,
+   "signal_ms": 1796013534007,
+   "signal": {
+    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+    "leader_px": 1680.0,
+    "leader_sz": 8.396,
+    "leader_notional": 14105.28
+   },
+   "entry_spread_bps": 0.2980537092781409,
+   "entry_spread_source": "l2Book:080817c803ba28e99072c1dbc6cd64d9bca31f6aaa43e3dec74b49f44f4ea345",
+   "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
+  },
   "F4:HYPE": {
    "family": "F4",
    "coin": "HYPE",
    "direction": -1,
-   "entry_ms": 1796011439795,
-   "entry_px": 67.2775,
-   "signal_ms": 1796011441665,
+   "entry_ms": 1796015053660,
+   "entry_px": 67.488,
+   "signal_ms": 1796014982980,
    "signal": {
     "leader": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
-    "leader_px": 67.277,
-    "leader_sz": 266.79,
-    "leader_notional": 17948.830830000003
+    "leader_px": 67.472,
+    "leader_sz": 152.53,
+    "leader_notional": 10291.504159999999
    },
-   "entry_spread_bps": 0.07425393360248712,
-   "entry_spread_source": "l2Book:f920e60d6e9aab78c2e2a1eb08f7c2a6b4aeaa66611bb743435aec9674bc1237",
+   "entry_spread_bps": 0.07411634784319758,
+   "entry_spread_source": "l2Book:fe27d9692b7487a92f7e92cf12158a44a9cdcb7f7d5c55c8c3652d7cf85b210c",
    "seed": "37ee0a556814e53273db164e3b074bac29bc42ad"
   }
  },
@@ -1123,6 +1106,11 @@
    "minute": 1336,
    "direction": -1,
    "long_share": 0.20866607512570245
+  },
+  "2026-11-30:ZEC": {
+   "minute": 294,
+   "direction": -1,
+   "long_share": 0.10231923601637108
   }
  },
  "void_days": [
@@ -249779,6 +249767,124 @@
    -1,
    -1,
    1,
+   -1,
+   -1,
+   1,
+   1,
+   -1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
    -1,
    -1
   ]
@@ -698198,6 +698304,118 @@
    "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
    "coin": "ZEC",
    "px": 771.68,
+   "sz": 10.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012388760,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 60292.0,
+   "sz": 0.5,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012394563,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 60266.0,
+   "sz": 0.5,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012425163,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "HYPE",
+   "px": 66.7,
+   "sz": 100.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012493372,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "ZEC",
+   "px": 765.79,
+   "sz": 10.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012501029,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "ZEC",
+   "px": 765.4,
+   "sz": 10.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012735454,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "ZEC",
+   "px": 765.54,
+   "sz": 10.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012736269,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "ZEC",
+   "px": 765.02,
+   "sz": 10.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012742583,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "HYPE",
+   "px": 66.734,
+   "sz": 100.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012744338,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "HYPE",
+   "px": 66.705,
+   "sz": 100.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012771106,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "HYPE",
+   "px": 66.702,
+   "sz": 100.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012825208,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "HYPE",
+   "px": 66.477,
+   "sz": 100.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796012833584,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "HYPE",
+   "px": 66.555,
+   "sz": 100.0,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796013098426,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "BTC",
+   "px": 60187.0,
+   "sz": 0.5,
+   "dir": "Close Short"
+  },
+  {
+   "ms": 1796013258781,
+   "leader": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "coin": "ZEC",
+   "px": 765.17,
    "sz": 10.0,
    "dir": "Close Short"
   }
