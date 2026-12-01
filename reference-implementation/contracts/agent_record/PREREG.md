@@ -12501,3 +12501,284 @@ No statement, signature or ask was forwarded by the operator; none was entered; 
 **R108 (the trace).** No decision is made in this amendment beyond what POO_DAILY.md prescribes. Only D-1's files were pinned; 11-18 … 11-28 were read by the reader from the channel and not re-pinned (F11). The book ran with step 3h's named cohorts. The uncommitted page files are disclosed (F12), not archived. The copier row's status is quoted as printed (F10), not changed.
 
 **What was not verified.** Funding (API unreachable). Why the channel was silent from 08:12Z on 11-18 until after 00:44Z on 11-29, and when the 227 commits were pushed (F8). Whether the shortened tapes of 11-24 … 11-26 are a VPS outage (the commit gaps say the publish stopped too). The twenty `l2/` files' bytes against any VPS hash (F1). Whether 11-18 … 11-28 are re-pinned and counted (F11) — the operator's. Whether the copier row is ALIVE, KILLED or void with 0 pairs past its kill date (F10). Where R146's list goes now that cohort 3 is complete. The AI board's and door's cohort-2 and cohort-3 rows on a checkout without the page files (F12). Whether a day without calls counts toward R164's marked days (A17.15 F4). Whether POO_DAILY's `forward.py` pin should read `b33b9282…` (the operator's). The C0 rows (C0 = 0 in the reader). The email and the doc row: see the day's report (written after this commit).
+
+### A17.33 — 2026-12-01 00:5xZ, flat — Day 40 (2026-11-30): the channel publishes hourly (`0ddb42a1`, 00:14:56Z on 12-01, 24 commits after A17.32's `951c36bc`), health holds by all four tests (manifest 40 min old); 98 episodes, sum −3 990.0 bps (funding excluded); no fork beat both controls, every run 0 (F4:HYPE 1 → 0); pass line over 28 days as the reader counts them, no CANDIDATE; ledger 18 days, 5 ALIVE / 1 RETIRED (the copy line RETIRED BY WORD, A42); arena graded: cohort 2 FULL 28 / PARTIAL 1 / NONE 40 / REFUSED 0, cohort 3 FULL 51 / PARTIAL 0 / NONE 18 / REFUSED 0 (both unchanged), both `--verify` OK; the screen REFUSED for both (S91); feed unchanged (cohort 3 KEEP 46 / DROP 24); the book run (0 replay episodes on cohort 3's pages, 11-16 … 11-30); **call board 11-30: CB 0.5000 on 126, L1 0.5159 on 126 (the first L1 resolutions since 11-17)**, CM 0.5000 on 2, L2 0.0000 on 2; L1 registered 132 calls for 12-01; **L2 favorite 20.05 → 22.43 USDC** (two main-ledger favorite calls right); maker table L4M −127.828 on 247 filled (a full tape day); HALT: the maker legs 0 of 24 hours, the taker legs 24 of 24 (A43.1); L4M and L5M stay RETIRED, the thesis CLOSED (R190); the door OPEN 0 of 20; R152: the date is missed; 19 days late; **R72 names the hand**; no live leg (A42 R178)
+
+**Clock.** `date -u` = Tue Dec  1 00:50:11 UTC 2026. D-1 = 2026-11-30 = **Day 40** (Day N = 2026-10-21 + N). Pass-line days as step 3 prescribes: 2026-11-01 … 2026-11-30.
+
+**Transport.** `git fetch origin contract/agent-record vps/poo-files` ran past the tool's 120 s window and finished in the background (exit 0; the first fetch of this clone); `git checkout contract/agent-record`; a second `git fetch origin vps/poo-files` at step 2; `git archive origin/vps/poo-files` from the repository root as step 2 prescribes. `origin/vps/poo-files` read at **`0ddb42a1af34381f8e6cf973564a2f5858a4f2fd`** (commit time 2026-12-01T00:14:56Z, message `poo-vps day files 2026-12-01T00:14:55Z`; 24 commits after `951c36bc`, hourly; `git ls-remote` at 00:58Z agrees).
+
+**Preflight.** `python --version` = **Python 3.11.18**. `git status --porcelain` empty; HEAD = `origin/contract/agent-record` = `e7f7680d199d508490b91ee8d0719326dfd22059`. Frozen shas, before and after (re-read after step 3n):
+
+| file | sha256 | holds |
+|---|---|---|
+| `marker/marker.py` | `acf754f973729eb937ed113eba383970d404ca00d59e3cca378c4f310b1d5f0b` | yes |
+| `marker/forward.py` | `b33b9282320a1ea23ad9a72644a9eca3fe5c1c0398cc8ad70c3ac592f0d9cbd3` | **no, against POO_DAILY's pin `6fd373b8…`** — recorded as found, as A17.12–A17.32 (P29's file; the pin is the operator's to amend) |
+| `marker/families.json` | `db01aa33c2c00e15e1369d2677c49bd51433ed62122db5a4c80a20ffb0902974` | yes |
+
+Gates: `pytest tests/test_agent_record_marker.py tests/test_agent_record_forward_read.py tests/test_agent_record_torn_void.py -q` → **39 passed in 0.25 s** (23 + 6 + **10**), after `pip install -q pytest`. As A17.11–A17.32: the protocol says 11 for torn_void; the file holds 10, all pass.
+
+**The channel.** **670 files in the manifest, every sha256 equal to the manifest's (0 missing, 0 mismatches).** 21 `l2/` files outside the manifest (A17.21 F1): `l2tape_2026-11-11` … `12-01`.
+
+| field | value | test | holds |
+|---|---|---|---|
+| `generated_at` | 2026-12-01T00:11:17Z | within 2 h of 00:51Z (40 min) | yes |
+| `poo_tape` | active | active | yes |
+| `poo_marker` | active | active | yes |
+| `poo_arena_tape_timer` | active | (not a step-2 test) | — |
+| `tape_newest_mtime` | 2026-12-01T00:11:17Z | within 10 min of `generated_at` (0 s) | yes |
+| `void_days` (marker_state) | ["2026-11-06"] | 2026-11-30 not in it | yes |
+| void row in `marks_2026-11-30.jsonl` (A26 R116) | none | the reader: `by row False` | yes |
+
+**Health holds.** The reading below is not void.
+
+**The tape (for R72 factor 1).** Rows in the 24 h before the read (11-30 00:51:08Z … 12-01 00:06:59Z): **15 589; 0 null rows; longest gap between rows 10.8 s** (11-30 16:45:46Z); **no hole longer than 15 min**. Last row 2026-12-01T00:06:59Z (`ms` 1796083619585), 4 min 18 s before `generated_at`, 44 min 6 s before the read (the channel publishes hourly; read against the manifest as A17.3, A17.11 and A17.32 did; recorded, not ruled on). R72 factor 1 does not hold on holes or null spans.
+
+**Funding.** `curl -s -m 10 https://api.hyperliquid.xyz/info` failed (exit 56). **The net numbers below exclude funding (disclosed, not estimated).**
+
+**The reading** (both prescribed runs exit 0; `--days 2026-11-01 … 2026-11-30 --n-alive 6`), the reader's markdown verbatim:
+
+**Forward day 2026-11-30** - episodes 98, N alive 6 -> k = 5; marker.py `acf754f9...`
+
+| fork | n | mean gross bps | mean net bps | stop-first | sum net bps |
+|---|---|---|---|---|---|
+| C1:BTC | 1 | -34.77 | -53.58 | 100% | -53.6 |
+| C1:ETH | 1 | -32.56 | -51.81 | 100% | -51.8 |
+| C1:HYPE | 1 | -30.90 | -49.91 | 100% | -49.9 |
+| C1:NEAR | 1 | -32.74 | -51.72 | 100% | -51.7 |
+| C1:SOL | 1 | -33.40 | -52.18 | 100% | -52.2 |
+| C1:ZEC | 1 | -34.30 | -53.59 | 100% | -53.6 |
+| F4:BTC | 13 | -5.17 | -24.08 | 85% | -313.1 |
+| F4:ETH | 13 | -5.83 | -25.12 | 85% | -326.6 |
+| F4:HYPE | 20 | -10.39 | -29.57 | 90% | -591.4 |
+| F4:NEAR | 3 | -38.60 | -58.30 | 100% | -174.9 |
+| F4:SOL | 18 | -27.94 | -46.77 | 94% | -841.9 |
+| F4:ZEC | 25 | -37.71 | -57.17 | 100% | -1429.3 |
+
+Pass-line days (R116): 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-08, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30; void by the marker's own mark, counted for nothing: 2026-11-06 (1 marks, 61 episodes, sum -2137.5 bps), 2026-11-07 (3 marks, 45 episodes, sum -362.4 bps)
+
+| fork | run of days beating C0 and C1 | k | 2-sigma clause | candidate |
+|---|---|---|---|---|
+| F4:BTC | 0 | 5 | no | no |
+| F4:ETH | 0 | 5 | no | no |
+| F4:HYPE | 0 | 5 | no | no |
+| F4:NEAR | 0 | 5 | no | no |
+| F4:SOL | 0 | 5 | no | no |
+| F4:ZEC | 0 | 5 | no | no |
+
+Health: poo-tape active, poo-marker active, tape newest 2026-12-01T00:11:17Z, manifest 2026-12-01T00:11:17Z, void_days ['2026-11-06'], this day void: False (by state False, by row False)
+Signals: {'F4_signal': 7208, 'F6_signal': 454, 'KEEP_close': 2584}
+
+Alignment (R115), file: rows / void marks / torn fragments [lines] / lost rows / in-flight:
+- `marks_2026-11-01.jsonl`: 60 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-02.jsonl`: 85 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-03.jsonl`: 79 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-04.jsonl`: 97 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-05.jsonl`: 101 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-06.jsonl`: 61 / 1 / 1 [40] / 1 / 0
+- `marks_2026-11-07.jsonl`: 45 / 3 / 0 [] / 0 / 0
+- `marks_2026-11-08.jsonl`: 57 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-09.jsonl`: 152 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-10.jsonl`: 181 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-11.jsonl`: 121 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-12.jsonl`: 97 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-13.jsonl`: 210 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-14.jsonl`: 162 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-15.jsonl`: 176 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-16.jsonl`: 136 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-17.jsonl`: 129 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-18.jsonl`: 134 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-19.jsonl`: 123 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-20.jsonl`: 146 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-21.jsonl`: 136 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-22.jsonl`: 79 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-23.jsonl`: 127 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-24.jsonl`: 50 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-25.jsonl`: 51 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-26.jsonl`: 66 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-27.jsonl`: 103 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-28.jsonl`: 67 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-29.jsonl`: 106 / 0 / 0 [] / 0 / 0
+- `marks_2026-11-30.jsonl`: 133 / 0 / 0 [] / 0 / 0
+- `signals_2026-11-30.jsonl`: 10246 / 0 / 0 [] / 0 / 0
+
+Pins (sha256):
+- `manifest.json` f4ef5e3e1a9668f324d7a85b9352b296999612df0e0f5dbdb844ad51e50c0e7c
+- `marker_state.json` 0fd58d1ea49c71a4a520d6f360e17dc8ecbbecaf7043c4ff6e2f55040a756b33
+- `marks_2026-11-01.jsonl` ed0698e5c5adb5f75954909e1ca9662d9cc6ec9229a017abc92e8d800f5de79b
+- `marks_2026-11-02.jsonl` 67a8732dafcb55313dcce6f3eb484fd26e594d5e168a0885352e96384ca31d9f
+- `marks_2026-11-03.jsonl` 2136d7c0dec218f1c0c8871bcfa4a2c922a133a7a303c896a2505bdb91f4c18f
+- `marks_2026-11-04.jsonl` e973d78492fc2f0f9facf606eef7a32ae3aa3d655a23175ab6cef70ee3fcc5d2
+- `marks_2026-11-05.jsonl` 603bb6e01094f76011adc702fbd0db435af025e973de30a21e92b24e401ec126
+- `marks_2026-11-06.jsonl` f321c94edac37472d4cb1d5101866368a13c46b1b6d5b5d441a5283d38c4cfb4
+- `marks_2026-11-07.jsonl` 6e4a56d64e190b2166a97a060ded890899cb66e661f3e8236892be0dbb251ef0
+- `marks_2026-11-08.jsonl` 518f618ab0d78c5113256d554f6da39f1f2dba40d77f26fdd00858792d4182ed
+- `marks_2026-11-09.jsonl` 7f950e63614fd6cd950a164477b895e2908623a8c59c6ebb13b33973f7b9f5a5
+- `marks_2026-11-10.jsonl` e0dbac50bf894ba32153caedb92aa0b7e7def6fc5e75bff338acc6ea427d7dd1
+- `marks_2026-11-11.jsonl` bf907e5e3d4f8ced774128f22f8b039fa32c04dbeee424a4f9035168a0e3d713
+- `marks_2026-11-12.jsonl` 73858e6fbafa7c5f05618569f16c3180f3c046119c8bb14180f2b7a182be0ee5
+- `marks_2026-11-13.jsonl` c4359955e2e2d6f0d6393d7471f19131fecd7217c13ccef16f3ef50d2e731afe
+- `marks_2026-11-14.jsonl` 5be39e1c06de72019d055ca81c1f8e661a358f8859ac6a2e28ccc1b1da17dd10
+- `marks_2026-11-15.jsonl` b9cd3c5b78bae31b030c9ea0b1396ba02202ba582a920089f090dd40878f54a2
+- `marks_2026-11-16.jsonl` a13edbfd36cf3e4c7cc789d3eb50729ad730ea3a7090466cacab8e5bae8434f5
+- `marks_2026-11-17.jsonl` a285289c226c87280bc12ede1a97fb2019ca87620b745b22dda4ce32e0625296
+- `marks_2026-11-18.jsonl` b555dc805941fb818ec2db84254c7e1803abec641d70bb0b9b130325252b388f
+- `marks_2026-11-19.jsonl` 4becbe124fbf6ceea5ee0ef046b596505ca2e23c53df12a9b1bad757b88ea4b6
+- `marks_2026-11-20.jsonl` 716576dca5b1ada2a43f8c160562ea2ea7093d3198d5ad76cae2d2fa2b3eb2a1
+- `marks_2026-11-21.jsonl` 9be98e6028a6ea81bedb9cd7ba9ba377a911781b1877f0abf27ab7f7e47b86e2
+- `marks_2026-11-22.jsonl` 9c47ab9e76ebb299c2f4135b281d0dfa49e5a1b495f55ad63949772949a714de
+- `marks_2026-11-23.jsonl` ef8f13f0db0bfaa725778d77d615557e4df911c39c96799d01062e6d4faf6084
+- `marks_2026-11-24.jsonl` f4baf9df44dec97858a5ddc3bca9a60ea6211502fd1d6c4561f40149b7f159f3
+- `marks_2026-11-25.jsonl` 241f1326f136bba0f0e55e3cde839fb95a2a24b1328b9de0034ed8b6cc98e9e0
+- `marks_2026-11-26.jsonl` b60a1ea564154cfda789df86e3957eec4f9ca8a6fe3971c13f2b0cce56541f0d
+- `marks_2026-11-27.jsonl` eb38771342cb3b2ae01cebf0079adbc57e93e0a5446309027a86a2771f02acfd
+- `marks_2026-11-28.jsonl` 2129277f58109d7dc0acb0df09392a04098da28708681c44f840ab43f9fb5c52
+- `marks_2026-11-29.jsonl` aac446655ee23bcc765b37d22a6b40107f21c8655a9c3d4413bd8e3f5e5b0251
+- `marks_2026-11-30.jsonl` bc2424cd4b19ef77c54d63569fff2b1ee82ae46b210df409ab2e0f1ebab42d1f
+- `signals_2026-11-30.jsonl` f1fd322f48da194dbe5831c8ed683f2aa75663d2e14e932d7eb77976d600a8d0
+
+From the `--json` run, the pass line's pooled numbers over the twenty-eight days the reader counts: F4:BTC −25.06 on 370, F4:ETH −19.63 on 354, F4:HYPE −14.61 on 439, F4:NEAR −11.20 on 107, F4:SOL −16.80 on 367, F4:ZEC −21.12 on 455; every run 0; no candidate.
+
+**Finding F13 (new): the channel's `marks_2026-11-29.jsonl` is not the file A17.32 pinned.** A17.32 pinned it at 97 rows, `245f5686…`; the channel now serves 106 rows, `aac44665…` (episodes entered on 11-29 and closed after A17.32's read are written to their entry-date file). The pinned `vps/marks_2026-11-29.jsonl` is not touched (step 6); the reader's pass line above reads the channel's 106-row file for 11-29, the ledger, the book's ledgers and the AI board read the 97-row pin. The same mechanism as F11 (11-18). A re-pin `marks_2026-11-29_as_read_<date>.jsonl` (R117) is the operator's. By the same mechanism `marks_2026-11-30.jsonl` pinned today may still gain rows on the channel.
+
+**Pins** (copied into `rights_events/fixtures/agent_record/vps/`, sha256 re-checked after the copy, equal to the reader's):
+
+| record file | source on `vps/poo-files` | sha256 |
+|---|---|---|
+| `vps/marks_2026-11-30.jsonl` | `marker/marks_2026-11-30.jsonl` (133 rows) | `bc2424cd4b19ef77c54d63569fff2b1ee82ae46b210df409ab2e0f1ebab42d1f` |
+| `vps/signals_2026-11-30.jsonl` | `marker/signals_2026-11-30.jsonl` (10 246 rows) | `f1fd322f48da194dbe5831c8ed683f2aa75663d2e14e932d7eb77976d600a8d0` |
+| `vps/manifest_2026-11-30.json` | `manifest.json` | `f4ef5e3e1a9668f324d7a85b9352b296999612df0e0f5dbdb844ad51e50c0e7c` |
+| `vps/marker_state_2026-11-30.json` | `marker/marker_state.json` | `0fd58d1ea49c71a4a520d6f360e17dc8ecbbecaf7043c4ff6e2f55040a756b33` |
+
+Day 40 in one line: **98 episodes, sum −3 990.0 bps; no fork above both controls; every F4 and C1 fork net negative.** Under A42 R177 every F4, F6 and F7 status is **RETIRED BY WORD (A42)**.
+
+**The arena (step 3b).** Cohorts `2026-11-03` (window 2026-11-04 … 11-10, complete) and `2026-11-15` (window 2026-11-16 … 11-22, complete). The newest `pages_index.jsonl` lines were fetched at **2026-11-30T23:22:28Z** (cohort 2) and **23:24:52Z** (cohort 3), about 1 h 27 min before the read: **neither is VOID**. One `--now-ms 1796086284000` for both builds. No paper marks passed.
+
+*Cohort `2026-11-03`.* `arena_capture_from_tape.py --as-of-date 2026-11-30` → `capture_ARENA_2026-11-03_2026-11-30.json` **`e6381618d98ed84f92b8c1e1359ba0e993fd92cfe5672197bf97ef9b44627fdf`**; 70 rows; alignment {files 140, pages 89 898, recovered 14, dropped 0, files without index 0}; 45 985 fills pages / 43 913 funding pages. Runner (unmodified): C7 refused rows 0 (S84), **`AGENT-RECORD ARENA RUN: OK`**; `--verify --run` → reloaded 72 events, all signatures and inclusion proofs verified, root `3fb445b5f893e1ec4ecad072c788b767f5877cdf55fb9db398b40ae3dca6647e`, **RESULT: OK**. Files: `arena_…json` `cb3ab1d3…`, `.md` `af11a3d4…`, `.html` `19cbbe6d…`, `run_…ri` `92c70e6b…`, `MANIFEST_ARENA_2026-11-03_2026-11-30.json` `c8788bbb…`. **Counts: FULL 28 / PARTIAL 1 / NONE 40 / REFUSED 0** (unchanged). Median net of FULL rows 1 575 251.96 USD; 25 of 28 net-positive. Top three by rank: `0x5b5d5120…` 183 519 fills, `0xb83de012…` 181 492, `0x024294c5…` 153 672. RECORD row: 0 fills served. Disclosed, not claimed about anyone's skill.
+
+*Cohort `2026-11-15`.* `capture_ARENA_2026-11-15_2026-11-30.json` **`806a3ec5bcd01516f410f73955e022017c397b2af6d60a03abe130222881464b`**; 70 rows; alignment {files 140, pages 50 439, recovered 0, dropped 0, files without index 0}; 25 244 fills pages / 25 195 funding pages. Runner (unmodified): C7 refused rows 0, **`AGENT-RECORD ARENA RUN: OK`**; `--verify --run` → reloaded 72 events, all verified, root `9862239e0394591f0781bd6675463375cf42bc9a1a123a938f2ca03ee858f881`, **RESULT: OK**. Files: `arena_…json` `c7492054…`, `.md` `4fa8e9f1…`, `.html` `832647b0…`, `run_…ri` `c09491b5…`, `MANIFEST_ARENA_2026-11-15_2026-11-30.json` `e27ecb27…`. **Counts: FULL 51 / PARTIAL 0 / NONE 18 / REFUSED 0** (unchanged). Median net of FULL rows 196 111.02 USD; 46 of 51 net-positive. Top three by rank: `0x7dacca32…` 38 755 fills, `0x1f250df5…` 79 470, `0xb37f083b…` 4 952. RECORD row: 0 fills served. Disclosed, not claimed about anyone's skill.
+
+The capture builder writes the cohorts' `hl_fills_*` / `hl_funding_*` page files (280 files) beside the captures; **they are not committed**, as on every earlier run (the archive is A27 (2), the operator's). Their shas are in each capture and MANIFEST.
+
+**The leader screen (step 3c), both cohorts.** Verbatim, nothing written:
+
+```
+SCREEN REFUSED: S91: rows[0x5b5d51203a0f9079f8aeb098a6523a13f298c060] coverage re-read PARTIAL but the arena says FULL
+SCREEN REFUSED: S91: rows[0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66] coverage re-read PARTIAL but the arena says FULL
+```
+
+Counts: selected 0 / refused all / not screened all, for both. The same refusal as A17.32. Code not fixed.
+
+**The population ledger (step 3d)**, as of 2026-11-30 → `ledger_2026-11-30.json` `64246d8bf7988b87502a2059c1d04ff7a25a43b39279cabe763f730927057a7f`, `.md` `d067bbbf654f4ac1369e65bae306417bb821237c15b42296c4d57643e0686aca`. Days counted: **18** (11-01 … 11-05, 11-08 … 11-18, 11-29, 11-30; no pinned reading of 11-19 … 11-28); void under R116: 11-06, 11-07.
+
+| fork | status by rule | by word | rung | days alive | n | mean net bps | run / k |
+|---|---|---|---:|---:|---:|---:|---|
+| F4:BTC | ALIVE | RETIRED BY WORD (A42) | 0 | 18 | 221 | −32.24 | 0 / 5 |
+| F4:ETH | RETIRED (2026-11-09, R106) | RETIRED BY WORD (A42) | 0 | 7 | 69 | −27.67 | 0 / 5 |
+| F4:HYPE | ALIVE | RETIRED BY WORD (A42) | 0 | 18 | 303 | −26.80 | 0 / 5 |
+| F4:ZEC | ALIVE | RETIRED BY WORD (A42) | 0 | 18 | 306 | −27.40 | 0 / 5 |
+| F4:SOL | ALIVE | RETIRED BY WORD (A42) | 0 | 18 | 237 | −23.64 | 0 / 5 |
+| F4:NEAR | ALIVE | RETIRED BY WORD (A42) | 0 | 18 | 75 | −4.58 | 0 / 5 |
+
+No retirement today. F4:HYPE's ledger run 1 → 0.
+
+**The copier's grade (step 3e)**, `arena_feed --as-of 2026-11-30` → `feed_2026-11-30.json` = `feed_latest.json` `57375c9b5c376e4bfb4b47d079043c523db2c157a136404a787f03e5ac66842d` (byte-equal), `.md` `04f2be9d28f4527474bc6a4e91acdf121733033c78b2791d0145f9cb6fee3a00`. Three cohorts, 221 rows. Cohort `2026-10-25`: KEEP 7 / DROP 51 / UNDECIDED 23 / OPEN 0. Cohort `2026-11-03` (as of 11-30, complete): KEEP 25 / DROP 44 / UNDECIDED 1 / OPEN 0. Cohort `2026-11-15` (as of 11-30, complete): KEEP 46 / DROP 24 / UNDECIDED 0 / OPEN 0. **No change of status since `feed_2026-11-29.json`.** No badge threshold set.
+
+**The AI board entry (step 3f)**, `arena_ai_board --as-of 2026-12-01` → `ai_board_2026-12-01.json` = `ai_board_latest.json` `c33a4ae3a8686b4be35e6d0a332ca44f771a5fbbce8aef66cd5a18f6b59f87bd`, `.md` `8d5fafaf47f8820f8f5c40ad85b08c81fa1130d181006b0ce8ae7ecdf4a6ef66`. **15 rows (USD 3, bps 12); population days 18; void excluded 11-06, 11-07; not graded 0** (cohorts 2–3 from page files not on the branch, F12 as A17.32). ROI not computed. USD class: RI record cohort 1 0.073533 USD on 2 trades (win rate 0.5000, biggest win +0.144370, biggest loss −0.067163, fees 0.041793; 1 of 1); cohorts 2 and 3: 0 USD, 0 trades. Bps class (rank, total, trades): F4:NEAR −343.47 on 75 (1 of 12), C1:SOL −448.10 on 17, C1:HYPE −480.30 on 16, C1:ETH −534.01 on 18, C1:BTC −605.98 on 16, C1:NEAR −658.02 on 17, C1:ZEC −909.64 on 18, F4:SOL −5603.11 on 237, F4:ETH −6064.43 on 220, F4:BTC −7125.82 on 221, F4:HYPE −8120.48 on 303, F4:ZEC −8383.41 on 306 (12 of 12).
+
+**The call ledger (step 3g).** `resolve --day 2026-11-30 --tape-dir /tmp/poo/tape` (tape pins `tape_MIDS_2026-11-30.jsonl` `533ce09c77d0…`, `tape_MIDS_2026-12-01.jsonl` `6c72866b9902…`) → `resolved_2026-11-30.json` `c84f7e68dce96305…`; `board --day 2026-11-30` → `board_2026-11-30.json` = `board_latest.json` `ea3aff2ad22448d8…`, `.md` `9cdd10b2a4baf377…`.
+
+| leg | mode | RESOLVED | LOSS RATE | right | wrong | unresolved | late | slow |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| CB_bar_coinflip | PAPER | 126 | 0.5000 | 63 | 63 | 0 | 12 | 6 |
+| CM_market_coinflip | PAPER | 2 | 0.5000 | 1 | 1 | 0 | 0 | 0 |
+| L1_bar_continuation | PAPER | 126 | 0.5159 | 61 | 65 | 0 | 12 | 6 |
+| L2_market_favorite | PAPER | 2 | 0.0000 | 2 | 0 | 0 | 0 | 0 |
+
+No GAP (no live leg). L1's first resolved day since 11-17: it lost more often than the coin-flip control on the same bars (0.5159 vs 0.5000), on one day.
+
+`register --day 2026-12-01` at 2026-12-01T00:56:30Z, commit `e7f7680d199d…` → `calls_2026-12-01.jsonl` `71f2e285a80ca23e…`: **288 new — CB 132 (late 12), L1 132 (late 12; directions BTC DOWN, ETH UP, HYPE UP, ZEC UP, SOL UP, NEAR UP), CM 0, L2 0**; 0 duplicate. CM and L2 registered 0 from the newest pinned capture under `calls/captures/` (R144). Not re-registered (R137).
+
+**The book of the verdict (step 3h).** `arena_book run --as-of 2026-11-30 --cohort 2026-11-03 --next-cohort 2026-11-15 --feed feed_2026-11-30.json --channel-arena-dir /tmp/poo/arena/2026-11-15 --tape-dir /tmp/poo/tape --t0 2026-11-16 --t1 2026-11-30 --endpoint …/book/book_latest.json` (exit 0); `verify --manifest MANIFEST_BOOK_2026-11-30.json` → **`book verify OK`**. Files: `keep_2026-11-03.json` `e06033ab4f43f549…` (the same 25 addresses; the feed fields changed to 11-30's), `book_2026-11-30.json` = `book_latest.json` `475cc4bc5bf21150…`, `.md` `694e1057cfcf4ee5…`, `copier_2026-11-30.json` `f8fb43ec91e233f0…`, `relist_2026-11-30.json` `71dd38d86dcf5b52…`, `ledger_F6_2026-11-30.json` `c7ba590c…` / `.md` `c4f8f660…`, `ledger_F7_2026-11-30.json` `5b714b90…` / `.md` `af4f4b5f…`, `signals_F6_…`, `marks_F6_…`, `marks_F7_2026-11-03_as_of_2026-11-30.jsonl` (all three empty, `e3b0c442…`), `MANIFEST_BOOK_2026-11-30.json` `a92dc09a58da5415…`. Nothing was fetched.
+
+| fork | episodes | sum net bps | beat both controls |
+|---|---:|---:|---|
+| F6 (replay) | 0 | 0.00 | no (0 of 5) |
+| F7 (replay) | 0 | 0.00 | no (0 of 5) |
+| F4 (same admitted days) | 338 | −12 711.80 | — |
+| C1 (same days) | 26 | −1 389.22 | — |
+
+Relisting (R149), cohort 2026-11-03 in cohort 2026-11-15 as of 11-30: KEEP 25 → 0 relisted / 0 FULL / 0 net > 0; DROP 44 → 1 / 0 / 0; UNDECIDED 1 → 0 / 0 / 0; 69 addresses of cohort 3 not in cohort 2. The book's ledgers (18 forward days; F6 236 rows, F7 264): F6 ALIVE 4 / RETIRED 2, F7 ALIVE 6, k 4 — all **RETIRED BY WORD (A42)**. The copier row, verbatim: `Settled pairs 0 (open trips 0); sum net 0.000000 USD / 0.00 bps; mean — bps; 2σ/√n —; run 0 of k 2; status **ALIVE**; kill test due (at 7 pairs or 2026-11-25); first pair 50th-percentile date 2026-11-11, first settled none; coverage NONE.` The STARLINK line, verbatim: **`STARLINK: not ready (0 of 7 pairs)`**.
+
+The book still runs cohort 2's KEEP list over cohort 3's pages, as step 3h names it; whether R146's list moves to cohort 3 with no cohort 4 to replay on is the operator's (as A17.32). **Finding F10 continues:** the copier row's kill test has been due since 2026-11-25 and the row prints ALIVE on 0 settled pairs. Recorded as printed; the operator's.
+
+**R152: the date is missed; 19 days late.**
+
+**L2 favorite (step 3j).** No `calls/l2_favorite/ledger/calls_2026-11-30.jsonl`: **resolve skipped**. `account --as-of 2026-11-30` → `account_2026-11-30.json` = `account_latest.json` `f3b47ea6e1dbc18c…`, `.md` `ed90a28001130659…` (`account_latest.html` rewritten, `2a7d6a45…`); `check-latest` exit 0 (`account_2026-11-30.json`). The account is marked from the main ledger's two favorite calls of 11-30 (both right, +1.782 USD at the displayed price).
+
+| account | calls | bets staked | placeable live (≥ 11) | resolved | right | equity (USDC) | mean daily log growth |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| L2 favorite | 185 | 143 | 0 | 185 | 123 | 22.43 | 0.0310 |
+| L3 tape side | 140 | 105 | 1 | 140 | 107 | 60.12 | 0.0738 |
+| CM control | 185 | 84 | 0 | 185 | 97 | 13.10 | 0.0076 |
+| C0 cash | — | — | — | — | — | 11.00 | 0.0000 |
+
+**The date for 165 a day (R164), as printed:** mean daily log growth +0.0310; the stake that pays 165 USD a day is 5,242.70 USDC; from 22.43 that is 176 days: 2027-05-26 (A17.32: 2027-06-26). **The kill (R168), as printed:** alive: equity 22.43 above C0's 11.00 after 23 marked days.
+
+**The fill table (step 3k). Skipped:** `l2_fill table --day 2026-11-30` → `FileNotFoundError: no register for 2026-11-30: calls_2026-11-30.jsonl`; nothing written.
+
+**The maker table (step 3l).** The channel holds `l2/l2tape_2026-11-30.jsonl` (39 156 rows, `323d7e53620ce58c…`): copied byte for byte to `calls/l2_favorite/maker/` (sha re-checked equal). D-2 `l2tape_2026-11-29.jsonl` is already committed (A17.32) and byte-equal to the channel's. `l2_maker table --day 2026-11-30 --tape-dir /tmp/poo/tape` → `maker_2026-11-30.json` `c499a13a4cd63c04…`, `.md` `c71e418a2002aadd…`; `check-latest` → **`MAKER LATEST OK: maker_latest.json == maker_2026-11-30.json`**. A full tape day (not partial); 856 markets expiring on the book tape, 466 called under R179.
+
+| leg | calls | filled | hit rate (filled) | mean p (filled) | payoff sum (USD) | hit rate (unfilled) |
+|---|---:|---:|---:|---:|---:|---:|
+| L4M_resting_bid | 466 | 247 | 0.271 | 0.572 | −127.828 | 0.890 |
+| CMM_coinflip_bid | 466 | 262 | 0.286 | 0.469 | −95.132 | 0.770 |
+
+The filled calls hit below their mean p, the unfilled far above (the adverse selection R190 named). The `l2/` file is outside the manifest (F1).
+
+**Out-grind (step 3m).** `l2_shots pulled --day 2026-11-30` → `pulled_2026-11-30.json` `8f5caa2c07bb2a51…`, `.md` `3af9bcb961010d3f…`. The six HALT lines, exactly as printed (R187):
+
+```
+HALT L4M_resting_bid (2026-11-30): 0 of 24 hours without a capture; longest 0 h 0 min from 17:30Z to 17:30Z; resolved calls 247.
+HALT CMM_coinflip_bid (2026-11-30): 0 of 24 hours without a capture; longest 0 h 0 min from 17:30Z to 17:30Z; resolved calls 262.
+HALT L5M_pulled_bid (2026-11-30): 0 of 24 hours without a capture; longest 0 h 0 min from 17:30Z to 17:30Z; resolved calls 47.
+HALT L2F_favorite (2026-11-30): 24 of 24 hours without a capture; longest 24 h 0 min from 00:00Z to 24:00Z; resolved calls —.
+HALT L3T_tape_side (2026-11-30): 24 of 24 hours without a capture; longest 24 h 0 min from 00:00Z to 24:00Z; resolved calls —.
+HALT CMF_coinflip (2026-11-30): 24 of 24 hours without a capture; longest 24 h 0 min from 00:00Z to 24:00Z; resolved calls —.
+```
+
+**First finding of the day (R187):** the taker legs L2F, L3T and CMF: **24 of 24 hours without a capture** — by A43.1 not re-created; printed, not repaired, not a failure of the routine. The maker legs L4M, CMM and L5M: 0 of 24 hours.
+
+| leg | calls | filled | hit rate (filled) | mean p (filled) | payoff sum (USD) |
+|---|---:|---:|---:|---:|---:|
+| L5M_pulled_bid | 420 | 47 | 0.425 | 0.603 | −13.750 |
+| L4M_resting_bid | 466 | 247 | 0.271 | 0.572 | −127.828 |
+| CMM_coinflip_bid | 466 | 262 | 0.286 | 0.469 | −95.132 |
+
+`shots` → `shots_2026-11-30.json` = `shots_latest.json` `2737a935766a7565…`, `.md` `b84b96becaf64db6…`; `halt` → `halt_2026-11-30.json` = `halt_latest.json` `434d4639c3e4f485…`, `.md` `e1c4e9332b4bccf7…`; `check-latest`: `PULLED LATEST OK` (`pulled_2026-11-30.json`), `SHOTS LATEST OK`, `HALT LATEST OK` (no `REFUSED`). The shots read through 2026-11-30, as printed: **Leg of record: L5M_pulled_bid. Thesis: CLOSED (R190).** L4M_resting_bid 1565 shots, sum −603.051, **RETIRED — `kill 1: the payoff sum -57.149 is at or below -10.000`**; L5M_pulled_bid 442 shots, sum −51.838, **RETIRED — `kill 1: the payoff sum -13.912 is at or below -10.000`**; CMM 1705 shots, −686.444. Tables not on the record (their days are not counted): maker and pulled of 2026-11-19 … 2026-11-28. Nothing is CLEARED; R188 is unsigned and R178 stands.
+
+**The door (step 3n).** `arena_door door --as-of 2026-12-01` → `door_2026-12-01.json` = `door_latest.json` `cad9a9e0af5b6d22f4c7a0403d8353071ce2fecd77af16ac34e9b333b7b98dfb`, `.md` `1f3fd7f3fcd7da2a042b97f08f7119084762a2214367ec56011feda6b02031d8`; `check-latest` → `latest = door_2026-12-01.json`. Kill line, as printed: **`OPEN 0 of 20: 0 outside entrants, 0 of 3 outside FULL rows over a complete window`**. Rows by status word: 0 rows (active 0, outside 0, not yet captured 0). Census lines, as printed (cohorts 2 and 3 computed from page files not on the branch, F12):
+
+```
+cohort 2026-10-25: crossings 373 of 216912 trade ids; board FULL 8, trips in window 0, would read KEEP 0
+cohort 2026-11-03: crossings 252877 of 5465363 trade ids; board FULL 28, trips in window 52, would read KEEP 1
+cohort 2026-11-15: crossings 5751 of 810592 trade ids; board FULL 51, trips in window 68, would read KEEP 5
+```
+
+No statement, signature or ask was forwarded by the operator; none was entered; nothing was sent to anyone.
+
+**The live leg.** Day 40 (2026-11-30): no live leg — the standing go released by the operator's word (A42 R178); flat.
+
+**The three questions, from Day 40's numbers.**
+
+1. *What is the one thing limiting you right now?* By R72's fixed order (R94): (1) the sensor does not hold on 11-30 — 15 589 tape rows in the last 24 h, 0 null, longest gap 10.8 s, last row 4 min before the manifest; **(2) the hand / the gateway holds** — no pair settled inside the five-hour gate in the last 7 days (0 settled pairs since 2026-11-09). The factor is the hand: the sensor is whole for a second day, and nothing reaches the venue while no written go stands (A42 R178).
+2. *What does reality actually reward, as opposed to what your dashboard rewards?* Reality paid −3 990.0 bps net over 98 paper episodes on 11-30 with no fork above the random-minute control, −127.828 USD on the resting bid (worse than the coin-flip bid's −95.132), L1 a loss rate of 0.5159 against the coin's 0.5000, and 0 USD on the chain. The dashboard prints L2 favorite up to 22.43 USDC on two calls at the displayed price and 46 KEEP rows for cohort 3; neither is an outcome until a settled pair exists.
+3. *What is the smallest sequence of bets that lets reality grade you early and cheaply?* A written go for one unit on the venue under a rule already on the record, so the gate can settle a pair; before that, the operator's re-pins of 11-18 … 11-29 (F11, F13) and a ruling on where R146's KEEP list goes now that cohort 3 is graded. Any live ticket is the operator's to name.
+
+**The k countdown.** Forward days the reader counts: 28 (11-01 … 11-05, 11-08 … 11-30); 11-06 and 11-07 void (R116). The ledger counts 18. By rule k 5; every run 0 in the reader and the ledger (F4:HYPE 1 → 0). The earliest day any run could reach 5 is 2026-12-05 (five more counted days). By word (A42 R177) the F4 line is retired: no run leads to a CANDIDATE.
+
+**Income row (R81):** **0 USD a day against 165.** No settled live pair on the branch.
+
+**STOPs hit:** **S91 (the leader screen REFUSED, both cohorts).** S72 / S74 not hit (health holds). S85 not hit (the arena graded). S84 / S87–S89 / S96–S108 / S118–S120 not hit (no `REFUSED` from the arena runner, feed, AI board, call ledger, book, shots or door checks). The fill skip is a skip by step 3k, not a STOP.
+
+**What was not verified.** Funding (API unreachable). Whether POO_DAILY's `forward.py` pin should read `b33b9282…` (F1; the operator's). The `l2/` files against any VPS-side sha (outside the manifest). The cause of the channel's late rows in `marks_2026-11-29` (F13). The doc row and the email: their outcomes are stated in the run's final message; the commit precedes them. Frozen shas re-checked after step 3n: all three as at preflight.

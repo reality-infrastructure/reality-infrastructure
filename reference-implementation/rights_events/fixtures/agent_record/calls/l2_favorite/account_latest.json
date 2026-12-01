@@ -1,12 +1,12 @@
 {
  "accounts": {
   "CM control": {
-   "as_of": "2026-11-29",
-   "balance": 13.45641633511386,
+   "as_of": "2026-11-30",
+   "balance": 13.101593441995607,
    "bets_placeable_live": 0,
-   "bets_staked": 82,
-   "calls": 183,
-   "equity": 13.45641633511386,
+   "bets_staked": 84,
+   "calls": 185,
+   "equity": 13.101593441995607,
    "kelly_fraction": 0.25,
    "marks": [
     {
@@ -162,21 +162,28 @@
      "equity": 13.45641633511386,
      "g": 0.0,
      "open_stakes": 0.0
+    },
+    {
+     "balance": 13.101593441995607,
+     "day": "2026-11-30",
+     "equity": 13.101593441995607,
+     "g": -0.02672218362954991,
+     "open_stakes": 0.0
     }
    ],
-   "mean_daily_log_growth": 0.009161853201576727,
+   "mean_daily_log_growth": 0.007601677687179918,
    "open_stakes_usdc": 0.0,
-   "resolved": 183,
-   "right": 96,
+   "resolved": 185,
+   "right": 97,
    "start_usdc": 11.0
   },
   "L2 favorite": {
-   "as_of": "2026-11-29",
-   "balance": 20.046760156968404,
+   "as_of": "2026-11-30",
+   "balance": 22.434530500192523,
    "bets_placeable_live": 0,
-   "bets_staked": 141,
-   "calls": 183,
-   "equity": 20.046760156968404,
+   "bets_staked": 143,
+   "calls": 185,
+   "equity": 22.434530500192523,
    "kelly_fraction": 0.25,
    "marks": [
     {
@@ -332,16 +339,23 @@
      "equity": 20.046760156968404,
      "g": 0.0,
      "open_stakes": 0.0
+    },
+    {
+     "balance": 22.434530500192523,
+     "day": "2026-11-30",
+     "equity": 22.434530500192523,
+     "g": 0.11253375958007932,
+     "open_stakes": 0.0
     }
    ],
-   "mean_daily_log_growth": 0.027280558168922907,
+   "mean_daily_log_growth": 0.03098721909984275,
    "open_stakes_usdc": 0.0,
-   "resolved": 183,
-   "right": 121,
+   "resolved": 185,
+   "right": 123,
    "start_usdc": 11.0
   },
   "L3 tape side": {
-   "as_of": "2026-11-29",
+   "as_of": "2026-11-30",
    "balance": 60.121194840088755,
    "bets_placeable_live": 1,
    "bets_staked": 105,
@@ -502,16 +516,23 @@
      "equity": 60.121194840088755,
      "g": 0.0,
      "open_stakes": 0.0
+    },
+    {
+     "balance": 60.121194840088755,
+     "day": "2026-11-30",
+     "equity": 60.121194840088755,
+     "g": 0.0,
+     "open_stakes": 0.0
     }
    ],
-   "mean_daily_log_growth": 0.07720305300644938,
+   "mean_daily_log_growth": 0.0738463985279081,
    "open_stakes_usdc": 0.0,
    "resolved": 140,
    "right": 107,
    "start_usdc": 11.0
   }
  },
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "bets": {
   "CM control": [
    {
@@ -3258,6 +3279,36 @@
     "side": "NO",
     "stake": 0.11452469085912627,
     "subject": "26835"
+   },
+   {
+    "bit": "WRONG",
+    "call_id": "79802b5c0af57a8d64cfa252a0f621224c8c0d8acdbb78b7648aba6655c75f5b",
+    "day": "2026-11-30",
+    "fraction": 0.037396117031672886,
+    "leg": "CM_market_coinflip",
+    "p_hat": 0.5243243243243243,
+    "placeable": false,
+    "pnl": -0.5032177200948327,
+    "q": 0.440655,
+    "registered_ms": 1795999728000,
+    "side": "YES",
+    "stake": 0.5032177200948327,
+    "subject": "23738"
+   },
+   {
+    "bit": "RIGHT",
+    "call_id": "a489778e995582e1107682b099ac8ba7198c335906afe7673d5410268ab06fe6",
+    "day": "2026-11-30",
+    "fraction": 0.011518261468126107,
+    "leg": "CM_market_coinflip",
+    "p_hat": 0.5243243243243243,
+    "placeable": false,
+    "pnl": 0.1483948269765812,
+    "q": 0.50135,
+    "registered_ms": 1795999728000,
+    "side": "NO",
+    "stake": 0.1491983284963581,
+    "subject": "23756"
    }
   ],
   "L2 favorite": [
@@ -6005,6 +6056,36 @@
     "side": "YES",
     "stake": 0.4136764465203035,
     "subject": "26835"
+   },
+   {
+    "bit": "RIGHT",
+    "call_id": "11941838baddeaa65c9b7868b123b51d18daac15dfa83b2a6d4c163c6489ea09",
+    "day": "2026-11-30",
+    "fraction": 0.05679866304674831,
+    "leg": "L2_market_favorite",
+    "p_hat": 0.6594594594594595,
+    "placeable": false,
+    "pnl": 0.8970181895915407,
+    "q": 0.559345,
+    "registered_ms": 1795999728000,
+    "side": "NO",
+    "stake": 1.1386291753346276,
+    "subject": "23738"
+   },
+   {
+    "bit": "RIGHT",
+    "call_id": "b0b55acbd4e3c67504f95554f0df0edccb95b2a2777267dc7b58ffeff06f8a19",
+    "day": "2026-11-30",
+    "fraction": 0.07926875536922667,
+    "leg": "L2_market_favorite",
+    "p_hat": 0.6594594594594595,
+    "placeable": false,
+    "pnl": 1.4907521536325803,
+    "q": 0.50135,
+    "registered_ms": 1795999728000,
+    "side": "NO",
+    "stake": 1.4988240092724234,
+    "subject": "23756"
    }
   ],
   "L3 tape side": [
@@ -8112,19 +8193,19 @@
  },
  "c0_cash": 11.0,
  "date_for_165": {
-  "date": "2027-06-26",
-  "days": 208.78559680370387,
-  "mean_daily_log_growth": 0.027280558168922907,
-  "stake_that_pays_165_a_day": 5966.138447866838,
+  "date": "2027-05-26",
+  "days": 176.00775897183038,
+  "mean_daily_log_growth": 0.03098721909984275,
+  "stake_that_pays_165_a_day": 5242.702049062837,
   "status": "computed",
-  "words": "mean daily log growth +0.0273; the stake that pays 165 USD a day is 5,966.14 USDC; from 20.05 that is 209 days: 2027-06-26"
+  "words": "mean daily log growth +0.0310; the stake that pays 165 USD a day is 5,242.70 USDC; from 22.43 that is 176 days: 2027-05-26"
  },
  "first_call_day": "2026-11-08",
  "kelly_fraction": 0.25,
  "kill": {
   "due": true,
   "killed": false,
-  "words": "alive: equity 20.05 above C0's 11.00 after 22 marked days"
+  "words": "alive: equity 22.43 above C0's 11.00 after 23 marked days"
  },
  "kind": "l2_favorite_account",
  "l2f_l3t_agreement": {
@@ -8244,6 +8325,24 @@
    "right": 7,
    "sum_payoff_1usd": -6.03131907036705,
    "wrong": 13
+  },
+  {
+   "day": "2026-11-30",
+   "leg": "CM_market_coinflip",
+   "mean_payoff_1usd": -0.0026927296299989467,
+   "n": 2,
+   "right": 1,
+   "sum_payoff_1usd": -0.005385459259997893,
+   "wrong": 1
+  },
+  {
+   "day": "2026-11-30",
+   "leg": "L2_market_favorite",
+   "mean_payoff_1usd": 0.8912099601231945,
+   "n": 2,
+   "right": 2,
+   "sum_payoff_1usd": 1.782419920246389,
+   "wrong": 0
   }
  ],
  "pins": [
@@ -8356,6 +8455,11 @@
    "dir": "ledger",
    "file": "resolved_2026-11-29.json",
    "sha256": "7b9afbb70c8fa459367fb119428989e51a8d986bf71bb438cfecca8c6f101df7"
+  },
+  {
+   "dir": "ledger",
+   "file": "resolved_2026-11-30.json",
+   "sha256": "c84f7e68dce96305f6f15860676a23dc3d7aad983d6e54a13137db4aac750743"
   },
   {
    "dir": "ledger",
