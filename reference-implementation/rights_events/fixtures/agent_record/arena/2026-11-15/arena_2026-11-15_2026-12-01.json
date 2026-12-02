@@ -1,0 +1,4639 @@
+{
+  "kind": "proof_of_outcome_arena",
+  "cohort_date": "2026-11-15",
+  "as_of": "2026-12-01",
+  "window": {
+    "t0_ms": 1794787200000,
+    "t1_ms": 1795391999999,
+    "t0_date": "2026-11-16",
+    "t1_date": "2026-11-22",
+    "days": 7,
+    "started": true,
+    "complete": true
+  },
+  "statuses": {
+    "FULL": "Every fill in the window the public API holds was served; ranked.",
+    "PARTIAL": "The public API's horizon (the 10 000 most recent fills) cut the window; the figures are of the fills served; unranked.",
+    "NONE": "Zero fills served in the window: nothing settled under this address on the perp L1 as the public API serves it; unranked.",
+    "REFUSED": "A pinned page did not hash to its pin (S84); no figure is shown.",
+    "RECORD": "The operator's own account: the same grader over its own pages, beside its committed run files that re-verify offline with L1 hashes.",
+    "PAPER": "A paper fork of the contract marked on the environment tape: net basis points of its episodes inside the window, never a USD figure."
+  },
+  "venue": {
+    "name": "HyperLiquid leaderboard, the hundred largest week profits less the addresses earlier cohorts hold",
+    "source_url": "https://stats-data.hyperliquid.xyz/Mainnet/leaderboard",
+    "payload_file": "hl_leaderboard_2026-11-15.json",
+    "payload_sha256": "3d46d4dac7fe27fc97d02da105f9c1153ae41c29128b0770fbbd1b7992f485e3",
+    "observed_ms": 1794710961000,
+    "rows_per_window": {
+      "day": 0,
+      "week": 100,
+      "month": 0,
+      "allTime": 0
+    },
+    "addresses": 69,
+    "what_is_not_done": "No venue number is recomputed, re-ranked or corrected; each address is graded separately on the chain's fills in a window that opens after this observation."
+  },
+  "counts": {
+    "FULL": 51,
+    "PARTIAL": 0,
+    "NONE": 18,
+    "REFUSED": 0
+  },
+  "median_net_full": "196111.023238",
+  "share_positive_full": "0.9019607843137254901960784314",
+  "rows": [
+    {
+      "status": "FULL",
+      "rank": 1,
+      "address": "0x7dacca323e44f168494c779bb5e7483c468ef410",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 41,
+          "pnl": "3074845.6561680003",
+          "roi": "0.6349621095",
+          "vlm": "29821227.0500000007"
+        }
+      },
+      "account_value_at_observation": "27249118.8003950007",
+      "fills": 38755,
+      "fills_served": 38755,
+      "closed_pnl": "5406229.41362925",
+      "fees": "4236.37426397",
+      "realized_ex_funding": "5401993.03936528",
+      "funding": "24875.787035",
+      "funding_rows": 168,
+      "net_with_funding": "5426868.82640028",
+      "open_at_window_end": {
+        "@107": "154826.54227076",
+        "HYPE": "-154827.39"
+      },
+      "first_tx": "0xe969b426743b4acdeae30448e1c3ef020528000c0f3e699f8d325f79333f24b8",
+      "last_tx": "0xc8236f5ceeed27a1c99d044939de29020269004289e046736bec1aafade1018c",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 760 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "1346701.48283267"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "761864.70490346"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "645096.33275558"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "915351.83103903"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "1752253.31866054"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "2765.942832"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "2835.213377"
+        }
+      ],
+      "fills_file": "hl_fills_0x7dacca323e44f168494c779bb5e7483c468ef410.jsonl.gz",
+      "funding_file": "hl_funding_0x7dacca323e44f168494c779bb5e7483c468ef410.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x7dacca323e44f168494c779bb5e7483c468ef410"
+    },
+    {
+      "status": "FULL",
+      "rank": 2,
+      "address": "0x1f250df59a777d61cb8bd043c12970f3afe4f925",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 30,
+          "pnl": "3868121.6398609998",
+          "roi": "5.941113245",
+          "vlm": "1337985670.0"
+        }
+      },
+      "account_value_at_observation": "4519198.5475599999",
+      "fills": 79470,
+      "fills_served": 79470,
+      "closed_pnl": "4041150.6975330014",
+      "fees": "663845.261053",
+      "realized_ex_funding": "3377305.4364800014",
+      "funding": "-18139.980284",
+      "funding_rows": 111,
+      "net_with_funding": "3359165.4561960014",
+      "open_at_window_end": {
+        "BTC": "-105.08911"
+      },
+      "first_tx": "0x659a7d72ce43c8fd67140448e6be3802034400586946e7cf096328c58d47a2e8",
+      "last_tx": "0xc2ed6c1d3ce55ec8c4670449625f240206220002d7e87d9a66b6176ffbe938b3",
+      "coverage_reason": "0 capped cycles of 382; no gap after any exceeds the address's own largest gap 67239 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-2052193.2938029997"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-243783.9983639999"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "-693973.2714520001"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "517034.881889"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "6351100.3272070008"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-7001.396876"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-512017.7924049997"
+        }
+      ],
+      "fills_file": "hl_fills_0x1f250df59a777d61cb8bd043c12970f3afe4f925.jsonl.gz",
+      "funding_file": "hl_funding_0x1f250df59a777d61cb8bd043c12970f3afe4f925.jsonl.gz",
+      "pages": 399,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x1f250df59a777d61cb8bd043c12970f3afe4f925"
+    },
+    {
+      "status": "FULL",
+      "rank": 3,
+      "address": "0xb37f083bad343a76361cd8f39afe7ecd6a0a66ca",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 34,
+          "pnl": "3605596.2544729998",
+          "roi": "0.8044343896",
+          "vlm": "45144802.4200000018"
+        }
+      },
+      "account_value_at_observation": "8087747.0686130002",
+      "fills": 4952,
+      "fills_served": 4952,
+      "closed_pnl": "3368254.431235",
+      "fees": "38033.043109",
+      "realized_ex_funding": "3330221.388126",
+      "funding": "5180.722320",
+      "funding_rows": 65,
+      "net_with_funding": "3335402.110446",
+      "open_at_window_end": {
+        "BTC": "-5.40000"
+      },
+      "first_tx": "0x42216ecbf253266c439b0448ff90ce020ebf00b18d56453ee5ea1a1eb1570056",
+      "last_tx": "0xa7ba9aeb4644f408a93404493c4ba602031e00d0e14812da4b83463e0548cdf3",
+      "coverage_reason": "0 capped cycles of 382; no gap after any exceeds the address's own largest gap 190014 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "920.056897"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "599370.688200"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "-16086.764405"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "2751198.129754"
+        }
+      ],
+      "fills_file": "hl_fills_0xb37f083bad343a76361cd8f39afe7ecd6a0a66ca.jsonl.gz",
+      "funding_file": "hl_funding_0xb37f083bad343a76361cd8f39afe7ecd6a0a66ca.jsonl.gz",
+      "pages": 385,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xb37f083bad343a76361cd8f39afe7ecd6a0a66ca"
+    },
+    {
+      "status": "FULL",
+      "rank": 4,
+      "address": "0xda26ab2a88881523ce002477fdee2f4ac9eb572a",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 88,
+          "pnl": "1364823.457064",
+          "roi": "2.1181835929",
+          "vlm": "36121599.7400000021"
+        }
+      },
+      "account_value_at_observation": "1931099.1416249999",
+      "fills": 1633,
+      "fills_served": 1633,
+      "closed_pnl": "3205752.8842680004",
+      "fees": "79477.482979",
+      "realized_ex_funding": "3126275.4012890004",
+      "funding": "16105.301909",
+      "funding_rows": 284,
+      "net_with_funding": "3142380.7031980004",
+      "open_at_window_end": {
+        "BTC": "-89.58408",
+        "ETH": "-3708.5448"
+      },
+      "first_tx": "0xd1dadb5d3af8dca8d3540448f0585c0203930042d5fbfb7a75a386aff9fcb693",
+      "last_tx": "0xe6654e6eea1592e1e7df0449492c5a01df0066548518b1b38a2df9c1a9196ccc",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 237519 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "20430.297285"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "2150.347074"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "4895.199694"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "-1956.483317"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "3117370.9571780004"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-409.338419"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-100.276297"
+        }
+      ],
+      "fills_file": "hl_fills_0xda26ab2a88881523ce002477fdee2f4ac9eb572a.jsonl.gz",
+      "funding_file": "hl_funding_0xda26ab2a88881523ce002477fdee2f4ac9eb572a.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xda26ab2a88881523ce002477fdee2f4ac9eb572a"
+    },
+    {
+      "status": "FULL",
+      "rank": 5,
+      "address": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 26,
+          "pnl": "4182840.4227330005",
+          "roi": "1.3316794618",
+          "vlm": "22653050.870000001"
+        }
+      },
+      "account_value_at_observation": "41151141.3676509932",
+      "fills": 49790,
+      "fills_served": 49790,
+      "closed_pnl": "3104353.14647626",
+      "fees": "13704.47054659",
+      "realized_ex_funding": "3090648.67592967",
+      "funding": "8162.471632",
+      "funding_rows": 1028,
+      "net_with_funding": "3098811.14756167",
+      "open_at_window_end": {
+        "@272": "0.000086572",
+        "@292": "0.00030071",
+        "AAVE": "-25511.08",
+        "ASTER": "-127.0",
+        "BTC": "-0.23052",
+        "ETH": "-24.1495",
+        "VVV": "137.62",
+        "XMR": "-27.534",
+        "xyz:GOOGL": "1802.455",
+        "xyz:NVDA": "71.156",
+        "xyz:XYZ100": "-0.0297"
+      },
+      "first_tx": "0xb5a3fd878fab01ccb71d0448e40392020188006d2aae209e596ca8da4eaedbb7",
+      "last_tx": "0xc8b9e4d5c43a2ca7ca330449580e8702033000bb5f3d4b796c829028833e0692",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 58980 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-5070.358105"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "93948.556208"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2909.565963"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "31169.774488"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "292583.45447353"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "2684737.97899614"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-1467.824462"
+        }
+      ],
+      "fills_file": "hl_fills_0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66.jsonl.gz",
+      "funding_file": "hl_funding_0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66.jsonl.gz",
+      "pages": 390,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66"
+    },
+    {
+      "status": "FULL",
+      "rank": 6,
+      "address": "0x519c721de735f7c9e6146d167852e60d60496a47",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 33,
+          "pnl": "3619295.104301",
+          "roi": "0.4753571986",
+          "vlm": "27773526.9400000013"
+        }
+      },
+      "account_value_at_observation": "21500246.2334770001",
+      "fills": 5411,
+      "fills_served": 5411,
+      "closed_pnl": "2681152.8964220000",
+      "fees": "12643.546347",
+      "realized_ex_funding": "2668509.3500750000",
+      "funding": "-27932.055418",
+      "funding_rows": 1434,
+      "net_with_funding": "2640577.2946570000",
+      "open_at_window_end": {
+        "BTC": "-150.53972",
+        "xyz:CRCL": "6205.348",
+        "xyz:GOOGL": "15398.859",
+        "xyz:MU": "5906.095",
+        "xyz:NVDA": "5599.933"
+      },
+      "first_tx": "0x0b2f38456fa666fe0ca80448eb179a02034601020aa985d0aef7e3982eaa40e8",
+      "last_tx": "0x2dbe8431afcf75582f38044956e7400205f400174ac2942ad1872f846ec34f42",
+      "coverage_reason": "0 capped cycles of 381; no gap after any exceeds the address's own largest gap 123714 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-11545.635919"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-5034.628776"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "4662.375104"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "834387.7835940000"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "1900911.973320"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-72006.011459"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-10798.561207"
+        }
+      ],
+      "fills_file": "hl_fills_0x519c721de735f7c9e6146d167852e60d60496a47.jsonl.gz",
+      "funding_file": "hl_funding_0x519c721de735f7c9e6146d167852e60d60496a47.jsonl.gz",
+      "pages": 383,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x519c721de735f7c9e6146d167852e60d60496a47"
+    },
+    {
+      "status": "FULL",
+      "rank": 7,
+      "address": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 74,
+          "pnl": "1578922.624936",
+          "roi": "0.8644637845",
+          "vlm": "114948805.5400000066"
+        }
+      },
+      "account_value_at_observation": "6434173.833141",
+      "fills": 10215,
+      "fills_served": 10215,
+      "closed_pnl": "2297727.0208216301",
+      "fees": "5131.46844738",
+      "realized_ex_funding": "2292595.5523742501",
+      "funding": "12391.226462",
+      "funding_rows": 1048,
+      "net_with_funding": "2304986.7788362501",
+      "open_at_window_end": {
+        "BTC": "-160.40801",
+        "ETH": "-3459.7691",
+        "HYPE": "-68745.25",
+        "PUMP": "816150.0",
+        "ZEC": "3911.08",
+        "xyz:AMD": "-162.361",
+        "xyz:AMZN": "8899.115",
+        "xyz:ANT": "-4554.85",
+        "xyz:GOOGL": "10862.395",
+        "xyz:META": "-12497.422",
+        "xyz:MSFT": "-5858.702",
+        "xyz:NVDA": "-430.830",
+        "xyz:SKHX": "4000.000"
+      },
+      "first_tx": "0x274a5917d5d9623628c40448f9798302016e00fd70dc8108cb13046a94dd3c20",
+      "last_tx": "0x0ed6f48f1617472f105004495c6f9f0186000c74b11a6601b29f9fe1d51b2119",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 110807 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "2719.824120"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "34897.371285"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "38704.2720580001"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "74021.194101"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "1008129.528948"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "1145770.74594325"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "743.842381"
+        }
+      ],
+      "fills_file": "hl_fills_0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5.jsonl.gz",
+      "funding_file": "hl_funding_0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5"
+    },
+    {
+      "status": "FULL",
+      "rank": 8,
+      "address": "0x77eeda199553e33b246e4b4666849b9ad0972902",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 56,
+          "pnl": "2113445.0696530002",
+          "roi": "0.4201068007",
+          "vlm": "147910368.7199999988"
+        }
+      },
+      "account_value_at_observation": "12837801.4930009991",
+      "fills": 5939,
+      "fills_served": 5939,
+      "closed_pnl": "1571376.5677359998",
+      "fees": "23211.176397",
+      "realized_ex_funding": "1548165.3913389998",
+      "funding": "-11150.501037",
+      "funding_rows": 3119,
+      "net_with_funding": "1537014.8903019998",
+      "open_at_window_end": {
+        "APE": "-102137.1",
+        "AR": "-113.01",
+        "BABY": "-25732.0",
+        "BIO": "345658.0",
+        "BTC": "-226.66661",
+        "ENS": "-14.21",
+        "ETH": "-7014.9203",
+        "GAS": "-1192.5",
+        "HEMI": "-71178.0",
+        "ICP": "-1667.4",
+        "JTO": "616.0",
+        "LTC": "219.79",
+        "MEGA": "-9650.0",
+        "MET": "18027.0",
+        "MORPHO": "10888.4",
+        "NIL": "-16807.0",
+        "PENGU": "-2595473.0",
+        "PUMP": "-402496293.0",
+        "SOL": "-63385.70",
+        "WLD": "-3934549.2000000002",
+        "XRP": "8895.0",
+        "ZEC": "-1334.17",
+        "ZRO": "1321.7"
+      },
+      "first_tx": "0xe61c42cd4e8d5a8ce7950448f1904e0204fa00b2e980795e89e4ee200d813477",
+      "last_tx": "0xe324c94ec9fcd1f7e49e044942e5eb0203f8003464fff0c986ed74a188f0abe2",
+      "coverage_reason": "0 capped cycles of 382; no gap after any exceeds the address's own largest gap 73661 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-2223.656023"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-8083.377171"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "-3312.267537"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "5434.708937"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "519509.228097"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "1029808.4770659998"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-4118.223067"
+        }
+      ],
+      "fills_file": "hl_fills_0x77eeda199553e33b246e4b4666849b9ad0972902.jsonl.gz",
+      "funding_file": "hl_funding_0x77eeda199553e33b246e4b4666849b9ad0972902.jsonl.gz",
+      "pages": 383,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x77eeda199553e33b246e4b4666849b9ad0972902"
+    },
+    {
+      "status": "FULL",
+      "rank": 9,
+      "address": "0x72774e2fe1992d5da8c6e9cef73fd2ab980c0b98",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 53,
+          "pnl": "2234382.5227490002",
+          "roi": "0.632494026",
+          "vlm": "27169856.8900000006"
+        }
+      },
+      "account_value_at_observation": "4957036.4781219997",
+      "fills": 6052,
+      "fills_served": 6052,
+      "closed_pnl": "1222947.277061",
+      "fees": "6741.004177",
+      "realized_ex_funding": "1216206.272884",
+      "funding": "2422.575010",
+      "funding_rows": 1364,
+      "net_with_funding": "1218628.847894",
+      "open_at_window_end": {
+        "BTC": "-14.69670",
+        "LIT": "-83800.0",
+        "PUMP": "-103227983.0",
+        "SOL": "-6435.62",
+        "ZEC": "-1457.85",
+        "xyz:ANT": "40.72",
+        "xyz:MU": "47.363",
+        "xyz:NVDA": "1245.212",
+        "xyz:SKHX": "141.356",
+        "xyz:SNDK": "-39.869",
+        "xyz:XYZ100": "37.2370"
+      },
+      "first_tx": "0x3f564e7327336f9040d00448e6561e0202ad0058c2368e62e31ef9c5e637497a",
+      "last_tx": "0x8a19c4442498658c8b9304495471cb0201d20029bf9b845e2de26f96e39c3f77",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 45066 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "61609.331202"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "1187471.191488"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "10737.486526"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "29564.984588"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "64592.842111"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-138314.218576"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "2967.230555"
+        }
+      ],
+      "fills_file": "hl_fills_0x72774e2fe1992d5da8c6e9cef73fd2ab980c0b98.jsonl.gz",
+      "funding_file": "hl_funding_0x72774e2fe1992d5da8c6e9cef73fd2ab980c0b98.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x72774e2fe1992d5da8c6e9cef73fd2ab980c0b98"
+    },
+    {
+      "status": "FULL",
+      "rank": 10,
+      "address": "0xebe126adabe1a8f08d3ce53b45e7cc994ca14070",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 47,
+          "pnl": "2621901.562463",
+          "roi": "0.3098101961",
+          "vlm": "31980951.0599999987"
+        }
+      },
+      "account_value_at_observation": "24293537.0391609967",
+      "fills": 17506,
+      "fills_served": 17506,
+      "closed_pnl": "1128470.456164",
+      "fees": "815.048970",
+      "realized_ex_funding": "1127655.407194",
+      "funding": "60995.967224",
+      "funding_rows": 3038,
+      "net_with_funding": "1188651.374418",
+      "open_at_window_end": {
+        "io:NBIS": "-1000.00",
+        "io:OAI": "25.147",
+        "xyz:ANT": "50.0",
+        "xyz:BRENTOIL": "-354317.60",
+        "xyz:CL": "-121000.008",
+        "xyz:COPPER": "70887.51",
+        "xyz:COST": "-44.22",
+        "xyz:KSTR": "-139.54",
+        "xyz:NATGAS": "1.4"
+      },
+      "first_tx": "0x5e99bd96c09ebb4560130448e2b0ed020a68007c5b91da17026268e97f929530",
+      "last_tx": "0x8a07c420b413151f8b810449628fc80204d900064f1633f12dd06f737316ef0a",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 26087 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "21817.465488"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "352719.346742"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "52489.919403"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "84810.572783"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "670072.911572"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "3176.543293"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "3564.615137"
+        }
+      ],
+      "fills_file": "hl_fills_0xebe126adabe1a8f08d3ce53b45e7cc994ca14070.jsonl.gz",
+      "funding_file": "hl_funding_0xebe126adabe1a8f08d3ce53b45e7cc994ca14070.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xebe126adabe1a8f08d3ce53b45e7cc994ca14070"
+    },
+    {
+      "status": "FULL",
+      "rank": 11,
+      "address": "0xbfc79c444c41a74516bf31237ebf586a231480b4",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 28,
+          "pnl": "4002356.5325620002",
+          "roi": "1.9116064997",
+          "vlm": "6524801.0599999996"
+        }
+      },
+      "account_value_at_observation": "4244422.5007239999",
+      "fills": 8697,
+      "fills_served": 8697,
+      "closed_pnl": "790532.006982",
+      "fees": "735.301932",
+      "realized_ex_funding": "789796.705050",
+      "funding": "8802.887392",
+      "funding_rows": 2450,
+      "net_with_funding": "798599.592442",
+      "open_at_window_end": {
+        "AAVE": "-3649.68",
+        "BTC": "-90.12723",
+        "CFX": "-962.0",
+        "LIT": "1345.0"
+      },
+      "first_tx": "0x45ed275e55f1de2447660448e1e16c0207730043f0f4fcf6e9b5d2b114f5b80e",
+      "last_tx": "0xc87acc7f1867a742c9f40449624fa402021a0064b36ac6146c4377d1d76b812d",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 362744 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "16959.164522"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "2718.540140"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2613.998920"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "1684.687238"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "183879.667000"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "413952.534767"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "176790.999855"
+        }
+      ],
+      "fills_file": "hl_fills_0xbfc79c444c41a74516bf31237ebf586a231480b4.jsonl.gz",
+      "funding_file": "hl_funding_0xbfc79c444c41a74516bf31237ebf586a231480b4.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xbfc79c444c41a74516bf31237ebf586a231480b4"
+    },
+    {
+      "status": "FULL",
+      "rank": 12,
+      "address": "0x833b99b27dac651d02080f5e220e929df891db06",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 90,
+          "pnl": "1331764.1241939999",
+          "roi": "1.1586351513",
+          "vlm": "8176202.2699999996"
+        }
+      },
+      "account_value_at_observation": "537930.5847",
+      "fills": 4055,
+      "fills_served": 4055,
+      "closed_pnl": "776261.165872",
+      "fees": "2494.644691",
+      "realized_ex_funding": "773766.521181",
+      "funding": "11219.586318",
+      "funding_rows": 831,
+      "net_with_funding": "784986.107499",
+      "open_at_window_end": {
+        "BTC": "-54.69047",
+        "XMR": "-468.260",
+        "io:NVDA": "-500.00",
+        "xyz:NVDA": "-1000.000",
+        "xyz:SP500": "-1000.000",
+        "xyz:XYZ100": "-340.0000"
+      },
+      "first_tx": "0x5c5ab81c94bb5f275dd40448e968f702054800022fbe7df90023636f53bf3912",
+      "last_tx": "0xaff740797b858cbeb170044962a4da02048e005f1688ab9053bfebcc3a8966a9",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 36543 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-96780.249032"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "419.917792"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2212.666759"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "3204.137439"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "389426.362924"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "183700.351274"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "302802.920343"
+        }
+      ],
+      "fills_file": "hl_fills_0x833b99b27dac651d02080f5e220e929df891db06.jsonl.gz",
+      "funding_file": "hl_funding_0x833b99b27dac651d02080f5e220e929df891db06.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x833b99b27dac651d02080f5e220e929df891db06"
+    },
+    {
+      "status": "FULL",
+      "rank": 13,
+      "address": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 96,
+          "pnl": "1268959.3626890001",
+          "roi": "0.5038844398",
+          "vlm": "4599321.96"
+        }
+      },
+      "account_value_at_observation": "3038904.943767",
+      "fills": 1404,
+      "fills_served": 1404,
+      "closed_pnl": "622616.255411",
+      "fees": "304.315441",
+      "realized_ex_funding": "622311.939970",
+      "funding": "23786.674194",
+      "funding_rows": 1078,
+      "net_with_funding": "646098.614164",
+      "open_at_window_end": {
+        "ZRO": "-130432.2",
+        "xyz:GOLD": "-3500.000"
+      },
+      "first_tx": "0x8634aa01529251f887ae0448e21d230204fa00e6ed9570ca29fd555411962be3",
+      "last_tx": "0xc602996823777a54c77c04496171dd020216004dbe7a992669cb44bae27b543f",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 41101 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "4233.547013"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "6877.641927"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "620184.383157"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "4415.793413"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "7347.771622"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "3207.924819"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-168.447787"
+        }
+      ],
+      "fills_file": "hl_fills_0x7a6d5fc57f6906f337c48fe2763c3a501304f79c.jsonl.gz",
+      "funding_file": "hl_funding_0x7a6d5fc57f6906f337c48fe2763c3a501304f79c.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x7a6d5fc57f6906f337c48fe2763c3a501304f79c"
+    },
+    {
+      "status": "FULL",
+      "rank": 14,
+      "address": "0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 60,
+          "pnl": "2035864.4279519999",
+          "roi": "0.5531035997",
+          "vlm": "9911955.4000000004"
+        }
+      },
+      "account_value_at_observation": "3216664.930166",
+      "fills": 774,
+      "fills_served": 774,
+      "closed_pnl": "647457.370710",
+      "fees": "2078.444784",
+      "realized_ex_funding": "645378.925926",
+      "funding": "-4118.667243",
+      "funding_rows": 336,
+      "net_with_funding": "641260.258683",
+      "open_at_window_end": {
+        "ETH": "-5055.8151"
+      },
+      "first_tx": "0x8edfffa3bff3564a90590448e938fc02054300895af6751c32a8aaf67ef73035",
+      "last_tx": "0x7f3b44e3aaeb3afe80b504494e5f7e01c0005cc945ee59d02303f03669ef14e9",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 166130 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "26438.292966"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "103420.324094"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "23532.646565"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "717.223913"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "466437.155719"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "21822.547492"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-1107.932066"
+        }
+      ],
+      "fills_file": "hl_fills_0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6.jsonl.gz",
+      "funding_file": "hl_funding_0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6"
+    },
+    {
+      "status": "FULL",
+      "rank": 15,
+      "address": "0xc30c7ea910a71ce06ae840868b0c7e47616ba4c9",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 97,
+          "pnl": "1254557.1816160001",
+          "roi": "0.9530076151",
+          "vlm": "10071139.0399999991"
+        }
+      },
+      "account_value_at_observation": "1149776.4473910001",
+      "fills": 1589,
+      "fills_served": 1589,
+      "closed_pnl": "480194.376912",
+      "fees": "2178.901429",
+      "realized_ex_funding": "478015.475483",
+      "funding": "1706.874645",
+      "funding_rows": 423,
+      "net_with_funding": "479722.350128",
+      "open_at_window_end": {
+        "BTC": "-32.64206",
+        "ETH": "-41.6121",
+        "XRP": "-2014055.0",
+        "ZEC": "-26.61"
+      },
+      "first_tx": "0x589e9572c60f19105a180448e2432f02030d0058610237e2fc6740c58502f2fa",
+      "last_tx": "0x73db76e188ac314c75550449629aa602013400c723af501e17a4223447a00b37",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 74413 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "1073.055661"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-797.545523"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "7444.710912"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "121027.596298"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "223517.614433"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "127936.579251"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-479.660904"
+        }
+      ],
+      "fills_file": "hl_fills_0xc30c7ea910a71ce06ae840868b0c7e47616ba4c9.jsonl.gz",
+      "funding_file": "hl_funding_0xc30c7ea910a71ce06ae840868b0c7e47616ba4c9.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xc30c7ea910a71ce06ae840868b0c7e47616ba4c9"
+    },
+    {
+      "status": "FULL",
+      "rank": 16,
+      "address": "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 83,
+          "pnl": "1445300.1626250001",
+          "roi": "0.2459259946",
+          "vlm": "4536043.9199999999"
+        }
+      },
+      "account_value_at_observation": "7322272.0752729997",
+      "fills": 3267,
+      "fills_served": 3267,
+      "closed_pnl": "461830.079685",
+      "fees": "625.190219",
+      "realized_ex_funding": "461204.889466",
+      "funding": "6676.545900",
+      "funding_rows": 3894,
+      "net_with_funding": "467881.435366",
+      "open_at_window_end": {
+        "AERO": "-1.0",
+        "BERA": "1197.9",
+        "BTC": "-0.33828",
+        "CFX": "-676798.0",
+        "GRASS": "-644055.0",
+        "PUMP": "-10316827.0",
+        "RENDER": "-453.2",
+        "TAO": "-542.304",
+        "UNI": "-54.5",
+        "VVV": "-12668.30",
+        "XMR": "-78.723",
+        "ZEC": "-2456.58",
+        "xyz:COST": "45.1100",
+        "xyz:STRC": "4.4"
+      },
+      "first_tx": "0xa4d65841f22be075a6500448ed510e02058400278d2eff47489f0394b12fba60",
+      "last_tx": "0x84ff485bda1e12c3867904493a8ed902052400417511319528c7f3ae9911ecae",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 151623 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "211060.469905"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "14499.908996"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "1188.000845"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "182108.576657"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "58017.153877"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "608.847848"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "398.477238"
+        }
+      ],
+      "fills_file": "hl_fills_0x5bc43f38c2ddcd85857f218674cd384f172c3b0c.jsonl.gz",
+      "funding_file": "hl_funding_0x5bc43f38c2ddcd85857f218674cd384f172c3b0c.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x5bc43f38c2ddcd85857f218674cd384f172c3b0c"
+    },
+    {
+      "status": "FULL",
+      "rank": 17,
+      "address": "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 93,
+          "pnl": "1302348.207192",
+          "roi": "0.578253706",
+          "vlm": "62103431.200000003"
+        }
+      },
+      "account_value_at_observation": "2272434.5254890001",
+      "fills": 153896,
+      "fills_served": 153896,
+      "closed_pnl": "442024.716222",
+      "fees": "14319.445390",
+      "realized_ex_funding": "427705.270832",
+      "funding": "9895.709926",
+      "funding_rows": 13952,
+      "net_with_funding": "437600.980758",
+      "open_at_window_end": {
+        "AAVE": "14086.15",
+        "ADA": "214347.0",
+        "AERO": "323287.0",
+        "ARB": "-528172.5",
+        "ASTER": "-7162.0",
+        "AVAX": "-15203.54",
+        "BCH": "-139.484",
+        "BNB": "-178.496",
+        "BTC": "-14.03340",
+        "CC": "1089216.0",
+        "COMP": "-10.80",
+        "CRV": "-589259.8",
+        "DOGE": "10036015.0",
+        "DOT": "-251041.9",
+        "EIGEN": "983689.14",
+        "ENA": "-1299078.0",
+        "ETH": "132.9481",
+        "ETHFI": "-60225.4",
+        "FARTCOIN": "380410.0",
+        "FIL": "550968.6",
+        "GRAM": "634886.0",
+        "GRASS": "37178.3",
+        "GRIFFAIN": "6702537.0",
+        "HBAR": "4431457.0",
+        "HYPE": "203.64",
+        "ICP": "-25304.0",
+        "JTO": "-15777.0",
+        "JUP": "1395155.0",
+        "LDO": "-3615.7",
+        "LINK": "-28590.8",
+        "LIT": "-94182.0",
+        "LTC": "155.63",
+        "MET": "1074259.0",
+        "MON": "-28822096.0",
+        "MORPHO": "107517.0",
+        "NEAR": "1445.4",
+        "ONDO": "168666.0",
+        "OP": "194213.3",
+        "PAXG": "4.889",
+        "PENGU": "4585422.0",
+        "PUMP": "-4639158.0",
+        "PYTH": "-235658.0",
+        "RENDER": "-6165.6",
+        "SOL": "968.70",
+        "SPX": "33267.1",
+        "STBL": "-1022476.0",
+        "STRK": "-7185085.3000000004",
+        "SUI": "241782.6",
+        "TAO": "5146.148",
+        "TIA": "-172376.8",
+        "TRUMP": "137321.3",
+        "TRX": "-3285570.0",
+        "UNI": "88977.5",
+        "VVV": "7071.85",
+        "W": "6418084.1",
+        "WIF": "241237.0",
+        "WLD": "-3085152.2000000002",
+        "XMR": "-581.496",
+        "XPL": "1426411.0",
+        "XRP": "4762.0",
+        "ZEC": "-693.45",
+        "ZRO": "10077.4",
+        "kBONK": "75355752.0",
+        "kSHIB": "-3510954.0",
+        "xyz:AAPL": "-101.578",
+        "xyz:AMZN": "277.951",
+        "xyz:ANT": "2566.43",
+        "xyz:BRENTOIL": "109.48",
+        "xyz:CL": "121.686",
+        "xyz:CRCL": "1505.753",
+        "xyz:DRAM": "-2126.4",
+        "xyz:GOLD": "-28.1970",
+        "xyz:GOOGL": "-275.952",
+        "xyz:INTC": "28.03",
+        "xyz:META": "-131.079",
+        "xyz:MSFT": "86.031",
+        "xyz:MU": "-120.048",
+        "xyz:NVDA": "1396.255",
+        "xyz:SILVER": "1319.52",
+        "xyz:SKHY": "690.22",
+        "xyz:SNDK": "1211.44",
+        "xyz:SPCX": "-580.03",
+        "xyz:TSLA": "210.641"
+      },
+      "first_tx": "0x514700129b2e2e9352c00448e1c71602026c00f836214d65f50fab655a22087d",
+      "last_tx": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 1357 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-37140.819391"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-394069.203693"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "8797.939087"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "142208.412878"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "224045.153319"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "350687.211904"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "143072.286654"
+        }
+      ],
+      "fills_file": "hl_fills_0x27c9fa86c91b84ddfa15de58c482ff662498d65d.jsonl.gz",
+      "funding_file": "hl_funding_0x27c9fa86c91b84ddfa15de58c482ff662498d65d.jsonl.gz",
+      "pages": 394,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x27c9fa86c91b84ddfa15de58c482ff662498d65d"
+    },
+    {
+      "status": "FULL",
+      "rank": 18,
+      "address": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 95,
+          "pnl": "1269828.5801319999",
+          "roi": "0.6440315267",
+          "vlm": "978317.11"
+        }
+      },
+      "account_value_at_observation": "1705158.346377",
+      "fills": 1038,
+      "fills_served": 1038,
+      "closed_pnl": "403564.854120",
+      "fees": "116.764993",
+      "realized_ex_funding": "403448.089127",
+      "funding": "3833.885065",
+      "funding_rows": 3696,
+      "net_with_funding": "407281.974192",
+      "open_at_window_end": {
+        "ETH": "-748.0000",
+        "XMR": "-214.153"
+      },
+      "first_tx": "0xf5fd65655b7d3b03f7770448eadda902019a004af67059d699c610b81a7114ee",
+      "last_tx": "0x3e4dba52cda3c9933fc704494b9df401fe00d23868a6e865e21665a58ca7a37d",
+      "coverage_reason": "0 capped cycles of 382; no gap after any exceeds the address's own largest gap 257547 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "358878.057759"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "961.766271"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "46049.755131"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "915.809636"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "369.967181"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "53.006225"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "53.611989"
+        }
+      ],
+      "fills_file": "hl_fills_0xc435249d0e837efa5eb431ad74c9fa8889f2c905.jsonl.gz",
+      "funding_file": "hl_funding_0xc435249d0e837efa5eb431ad74c9fa8889f2c905.jsonl.gz",
+      "pages": 383,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xc435249d0e837efa5eb431ad74c9fa8889f2c905"
+    },
+    {
+      "status": "FULL",
+      "rank": 19,
+      "address": "0x54c5b295195ffa2613ab4f3893b29afdb8a49558",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 63,
+          "pnl": "1992306.1947629999",
+          "roi": "1.7145255924",
+          "vlm": "269026658.4499999881"
+        }
+      },
+      "account_value_at_observation": "144319.198757",
+      "fills": 10610,
+      "fills_served": 10610,
+      "closed_pnl": "369944.56991701",
+      "fees": "44617.95221995",
+      "realized_ex_funding": "325326.61769706",
+      "funding": "10510.756460",
+      "funding_rows": 148,
+      "net_with_funding": "335837.37415706",
+      "open_at_window_end": {
+        "@151": "0.00000217"
+      },
+      "first_tx": "0xd4440f4ca7145011d5bd0448e381d60218c3003242176ee3780cba9f661829fc",
+      "last_tx": "0xaa0b7c1e3aeed5dcab85044953c6860198009403d5e1f4ae4dd42770f9e2afc7",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 91432 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-160956.213320"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-133889.768759"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "5042.952588"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "286648.279513"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "3800.623512"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "62560.929015"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "272630.57160806"
+        }
+      ],
+      "fills_file": "hl_fills_0x54c5b295195ffa2613ab4f3893b29afdb8a49558.jsonl.gz",
+      "funding_file": "hl_funding_0x54c5b295195ffa2613ab4f3893b29afdb8a49558.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x54c5b295195ffa2613ab4f3893b29afdb8a49558"
+    },
+    {
+      "status": "FULL",
+      "rank": 20,
+      "address": "0x2e30c32738a28833e3d85189c04895c25ee54cb5",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 80,
+          "pnl": "1484002.4496220001",
+          "roi": "0.4353646203",
+          "vlm": "85728130.7300000042"
+        }
+      },
+      "account_value_at_observation": "6894236.0609229999",
+      "fills": 15952,
+      "fills_served": 15952,
+      "closed_pnl": "335537.617331",
+      "fees": "13730.479849",
+      "realized_ex_funding": "321807.137482",
+      "funding": "3291.561356",
+      "funding_rows": 840,
+      "net_with_funding": "325098.698838",
+      "open_at_window_end": {
+        "BTC": "-12.35784",
+        "ETH": "-639.2997",
+        "SOL": "-6610.84",
+        "XRP": "-192604.0",
+        "ZEC": "-668.41"
+      },
+      "first_tx": "0x23aa899afe8a47bf25240448e1d4c402032c0080998d6691c77334edbd8e21a9",
+      "last_tx": "0xfa454611708d248efbbf044962b5ed0201bf00f70b8043619e0df1642f80fe79",
+      "coverage_reason": "0 capped cycles of 382; no gap after any exceeds the address's own largest gap 11205 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-12972.125159"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-59948.533805"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2626.617380"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "6396.499444"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "362492.397516"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "75585.661173"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-49081.817711"
+        }
+      ],
+      "fills_file": "hl_fills_0x2e30c32738a28833e3d85189c04895c25ee54cb5.jsonl.gz",
+      "funding_file": "hl_funding_0x2e30c32738a28833e3d85189c04895c25ee54cb5.jsonl.gz",
+      "pages": 383,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x2e30c32738a28833e3d85189c04895c25ee54cb5"
+    },
+    {
+      "status": "FULL",
+      "rank": 21,
+      "address": "0xe2ad376800c2da03d611700ffc1d013090733c8c",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 49,
+          "pnl": "2308300.8765170001",
+          "roi": "1.0459807716",
+          "vlm": "68711136.9399999976"
+        }
+      },
+      "account_value_at_observation": "4959028.3552689999",
+      "fills": 2523,
+      "fills_served": 2523,
+      "closed_pnl": "261637.251028",
+      "fees": "4757.972601",
+      "realized_ex_funding": "256879.278427",
+      "funding": "43676.137761",
+      "funding_rows": 314,
+      "net_with_funding": "300555.416188",
+      "open_at_window_end": {
+        "ZEC": "-1908.71",
+        "xyz:ANT": "-37360.69",
+        "xyz:NVDA": "-135536.913",
+        "xyz:SOXL": "-39823.84"
+      },
+      "first_tx": "0x8039b241227c63d081b30448ee78ac02033b0026bd7f82a224025d93e1703dbb",
+      "last_tx": "0x9829f7c702060ece99a304493946ac02089c00ac9d092da03bf2a319c109e8b9",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 165900 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "320465.224948"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-69578.427352"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "3213.785623"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "7303.168487"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "21931.669295"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "6193.052778"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "11026.942409"
+        }
+      ],
+      "fills_file": "hl_fills_0xe2ad376800c2da03d611700ffc1d013090733c8c.jsonl.gz",
+      "funding_file": "hl_funding_0xe2ad376800c2da03d611700ffc1d013090733c8c.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xe2ad376800c2da03d611700ffc1d013090733c8c"
+    },
+    {
+      "status": "FULL",
+      "rank": 22,
+      "address": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 25,
+          "pnl": "4312125.0555849997",
+          "roi": "1.4954099309",
+          "vlm": "4638741.3100000005"
+        }
+      },
+      "account_value_at_observation": "9213051.066447001",
+      "fills": 4475,
+      "fills_served": 4475,
+      "closed_pnl": "282676.18459453",
+      "fees": "2119.0612678186",
+      "realized_ex_funding": "280557.1233267114",
+      "funding": "15488.573703",
+      "funding_rows": 3349,
+      "net_with_funding": "296045.6970297114",
+      "open_at_window_end": {
+        "@107": "3025.29662154",
+        "@142": "10.0001041815",
+        "@151": "309.81977427",
+        "@156": "1208.87088638",
+        "@162": "2364122.2080159999",
+        "@188": "16648955.3965390008",
+        "@206": "29390.879391",
+        "@210": "20943.598751",
+        "@243": "14010.996174",
+        "@272": "0.906831082",
+        "@306": "0.05842226",
+        "AVAX": "-133.81",
+        "BTC": "-224.15896",
+        "CASHCAT": "-1274848.0",
+        "ENA": "-30884.0",
+        "ETH": "-1165.6769",
+        "FARTCOIN": "-2348298.2000000002",
+        "HYPE": "-9183.53",
+        "MON": "-33104.0",
+        "PUMP": "-20182986.0",
+        "PURR": "-8866123.0",
+        "PURR/USDC": "8878465.8762299996",
+        "SOL": "-7198.08",
+        "XPL": "-20502.0",
+        "ZEC": "2.59",
+        "xyz:ANT": "522.48"
+      },
+      "first_tx": "0x51795111b7bb299852f30448ed4a8d02088a00f752be486af541fc6476bf0382",
+      "last_tx": "0x1fab42c024ad5bb521240449481fef020ec700a5bfa07a87c373ee12e3a1359f",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 53743 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "58356.1868254475"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "5908.1747893481"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "3873.4493808486"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "-10195.3553803511"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "237890.9010831283"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "189.74619329"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "22.594138"
+        }
+      ],
+      "fills_file": "hl_fills_0x6859da14835424957a1e6b397d8026b1d9ff7e1e.jsonl.gz",
+      "funding_file": "hl_funding_0x6859da14835424957a1e6b397d8026b1d9ff7e1e.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x6859da14835424957a1e6b397d8026b1d9ff7e1e"
+    },
+    {
+      "status": "FULL",
+      "rank": 23,
+      "address": "0xacb66d1996501bcc82a0e7819c9e041599f5efbd",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 72,
+          "pnl": "1744519.0592670001",
+          "roi": "0.4745783272",
+          "vlm": "199545.57"
+        }
+      },
+      "account_value_at_observation": "7316513.4103610003",
+      "fills": 315,
+      "fills_served": 315,
+      "closed_pnl": "232900.795420",
+      "fees": "2299.722152",
+      "realized_ex_funding": "230601.073268",
+      "funding": "36779.736114",
+      "funding_rows": 2812,
+      "net_with_funding": "267380.809382",
+      "open_at_window_end": {
+        "BTC": "-40.68140"
+      },
+      "first_tx": "0x4a7d45779cf9ac804bf70449007692020925005d37fccb52ee45f0ca5bfd866a",
+      "last_tx": "0x9fa7e0ff4e3d0caea121044900a3e502057a00e4e9302b8043708c520d30e699",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 143461 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "5541.964497"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "238421.625678"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "7392.716121"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "7477.950040"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "7305.516565"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "1772.968685"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-531.932204"
+        }
+      ],
+      "fills_file": "hl_fills_0xacb66d1996501bcc82a0e7819c9e041599f5efbd.jsonl.gz",
+      "funding_file": "hl_funding_0xacb66d1996501bcc82a0e7819c9e041599f5efbd.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xacb66d1996501bcc82a0e7819c9e041599f5efbd"
+    },
+    {
+      "status": "FULL",
+      "rank": 24,
+      "address": "0xbe19541903f64af97bcf8436f4d15bf3a56b8bd1",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 57,
+          "pnl": "2109399.6642530002",
+          "roi": "0.5360450471",
+          "vlm": "0.0"
+        }
+      },
+      "account_value_at_observation": "26148000.3862410001",
+      "fills": 563,
+      "fills_served": 563,
+      "closed_pnl": "229428.52268",
+      "fees": "31.343500",
+      "realized_ex_funding": "229397.179180",
+      "funding": "920.747644",
+      "funding_rows": 1176,
+      "net_with_funding": "230317.926824",
+      "open_at_window_end": {
+        "LIT": "-781762.0"
+      },
+      "first_tx": "0x2e4552e6d932bd8a2fbf0448ea26fc0201f700cc7435dc5cd20dfe3998369774",
+      "last_tx": "0xfc6bc901f21ba318fde50448ea623802038900e78d1ec1eba0347454b11f7d03",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 39123 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "230053.669119"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-39.485194"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "591.913642"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "1017.114341"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-1294.131948"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-590.256771"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "579.103635"
+        }
+      ],
+      "fills_file": "hl_fills_0xbe19541903f64af97bcf8436f4d15bf3a56b8bd1.jsonl.gz",
+      "funding_file": "hl_funding_0xbe19541903f64af97bcf8436f4d15bf3a56b8bd1.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xbe19541903f64af97bcf8436f4d15bf3a56b8bd1"
+    },
+    {
+      "status": "FULL",
+      "rank": 25,
+      "address": "0xfb941d2344b72ea9101400392b818173772d0ddf",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 71,
+          "pnl": "1754219.972664",
+          "roi": "0.5821443592",
+          "vlm": "50020261.3100000024"
+        }
+      },
+      "account_value_at_observation": "14146807.3685640004",
+      "fills": 2809,
+      "fills_served": 2809,
+      "closed_pnl": "205030.41289910",
+      "fees": "2642.5474245894",
+      "realized_ex_funding": "202387.8654745106",
+      "funding": "13325.203133",
+      "funding_rows": 471,
+      "net_with_funding": "215713.0686075106",
+      "open_at_window_end": {
+        "@107": "0.00894695",
+        "@142": "0.2180558755",
+        "BTC": "1.02915",
+        "HYPE": "842.28",
+        "VVV": "-10916.67",
+        "xyz:SOXL": "-1299.72",
+        "xyz:XYZ100": "-240.5013"
+      },
+      "first_tx": "0xe7de80054f584d37e9580448eb96e002073500eaea5b6c098ba72b580e5c2722",
+      "last_tx": "0x00ad557d77423a130227044939626902099f0063124558e5a47600d0364613fd",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 89475 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "237069.5033330006"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "3889.910982"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "799.582717"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "190986.269288"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-219721.38498649"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "1527.239866"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "1161.947408"
+        }
+      ],
+      "fills_file": "hl_fills_0xfb941d2344b72ea9101400392b818173772d0ddf.jsonl.gz",
+      "funding_file": "hl_funding_0xfb941d2344b72ea9101400392b818173772d0ddf.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xfb941d2344b72ea9101400392b818173772d0ddf"
+    },
+    {
+      "status": "FULL",
+      "rank": 26,
+      "address": "0x3440f23a87f1950e7a88cd248fd270e92d1132c5",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 68,
+          "pnl": "1818408.368279",
+          "roi": "0.8813735081",
+          "vlm": "3374250.23"
+        }
+      },
+      "account_value_at_observation": "1631561.2253040001",
+      "fills": 789,
+      "fills_served": 789,
+      "closed_pnl": "193209.536408",
+      "fees": "140.601143",
+      "realized_ex_funding": "193068.935265",
+      "funding": "3042.087973",
+      "funding_rows": 2016,
+      "net_with_funding": "196111.023238",
+      "open_at_window_end": {
+        "BTC": "-102.94271",
+        "ETH": "-891.5639",
+        "HYPE": "18640.49",
+        "SOL": "-15072.32",
+        "xyz:NVDA": "1962.834"
+      },
+      "first_tx": "0x66f0141d27b10a0168690448ec69f80207330002c2b428d30ab8bf6fe6b4e3ec",
+      "last_tx": "0x201ffd7deaa55f6b2199044960e076020344006385a87e3dc3e8a8d0a9a93955",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 170673 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "3648.138950"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "693.285868"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "1875.995241"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "54765.713737"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "48878.767630"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-1171.534074"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "87420.655886"
+        }
+      ],
+      "fills_file": "hl_fills_0x3440f23a87f1950e7a88cd248fd270e92d1132c5.jsonl.gz",
+      "funding_file": "hl_funding_0x3440f23a87f1950e7a88cd248fd270e92d1132c5.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x3440f23a87f1950e7a88cd248fd270e92d1132c5"
+    },
+    {
+      "status": "FULL",
+      "rank": 27,
+      "address": "0x8cc94dc843e1ea7a19805e0cca43001123512b6a",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 44,
+          "pnl": "2973167.2899549999",
+          "roi": "0.4037376322",
+          "vlm": "6842706.71"
+        }
+      },
+      "account_value_at_observation": "8154323.0031209998",
+      "fills": 70914,
+      "fills_served": 70914,
+      "closed_pnl": "150346.586354",
+      "fees": "2941.485492",
+      "realized_ex_funding": "147405.100862",
+      "funding": "12344.125062",
+      "funding_rows": 23464,
+      "net_with_funding": "159749.225924",
+      "open_at_window_end": {
+        "ADA": "3554836.0",
+        "ALGO": "28179.0",
+        "APE": "27311.2",
+        "ARB": "232504.0",
+        "ASTER": "875343.0",
+        "AVAX": "111926.00",
+        "AVNT": "116766.0",
+        "BABY": "1945924.0",
+        "BCH": "96.803",
+        "BERA": "274414.0",
+        "BLUR": "-7327682.0",
+        "BSV": "-4794.0",
+        "CHIP": "-17793655.0",
+        "DOGE": "14388095.0",
+        "DYM": "634849.0",
+        "ENA": "137100.0",
+        "ETC": "7918.79",
+        "ETHFI": "-207291.0",
+        "FARTCOIN": "27028.0",
+        "FET": "-2781936.0",
+        "FIL": "7830.0",
+        "GRAM": "3.0",
+        "GRASS": "9729.0",
+        "HBAR": "-1976376.0",
+        "HEMI": "-13423827.0",
+        "JUP": "30720.0",
+        "KAITO": "97464.0",
+        "LAYER": "50282.0",
+        "LDO": "-228138.0",
+        "LINK": "22183.5",
+        "LIT": "-23162.0",
+        "LTC": "1110.00",
+        "MON": "-54767340.0",
+        "MORPHO": "-56042.0",
+        "NEAR": "111444.0",
+        "NIL": "-4802739.0",
+        "ONDO": "50445.0",
+        "OP": "77904.0",
+        "ORDI": "-313.45",
+        "PENGU": "3008401.0",
+        "POL": "-2406122.0",
+        "PROVE": "5663.0",
+        "PUMP": "28433170.0",
+        "RESOLV": "-4662550.0",
+        "REZ": "-10954724.0",
+        "S": "5227011.0",
+        "SKY": "78731.0",
+        "STBL": "2192789.0",
+        "STRK": "-27424581.7",
+        "SUI": "182328.0",
+        "SUPER": "-163081.0",
+        "SUSHI": "189388.0",
+        "TAO": "518.00",
+        "TIA": "1661.4",
+        "TNSR": "463388.6",
+        "TRUMP": "180494.0",
+        "UMA": "-2586.0",
+        "UNI": "11361.0",
+        "USELESS": "-2016352.0",
+        "VIRTUAL": "-329284.0",
+        "VVV": "-34719.52",
+        "WIF": "2378.0",
+        "WLD": "121218.0",
+        "XPL": "111808.0",
+        "YGG": "2457043.0",
+        "ZEC": "-826.21",
+        "ZEN": "1498.18",
+        "ZRO": "-599662.0",
+        "kBONK": "-146594580.0",
+        "kFLOKI": "-885624.0",
+        "kPEPE": "-75111385.0"
+      },
+      "first_tx": "0x1b29d5bcb076d0121ca30448e1c6ee02045100a24b79eee4bef2810f6f7aa9fc",
+      "last_tx": "0x5e6e4b5dbe04815d5fe80449629e5f02029d00435907a02f0236f6b07d085b48",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 1561 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "105446.815517"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "21415.149869"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "814.479676"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "6667.515224"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "72843.596222"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-16769.708497"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-30668.622087"
+        }
+      ],
+      "fills_file": "hl_fills_0x8cc94dc843e1ea7a19805e0cca43001123512b6a.jsonl.gz",
+      "funding_file": "hl_funding_0x8cc94dc843e1ea7a19805e0cca43001123512b6a.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x8cc94dc843e1ea7a19805e0cca43001123512b6a"
+    },
+    {
+      "status": "FULL",
+      "rank": 28,
+      "address": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 85,
+          "pnl": "1417221.5415390001",
+          "roi": "0.4518176892",
+          "vlm": "2821857.2799999998"
+        }
+      },
+      "account_value_at_observation": "2053832.379003",
+      "fills": 378,
+      "fills_served": 378,
+      "closed_pnl": "154984.559277",
+      "fees": "210.929078",
+      "realized_ex_funding": "154773.630199",
+      "funding": "2072.106581",
+      "funding_rows": 12957,
+      "net_with_funding": "156845.736780",
+      "open_at_window_end": {
+        "ALGO": "-336522.0",
+        "APEX": "-25581.0",
+        "ARB": "-1100781.2",
+        "DOGE": "-2381194.0",
+        "HYPE": "-9329.87",
+        "LINK": "-11127.8",
+        "LIT": "-31287.0",
+        "PENDLE": "-61258.0",
+        "SUI": "-120069.5",
+        "W": "447464.6",
+        "WIF": "-865890.0",
+        "XMR": "-253.423",
+        "XPL": "-912492.0",
+        "ZEN": "-3580.29",
+        "xyz:ARM": "487.84",
+        "xyz:CRWV": "-1756.97",
+        "xyz:INTC": "-548.75",
+        "xyz:SNDK": "84.528"
+      },
+      "first_tx": "0x584e43ed7c06c84859c80448e60cb402051400d31709e71afc16ef403b0aa232",
+      "last_tx": "0xef9e88016f531125f118044962ab9602032700e70a562ff7936733542e56eb10",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 125835 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "10692.130881"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "18737.726330"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "944.366175"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "889.371268"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "60039.144260"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "64987.771656"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "555.226210"
+        }
+      ],
+      "fills_file": "hl_fills_0xa20fb0c9e04063eec5be286e9269028d966646fa.jsonl.gz",
+      "funding_file": "hl_funding_0xa20fb0c9e04063eec5be286e9269028d966646fa.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xa20fb0c9e04063eec5be286e9269028d966646fa"
+    },
+    {
+      "status": "FULL",
+      "rank": 29,
+      "address": "0x325edd95bb016c36027ce3b9f7595af7094a9564",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 98,
+          "pnl": "1251365.4458629999",
+          "roi": "0.1384153643",
+          "vlm": "34017209.5"
+        }
+      },
+      "account_value_at_observation": "10444803.731036",
+      "fills": 20684,
+      "fills_served": 20684,
+      "closed_pnl": "133639.74041767",
+      "fees": "4968.8216090999",
+      "realized_ex_funding": "128670.9188085701",
+      "funding": "-5675.503980",
+      "funding_rows": 595,
+      "net_with_funding": "122995.4148285701",
+      "open_at_window_end": {
+        "@107": "19.3",
+        "@142": "0.43859",
+        "BTC": "-10.52604",
+        "HYPE": "-5075.09",
+        "SOL": "-413.56",
+        "XRP": "-45406.0",
+        "ZEC": "-613.56",
+        "xyz:MRNA": "-1778.43",
+        "xyz:SKHX": "1.325",
+        "xyz:SOXL": "108.09",
+        "xyz:SPCX": "-1106.11",
+        "xyz:XYZ100": "9.0595"
+      },
+      "first_tx": "0xb45ee2540eb4f3beb5d80448e29a840207670039a9b8129058278da6cdb8cda9",
+      "last_tx": "0x00c127199ec8c2b6023a044961916401b0003eff39cbe188a489d26c5dcc9ca0",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 53178 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "53820.390319"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-127110.37486930"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "20553.300051"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "8345.3051710006"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "165565.5445070666"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "57.1152625629"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "1764.13438724"
+        }
+      ],
+      "fills_file": "hl_fills_0x325edd95bb016c36027ce3b9f7595af7094a9564.jsonl.gz",
+      "funding_file": "hl_funding_0x325edd95bb016c36027ce3b9f7595af7094a9564.jsonl.gz",
+      "pages": 385,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x325edd95bb016c36027ce3b9f7595af7094a9564"
+    },
+    {
+      "status": "FULL",
+      "rank": 30,
+      "address": "0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 59,
+          "pnl": "2064472.998139",
+          "roi": "1.6687525787",
+          "vlm": "63400273.7700000033"
+        }
+      },
+      "account_value_at_observation": "14094626.6659440007",
+      "fills": 34051,
+      "fills_served": 34051,
+      "closed_pnl": "122538.953049",
+      "fees": "5325.519707",
+      "realized_ex_funding": "117213.433342",
+      "funding": "5042.544397",
+      "funding_rows": 1680,
+      "net_with_funding": "122255.977739",
+      "open_at_window_end": {
+        "AAVE": "-1554.19",
+        "BTC": "-206.37958",
+        "DOGE": "-1894725.0",
+        "ETH": "-866.8410",
+        "HYPE": "4592.87",
+        "NEAR": "-86417.7",
+        "SOL": "-22672.29",
+        "WLD": "-165600.5",
+        "XRP": "-258163.0",
+        "ZEC": "-931.34"
+      },
+      "first_tx": "0x9d214efb00cef3319e9b0448e1c3b902036700e09bc2120340e9fa4dbfc2cd1c",
+      "last_tx": "0xcec19ae61b84a006d03b044962b17402020c00cbb687bed8728a4638da8879f1",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 1323 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "237131.568339"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "67828.507193"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "-417.363683"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "18155.210746"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "199704.234155"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-182260.533239"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-217885.645772"
+        }
+      ],
+      "fills_file": "hl_fills_0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c.jsonl.gz",
+      "funding_file": "hl_funding_0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c"
+    },
+    {
+      "status": "FULL",
+      "rank": 31,
+      "address": "0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 29,
+          "pnl": "3945266.1975779999",
+          "roi": "1.0944681455",
+          "vlm": "0.0"
+        }
+      },
+      "account_value_at_observation": "19560161.8946430013",
+      "fills": 127,
+      "fills_served": 127,
+      "closed_pnl": "79757.980917",
+      "fees": "11.591979",
+      "realized_ex_funding": "79746.388938",
+      "funding": "2332.113008",
+      "funding_rows": 1555,
+      "net_with_funding": "82078.501946",
+      "open_at_window_end": {},
+      "first_tx": "0xf3afcbbaffcf1a89f5290449295597020b0100a09ac2395c9778770dbec2f474",
+      "last_tx": "0x8a00ca63fc26b2338b7a04493b046102054500499729d1052dc975b6bb2a8c1e",
+      "coverage_reason": "0 capped cycles of 382; no gap after any exceeds the address's own largest gap 334978 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "740.958595"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "1490.555150"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2120.503853"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "2168.446472"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "78626.333285"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-2536.559221"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-531.736188"
+        }
+      ],
+      "fills_file": "hl_fills_0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11.jsonl.gz",
+      "funding_file": "hl_funding_0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11.jsonl.gz",
+      "pages": 383,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11"
+    },
+    {
+      "status": "FULL",
+      "rank": 32,
+      "address": "0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 32,
+          "pnl": "3653269.7207980002",
+          "roi": "1.9380710312",
+          "vlm": "6539940.2800000003"
+        }
+      },
+      "account_value_at_observation": "11101664.8100320008",
+      "fills": 1785,
+      "fills_served": 1785,
+      "closed_pnl": "42432.077544",
+      "fees": "15625.092899",
+      "realized_ex_funding": "26806.984645",
+      "funding": "32012.292753",
+      "funding_rows": 254,
+      "net_with_funding": "58819.277398",
+      "open_at_window_end": {
+        "ETH": "20.0730"
+      },
+      "first_tx": "0x6d3e66fcdc0ae3606eb80449389c6e0206f200e2770e02321107124f9b0ebd4b",
+      "last_tx": "0x9a95c54988421b929c0f04493b6c340210f8002f23453a643e5e709c4745f57d",
+      "coverage_reason": "0 capped cycles of 382; no gap after any exceeds the address's own largest gap 406519 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "5807.740460"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "4125.220574"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "4390.259983"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "1924.186463"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "30553.605724"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "6788.960981"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "5229.303213"
+        }
+      ],
+      "fills_file": "hl_fills_0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5.jsonl.gz",
+      "funding_file": "hl_funding_0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5"
+    },
+    {
+      "status": "FULL",
+      "rank": 33,
+      "address": "0x404ca2035b37bf2e83505134ebcf8d03babb5f03",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 92,
+          "pnl": "1316189.98343",
+          "roi": "1.1715506333",
+          "vlm": "362832.68"
+        }
+      },
+      "account_value_at_observation": "1044275.221979",
+      "fills": 6748,
+      "fills_served": 6748,
+      "closed_pnl": "46768.730173",
+      "fees": "223.595335",
+      "realized_ex_funding": "46545.134838",
+      "funding": "3360.077354",
+      "funding_rows": 3399,
+      "net_with_funding": "49905.212192",
+      "open_at_window_end": {
+        "AAVE": "-3399.2",
+        "AERO": "-898800.0",
+        "CRV": "-214863.2",
+        "HBAR": "-257430.0",
+        "LDO": "-649458.8",
+        "LINK": "-37608.4",
+        "MON": "-30025674.0",
+        "NEAR": "-109128.1",
+        "PENDLE": "-1414.0",
+        "XMR": "-801.308"
+      },
+      "first_tx": "0x390c23c8c714c9493a850448e46c26020b3300ae6217e81bdcd4cf1b8618a333",
+      "last_tx": "0xffba8fcf798106680134044962ba5702013d00b51484253ba3833b223884e053",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 73151 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "20933.706102"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "19096.147905"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "10302.927907"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "1019.533019"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-173.052740"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-375.561108"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-898.488893"
+        }
+      ],
+      "fills_file": "hl_fills_0x404ca2035b37bf2e83505134ebcf8d03babb5f03.jsonl.gz",
+      "funding_file": "hl_funding_0x404ca2035b37bf2e83505134ebcf8d03babb5f03.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x404ca2035b37bf2e83505134ebcf8d03babb5f03"
+    },
+    {
+      "status": "FULL",
+      "rank": 34,
+      "address": "0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 54,
+          "pnl": "2230243.3720160001",
+          "roi": "1.490919815",
+          "vlm": "8015459.7400000002"
+        }
+      },
+      "account_value_at_observation": "8048430.874144",
+      "fills": 48688,
+      "fills_served": 48688,
+      "closed_pnl": "40604.40363613",
+      "fees": "3972.969205420",
+      "realized_ex_funding": "36631.434430710",
+      "funding": "7281.392344",
+      "funding_rows": 4117,
+      "net_with_funding": "43912.826774710",
+      "open_at_window_end": {
+        "@107": "5637.97395367",
+        "@151": "0.00006078",
+        "@162": "110066.33237",
+        "@184": "2336835.7523762798",
+        "@188": "4530553.7738910001",
+        "@206": "665449.0824449999",
+        "@272": "103.119431791",
+        "@465": "428.71163127",
+        "@496": "39004.82429306",
+        "@700": "0.44251229",
+        "@719": "303.71112486",
+        "ENA": "-665764.0",
+        "FARTCOIN": "-111464.0",
+        "HYPE": "-15540.38",
+        "NEAR": "-38908.1",
+        "PENGU": "-2361275.0",
+        "PUMP": "-110192117.0",
+        "PURR/USDC": "77667.66005",
+        "XMR": "-110.802",
+        "ZEC": "-1133.78",
+        "io:GPRO": "0.4",
+        "para:CRDO": "0.01",
+        "para:NET": "-0.02",
+        "para:SMH": "1.711",
+        "para:STX": "40.567",
+        "para:TER": "-45.93",
+        "para:TREAD": "-1.0",
+        "para:TTWO": "-0.04",
+        "xyz:BX": "3.27",
+        "xyz:PURRDAT": "2.0",
+        "xyz:SOFTBANK": "400.8",
+        "xyz:SPCX": "-429.50"
+      },
+      "first_tx": "0x36efa0c206cc04dd38690448e1c42a0202d200a7a1cf23afdab84c14c5cfdec7",
+      "last_tx": "0x5dbef547d022f2e65f38044962ba850206d1002d6b2611b80187a09a8f26ccd1",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 14415 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "41909.249976495"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "1547.41478037"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2525.17125259"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "2330.39879265"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-6355.310173284"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-269.440711641"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "2225.34285753"
+        }
+      ],
+      "fills_file": "hl_fills_0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1.jsonl.gz",
+      "funding_file": "hl_funding_0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1.jsonl.gz",
+      "pages": 387,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1"
+    },
+    {
+      "status": "FULL",
+      "rank": 35,
+      "address": "0x418aa6bf98a2b2bc93779f810330d88cde488888",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 35,
+          "pnl": "3503927.902977",
+          "roi": "1.0383011756",
+          "vlm": "35563549.8200000003"
+        }
+      },
+      "account_value_at_observation": "3745565.5596400001",
+      "fills": 779,
+      "fills_served": 779,
+      "closed_pnl": "42498.138527",
+      "fees": "33.333742",
+      "realized_ex_funding": "42464.804785",
+      "funding": "31.263096",
+      "funding_rows": 716,
+      "net_with_funding": "42496.067881",
+      "open_at_window_end": {
+        "BTC": "-0.86118",
+        "ENA": "357134.0",
+        "io:ANTH": "2.851"
+      },
+      "first_tx": "0x4c2b18eb4e6af2854da40448e1e67002057e00d0e96e1157eff3c43e0d6ecc6f",
+      "last_tx": "0x11cc9ff10e9162691346044941682902051c00d6a994813bb5954b43cd953c53",
+      "coverage_reason": "0 capped cycles of 382; no gap after any exceeds the address's own largest gap 41617 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "11612.335780"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-861.340187"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "-724.810220"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "10065.913493"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "5537.911579"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "16869.709482"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-3.652046"
+        }
+      ],
+      "fills_file": "hl_fills_0x418aa6bf98a2b2bc93779f810330d88cde488888.jsonl.gz",
+      "funding_file": "hl_funding_0x418aa6bf98a2b2bc93779f810330d88cde488888.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x418aa6bf98a2b2bc93779f810330d88cde488888"
+    },
+    {
+      "status": "FULL",
+      "rank": 36,
+      "address": "0xad59ed47c226987cf458a63428ca10887773ba81",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 39,
+          "pnl": "3225904.1445160001",
+          "roi": "0.3698535117",
+          "vlm": "239609.3"
+        }
+      },
+      "account_value_at_observation": "11948017.2037840001",
+      "fills": 52,
+      "fills_served": 52,
+      "closed_pnl": "24799.370760",
+      "fees": "56.754208",
+      "realized_ex_funding": "24742.616552",
+      "funding": "15268.820015",
+      "funding_rows": 1705,
+      "net_with_funding": "40011.436567",
+      "open_at_window_end": {
+        "ASTER": "77242.0",
+        "BTC": "-0.25000",
+        "ETH": "-5.0000",
+        "SOL": "-150.00",
+        "xyz:GOLD": "10.0000"
+      },
+      "first_tx": "0x214fddb4e6b7076b22c90448e72885020122009a81ba263dc5188907a5bae155",
+      "last_tx": "0x979bc55390298920991504493a3f0602028c00392b2ca7f23b6470a64f2d630b",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 174931 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "11077.268318"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "2458.954786"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2602.389897"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "12080.039202"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "7883.945874"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "2056.587637"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "1852.250853"
+        }
+      ],
+      "fills_file": "hl_fills_0xad59ed47c226987cf458a63428ca10887773ba81.jsonl.gz",
+      "funding_file": "hl_funding_0xad59ed47c226987cf458a63428ca10887773ba81.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xad59ed47c226987cf458a63428ca10887773ba81"
+    },
+    {
+      "status": "FULL",
+      "rank": 37,
+      "address": "0xceec48581b3145a575508719f45da07dc57fa7ce",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 27,
+          "pnl": "4073479.3630340002",
+          "roi": "1.8531383607",
+          "vlm": "11132753.4399999995"
+        }
+      },
+      "account_value_at_observation": "14337559.6262379996",
+      "fills": 496,
+      "fills_served": 496,
+      "closed_pnl": "0.0",
+      "fees": "327.84857630",
+      "realized_ex_funding": "-327.84857630",
+      "funding": "39048.960012",
+      "funding_rows": 168,
+      "net_with_funding": "38721.11143570",
+      "open_at_window_end": {
+        "@107": "3998.09800033",
+        "HYPE": "-323907.95"
+      },
+      "first_tx": "0x3b2bbb8345ef03f43ca50449489b8d0217650068e0e222c6def466d604e2ddde",
+      "last_tx": "0x6de2f33d0064c5906f5c044957eb2b0216b700229b67e46211ab9e8fbf689f7b",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 481502 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "8174.444871"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "5806.283599"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "6179.328857"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "2708.358253"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "4775.621223"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "5197.94635470"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "5879.128278"
+        }
+      ],
+      "fills_file": "hl_fills_0xceec48581b3145a575508719f45da07dc57fa7ce.jsonl.gz",
+      "funding_file": "hl_funding_0xceec48581b3145a575508719f45da07dc57fa7ce.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xceec48581b3145a575508719f45da07dc57fa7ce"
+    },
+    {
+      "status": "FULL",
+      "rank": 38,
+      "address": "0x47f5a6397b79deaaca5c456503e7c1a49357b942",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 65,
+          "pnl": "1926131.0889880001",
+          "roi": "0.5240352043",
+          "vlm": "2681767.75"
+        }
+      },
+      "account_value_at_observation": "2801706.8185450002",
+      "fills": 645,
+      "fills_served": 645,
+      "closed_pnl": "16071.473409",
+      "fees": "168.700834",
+      "realized_ex_funding": "15902.772575",
+      "funding": "1838.541427",
+      "funding_rows": 12305,
+      "net_with_funding": "17741.314002",
+      "open_at_window_end": {
+        "BCH": "-444.019",
+        "CHIP": "-1725429.0",
+        "DOGE": "-1370050.0",
+        "ETC": "-257.09",
+        "HYPE": "4611.64",
+        "LINK": "-21445.7",
+        "PAXG": "47.133",
+        "PNUT": "-1813328.2999999999",
+        "POL": "-55438.0",
+        "POPCAT": "-805560.0",
+        "SPX": "-576388.6",
+        "VVV": "-24643.32",
+        "WLFI": "-387523.0",
+        "ZRO": "-38702.5",
+        "kPEPE": "-172920056.0",
+        "xyz:LITE": "-42.646",
+        "xyz:LLY": "-72.0679",
+        "xyz:META": "-431.166",
+        "xyz:MRVL": "-624.42",
+        "xyz:NBIS": "-1080.30",
+        "xyz:NFLX": "-910.746",
+        "xyz:RKLB": "-1541.23",
+        "xyz:SILVER": "-7192.51"
+      },
+      "first_tx": "0x46582436d80e865747d10448e28ce4020be4001c7301a529ea20cf8997026041",
+      "last_tx": "0x1bc1e39655bc21f91d3b04496245dc02029f007bf0bf40cbbf8a8ee914bffbe3",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 53482 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "1566.937630"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "248.138583"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "9174.166707"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "66265.175876"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "55453.317716"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "6328.859184"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-121295.281694"
+        }
+      ],
+      "fills_file": "hl_fills_0x47f5a6397b79deaaca5c456503e7c1a49357b942.jsonl.gz",
+      "funding_file": "hl_funding_0x47f5a6397b79deaaca5c456503e7c1a49357b942.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x47f5a6397b79deaaca5c456503e7c1a49357b942"
+    },
+    {
+      "status": "FULL",
+      "rank": 39,
+      "address": "0x03ef8f736498047c3349bb2c18311d1bb4a79054",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 64,
+          "pnl": "1969729.947928",
+          "roi": "1.9017441118",
+          "vlm": "989974.27"
+        }
+      },
+      "account_value_at_observation": "11994737.9723269995",
+      "fills": 395,
+      "fills_served": 395,
+      "closed_pnl": "0.0",
+      "fees": "14.53788588",
+      "realized_ex_funding": "-14.53788588",
+      "funding": "16998.550160",
+      "funding_rows": 168,
+      "net_with_funding": "16984.01227412",
+      "open_at_window_end": {
+        "@107": "170.14132653",
+        "HYPE": "-134558.42"
+      },
+      "first_tx": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "last_tx": "0x1293d0ed50f7e091140d0449469d7802016700d2ebfaff63b65c7c400ffbba7b",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 180747 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "3586.453524"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "2547.447148"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2711.116912"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "1188.264298"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "2090.70801107"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "2395.95969805"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "2464.062683"
+        }
+      ],
+      "fills_file": "hl_fills_0x03ef8f736498047c3349bb2c18311d1bb4a79054.jsonl.gz",
+      "funding_file": "hl_funding_0x03ef8f736498047c3349bb2c18311d1bb4a79054.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x03ef8f736498047c3349bb2c18311d1bb4a79054"
+    },
+    {
+      "status": "FULL",
+      "rank": 40,
+      "address": "0x4fd04553468610e5a88a2cffa38e057c954312da",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 69,
+          "pnl": "1765459.1498110001",
+          "roi": "2.0636191856",
+          "vlm": "1333684.8"
+        }
+      },
+      "account_value_at_observation": "10110527.8284140006",
+      "fills": 43499,
+      "fills_served": 43499,
+      "closed_pnl": "0.0",
+      "fees": "123.66277878",
+      "realized_ex_funding": "-123.66277878",
+      "funding": "16008.994880",
+      "funding_rows": 168,
+      "net_with_funding": "15885.33210122",
+      "open_at_window_end": {
+        "@107": "0.21",
+        "HYPE": "-133837.39"
+      },
+      "first_tx": "0x0cfd4099b0b9656d0e760448e1f68d02029a007f4bbc843fb0c5ebec6fbd3f57",
+      "last_tx": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 5546 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "3220.13485501"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "2321.73879776"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2519.66268187"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "1120.53880235"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "1981.86757533"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "2304.32003175"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "2417.06935715"
+        }
+      ],
+      "fills_file": "hl_fills_0x4fd04553468610e5a88a2cffa38e057c954312da.jsonl.gz",
+      "funding_file": "hl_funding_0x4fd04553468610e5a88a2cffa38e057c954312da.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x4fd04553468610e5a88a2cffa38e057c954312da"
+    },
+    {
+      "status": "FULL",
+      "rank": 41,
+      "address": "0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 50,
+          "pnl": "2302519.3368700002",
+          "roi": "1.107508531",
+          "vlm": "2653755.7999999998"
+        }
+      },
+      "account_value_at_observation": "7225176.9527270002",
+      "fills": 12614,
+      "fills_served": 12614,
+      "closed_pnl": "5239.029140",
+      "fees": "2235.9140664298",
+      "realized_ex_funding": "3003.1150735702",
+      "funding": "12659.315541",
+      "funding_rows": 1685,
+      "net_with_funding": "15662.4306145702",
+      "open_at_window_end": {
+        "@107": "10.0",
+        "@142": "0.1",
+        "BTC": "-123.55682",
+        "HYPE": "-117627.54",
+        "xyz:ANT": "5762.22",
+        "xyz:GOOGL": "1816.303",
+        "xyz:META": "102.319",
+        "xyz:MU": "250.333",
+        "xyz:NBIS": "2233.44",
+        "xyz:NVDA": "12408.088",
+        "xyz:SMSN": "1164.927",
+        "xyz:SOXL": "4570.74",
+        "xyz:SPCX": "11080.58"
+      },
+      "first_tx": "0x2e4cf4d4a84684882fc60448f2501602040e00ba4349a35ad215a027674a5e72",
+      "last_tx": "0x21d6b928846e054b23500449483cab020177000e1f61241dc59f647b4361df35",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 90382 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "2894.324182"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "1738.874713"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "1310.0048357279"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "7003.221323"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "1565.76984632"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "219.4061455223"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "930.829569"
+        }
+      ],
+      "fills_file": "hl_fills_0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d.jsonl.gz",
+      "funding_file": "hl_funding_0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d.jsonl.gz",
+      "pages": 387,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d"
+    },
+    {
+      "status": "FULL",
+      "rank": 42,
+      "address": "0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 22,
+          "pnl": "4944757.9360220004",
+          "roi": "1.8045801951",
+          "vlm": "4442851.1100000003"
+        }
+      },
+      "account_value_at_observation": "2411648.201109",
+      "fills": 724,
+      "fills_served": 724,
+      "closed_pnl": "4637.294634",
+      "fees": "664.870373",
+      "realized_ex_funding": "3972.424261",
+      "funding": "6006.801252",
+      "funding_rows": 504,
+      "net_with_funding": "9979.225513",
+      "open_at_window_end": {
+        "BTC": "-99.65601",
+        "ETH": "-6978.8486",
+        "HYPE": "-3475.00"
+      },
+      "first_tx": "0xc8f0ed02d2d9cd80ca6a0448ed0e830208be00e86ddcec526cb9985591dda76b",
+      "last_tx": "0xbc96d80bbda51e54be1004496172cc0205c600f158a83d26605f835e7ca8f83f",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 188204 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "1391.275445"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "1777.962890"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "3450.241416"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "3012.877736"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "402.544544"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-2632.936135"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "2577.259617"
+        }
+      ],
+      "fills_file": "hl_fills_0xfb1898bb5955fdd11704e397104c6a0e0725eb17.jsonl.gz",
+      "funding_file": "hl_funding_0xfb1898bb5955fdd11704e397104c6a0e0725eb17.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xfb1898bb5955fdd11704e397104c6a0e0725eb17"
+    },
+    {
+      "status": "FULL",
+      "rank": 43,
+      "address": "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 77,
+          "pnl": "1549563.872274",
+          "roi": "0.1602097296",
+          "vlm": "8882313.0899999999"
+        }
+      },
+      "account_value_at_observation": "21780003.8474610001",
+      "fills": 8057,
+      "fills_served": 8057,
+      "closed_pnl": "23559.695000",
+      "fees": "180.708972",
+      "realized_ex_funding": "23378.986028",
+      "funding": "-15690.558341",
+      "funding_rows": 1176,
+      "net_with_funding": "7688.427687",
+      "open_at_window_end": {
+        "LIT": "-1503664.0",
+        "io:ANTH": "4146.428",
+        "xyz:ANT": "25263.4"
+      },
+      "first_tx": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "last_tx": "0x44f85e4894422e7846720449270da90203af002e2f454d4ae8c1099b53460862",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 132775 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "3359.565351"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "904.301246"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "-5530.723913"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "21971.551359"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-6708.285606"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-1776.990751"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-4530.989999"
+        }
+      ],
+      "fills_file": "hl_fills_0x33b7e8a405bfc66107726ed68019d4d10dcbf0af.jsonl.gz",
+      "funding_file": "hl_funding_0x33b7e8a405bfc66107726ed68019d4d10dcbf0af.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x33b7e8a405bfc66107726ed68019d4d10dcbf0af"
+    },
+    {
+      "status": "FULL",
+      "rank": 44,
+      "address": "0xc5f033a47dde827133850ced50009c3802c989ba",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 84,
+          "pnl": "1424185.465085",
+          "roi": "1.2484823013",
+          "vlm": "682001.72"
+        }
+      },
+      "account_value_at_observation": "3283418.4135130001",
+      "fills": 6,
+      "fills_served": 6,
+      "closed_pnl": "0.0",
+      "fees": "55.529996",
+      "realized_ex_funding": "-55.529996",
+      "funding": "7455.406620",
+      "funding_rows": 168,
+      "net_with_funding": "7399.876624",
+      "open_at_window_end": {
+        "BTC": "-129.31743"
+      },
+      "first_tx": "0x4b3c4058fd7be0414cb5044929e2ee0205a1003e987eff13ef04ebabbc7fba2b",
+      "last_tx": "0x305d57fa16e9c81c31d7044929e30802024e00dfb1ece6eed426034cd5eda206",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 337552 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "1621.078621"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "1940.958774"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2038.297349"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "991.897739"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "780.810709"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "169.879609"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-143.046177"
+        }
+      ],
+      "fills_file": "hl_fills_0xc5f033a47dde827133850ced50009c3802c989ba.jsonl.gz",
+      "funding_file": "hl_funding_0xc5f033a47dde827133850ced50009c3802c989ba.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xc5f033a47dde827133850ced50009c3802c989ba"
+    },
+    {
+      "status": "FULL",
+      "rank": 45,
+      "address": "0x91a9cadcd7e36cbe8ff604cb634307d7b7643f70",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 78,
+          "pnl": "1523676.005195",
+          "roi": "0.8161851956",
+          "vlm": "957643.74"
+        }
+      },
+      "account_value_at_observation": "4527795.027032",
+      "fills": 65,
+      "fills_served": 65,
+      "closed_pnl": "0.0",
+      "fees": "132.989261",
+      "realized_ex_funding": "-132.989261",
+      "funding": "5509.013741",
+      "funding_rows": 504,
+      "net_with_funding": "5376.024480",
+      "open_at_window_end": {
+        "ETH": "-2390.9100"
+      },
+      "first_tx": "0xc6755c9dd8dd5711c7ef04491d9e700201bd008373d075e36a3e07f097d130fc",
+      "last_tx": "0xf867f7ad5539b528f9e104493e7d320202290092f03cd3fb9c30a300143d8f13",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 279871 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "1119.905819"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "949.970369"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "1409.223161"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "982.579515"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "647.789515"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-214.598887"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "481.154988"
+        }
+      ],
+      "fills_file": "hl_fills_0x91a9cadcd7e36cbe8ff604cb634307d7b7643f70.jsonl.gz",
+      "funding_file": "hl_funding_0x91a9cadcd7e36cbe8ff604cb634307d7b7643f70.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x91a9cadcd7e36cbe8ff604cb634307d7b7643f70"
+    },
+    {
+      "status": "FULL",
+      "rank": 46,
+      "address": "0x6ea486a3426563e23023125f18867117878f0ea7",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 67,
+          "pnl": "1839001.3345230001",
+          "roi": "0.3420543325",
+          "vlm": "12389598.5800000001"
+        }
+      },
+      "account_value_at_observation": "7215344.096132",
+      "fills": 49,
+      "fills_served": 49,
+      "closed_pnl": "0.0",
+      "fees": "479.999961",
+      "realized_ex_funding": "-479.999961",
+      "funding": "1511.518454",
+      "funding_rows": 168,
+      "net_with_funding": "1031.518493",
+      "open_at_window_end": {
+        "ETH": "4650.2131"
+      },
+      "first_tx": "0x0740d8f98a16f53b08ba0449375ded0209c000df251a140dab09844c491acf25",
+      "last_tx": "0xd2c71bf8447ea2add44004493a6c270209b400dddf71c17f768fc74b03727c98",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 400692 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "51.916067"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-157.740887"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "-671.346026"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "-732.096359"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "65.740824"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "1860.245964"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "614.798910"
+        }
+      ],
+      "fills_file": "hl_fills_0x6ea486a3426563e23023125f18867117878f0ea7.jsonl.gz",
+      "funding_file": "hl_funding_0x6ea486a3426563e23023125f18867117878f0ea7.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x6ea486a3426563e23023125f18867117878f0ea7"
+    },
+    {
+      "status": "FULL",
+      "rank": 47,
+      "address": "0x399965e15d4e61ec3529cc98b7f7ebb93b733336",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 99,
+          "pnl": "1211832.1285210005",
+          "roi": "0.0649909776",
+          "vlm": "9523602767.25"
+        }
+      },
+      "account_value_at_observation": "25329819.2545319982",
+      "fills": 58722,
+      "fills_served": 58722,
+      "closed_pnl": "-1366.52488476",
+      "fees": "2128.93465517",
+      "realized_ex_funding": "-3495.45953993",
+      "funding": "0",
+      "funding_rows": 0,
+      "net_with_funding": "-3495.45953993",
+      "open_at_window_end": {
+        "@107": "349.9994139",
+        "@156": "139.77986049",
+        "@162": "36692.827982",
+        "@182": "1.98683684",
+        "@188": "4062605.9205769999",
+        "@206": "3308.552755",
+        "@210": "57789.024089",
+        "@700": "785.56897722",
+        "PURR/USDC": "11244.95397"
+      },
+      "first_tx": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "last_tx": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 929 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "2.23745204"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-882.60692755"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "-1079.08460386"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "87.35796069"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-1520.38524361"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-944.59769256"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "841.61951492"
+        }
+      ],
+      "fills_file": "hl_fills_0x399965e15d4e61ec3529cc98b7f7ebb93b733336.jsonl.gz",
+      "funding_file": "hl_funding_0x399965e15d4e61ec3529cc98b7f7ebb93b733336.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x399965e15d4e61ec3529cc98b7f7ebb93b733336"
+    },
+    {
+      "status": "FULL",
+      "rank": 48,
+      "address": "0xfce053a5e461683454bf37ad66d20344c0e3f4c0",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 66,
+          "pnl": "1850890.493789",
+          "roi": "2.2095287679",
+          "vlm": "4692839.54"
+        }
+      },
+      "account_value_at_observation": "6600838.6641509999",
+      "fills": 541,
+      "fills_served": 541,
+      "closed_pnl": "-22932.767700",
+      "fees": "1195.994161",
+      "realized_ex_funding": "-24128.761861",
+      "funding": "655.983684",
+      "funding_rows": 433,
+      "net_with_funding": "-23472.778177",
+      "open_at_window_end": {
+        "BTC": "1.84057",
+        "io:PRL": "-2500.7"
+      },
+      "first_tx": "0x8449667b60ed670e85c30448ff80bd0206a50060fbe085e0281211ce1fe140f9",
+      "last_tx": "0x4d359e655cbf80844eaf04495834da020519004af7b29f56f0fe49b81bb35a6e",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 151248 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "39.868318"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "49.081257"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "7674.870812"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "-31008.399157"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "1737.061315"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-1510.814227"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-454.446495"
+        }
+      ],
+      "fills_file": "hl_fills_0xfce053a5e461683454bf37ad66d20344c0e3f4c0.jsonl.gz",
+      "funding_file": "hl_funding_0xfce053a5e461683454bf37ad66d20344c0e3f4c0.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xfce053a5e461683454bf37ad66d20344c0e3f4c0"
+    },
+    {
+      "status": "FULL",
+      "rank": 49,
+      "address": "0xab961d7c42bbcd454a54b342bd191a8f090219e6",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 31,
+          "pnl": "3706888.0817379998",
+          "roi": "0.5039571586",
+          "vlm": "32784797.1099999994"
+        }
+      },
+      "account_value_at_observation": "11062449.9949760009",
+      "fills": 732,
+      "fills_served": 732,
+      "closed_pnl": "0.0",
+      "fees": "3378.282939",
+      "realized_ex_funding": "-3378.282939",
+      "funding": "-71679.951859",
+      "funding_rows": 168,
+      "net_with_funding": "-75058.234798",
+      "open_at_window_end": {
+        "xyz:GOLD": "2499.9811"
+      },
+      "first_tx": "0x916724aa741d677592e00449626d3f02054600900f108647352fcffd33114160",
+      "last_tx": "0x3e388a0c27d5515f3fb20449629bd402023900f1c2d87031e201355ee6d92b49",
+      "coverage_reason": "0 capped cycles of 382; no gap after any exceeds the address's own largest gap 603350 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-22700.740534"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "-7656.859454"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "-8758.164241"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "-10965.734616"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-12040.783859"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-1491.226586"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-11444.725508"
+        }
+      ],
+      "fills_file": "hl_fills_0xab961d7c42bbcd454a54b342bd191a8f090219e6.jsonl.gz",
+      "funding_file": "hl_funding_0xab961d7c42bbcd454a54b342bd191a8f090219e6.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xab961d7c42bbcd454a54b342bd191a8f090219e6"
+    },
+    {
+      "status": "FULL",
+      "rank": 50,
+      "address": "0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 73,
+          "pnl": "1595728.273362",
+          "roi": "1.9867197705",
+          "vlm": "267089589.6299999952"
+        }
+      },
+      "account_value_at_observation": "2268924.733362",
+      "fills": 45304,
+      "fills_served": 45304,
+      "closed_pnl": "-700478.7876370004",
+      "fees": "367499.236080",
+      "realized_ex_funding": "-1067978.0237170004",
+      "funding": "8652.467761",
+      "funding_rows": 133,
+      "net_with_funding": "-1059325.5559560004",
+      "open_at_window_end": {
+        "BTC": "-420.15788"
+      },
+      "first_tx": "0x1032d76901806eda11ac0448e667230208c1004e9c838dacb3fb82bbc08448c4",
+      "last_tx": "0x514696d792e651b252c004496275e202044c00bd2de97084f50f422a51ea2b9c",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 137681 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-195888.015051"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "67384.1408730001"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "606758.530165"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "93544.4036619997"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "1023525.170599"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-1805803.2896160005"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-848846.4965879997"
+        }
+      ],
+      "fills_file": "hl_fills_0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d.jsonl.gz",
+      "funding_file": "hl_funding_0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d.jsonl.gz",
+      "pages": 391,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d"
+    },
+    {
+      "status": "FULL",
+      "rank": 51,
+      "address": "0x9dead8fffcbf130e7658f672d2c081d91178d617",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 100,
+          "pnl": "1206920.632954",
+          "roi": "0.328807723",
+          "vlm": "49204225.3100000024"
+        }
+      },
+      "account_value_at_observation": "5087351.3208309999",
+      "fills": 27811,
+      "fills_served": 27811,
+      "closed_pnl": "-1572768.49434033",
+      "fees": "4082.59960746",
+      "realized_ex_funding": "-1576851.09394779",
+      "funding": "-36286.872424",
+      "funding_rows": 4218,
+      "net_with_funding": "-1613137.96637179",
+      "open_at_window_end": {
+        "@107": "143.36",
+        "@142": "0.0000099969",
+        "io:ANTH": "-988.688",
+        "io:NBIS": "-2555.95",
+        "mkts:BVIV": "-552.78",
+        "para:10Y": "24800.6",
+        "para:2Y": "15327.5",
+        "para:30Y": "-41220.8",
+        "para:ANTH": "-379.937",
+        "xyz:ASML": "-2.141",
+        "xyz:BRENTOIL": "4183.93",
+        "xyz:CL": "14905.579",
+        "xyz:EWT": "20.98",
+        "xyz:EWY": "18.85",
+        "xyz:HO": "-9584.0",
+        "xyz:KSTR": "-3053.88",
+        "xyz:MU": "5.156",
+        "xyz:NATGAS": "-1393362.0",
+        "xyz:PURRDAT": "-8759.0",
+        "xyz:SP500": "765.060",
+        "xyz:SPCX": "-3495.63",
+        "xyz:STRC": "-0.1",
+        "xyz:TLT": "-30323.98",
+        "xyz:TSLA": "-288.769"
+      },
+      "first_tx": "0x8d79742a8b870bcb8ef30448e29bad02022f0010268a2a9d31421f7d4a8ae5b6",
+      "last_tx": "0x32b346525ccae017342d044962baeb0203ad0037f7cdfee9d67bf1a51bceba01",
+      "coverage_reason": "0 capped cycles of 383; no gap after any exceeds the address's own largest gap 18845 s: every fill the tape could serve was served (R114)",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "26196.74265028"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "8858.448201"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "141707.41428920"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "-151489.77833811"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-1641388.22630955"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-16561.579272"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "19539.01240739"
+        }
+      ],
+      "fills_file": "hl_fills_0x9dead8fffcbf130e7658f672d2c081d91178d617.jsonl.gz",
+      "funding_file": "hl_funding_0x9dead8fffcbf130e7658f672d2c081d91178d617.jsonl.gz",
+      "pages": 387,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x9dead8fffcbf130e7658f672d2c081d91178d617"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0x015354106478dda69c4aae3c0cf801290b738052",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 70,
+          "pnl": "1755775.993156",
+          "roi": "0.2869891983",
+          "vlm": "3164621.9500000002"
+        }
+      },
+      "account_value_at_observation": "12540606.9295669999",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "0",
+      "funding_rows": 0,
+      "net_with_funding": "0",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [],
+      "fills_file": "hl_fills_0x015354106478dda69c4aae3c0cf801290b738052.jsonl.gz",
+      "funding_file": "hl_funding_0x015354106478dda69c4aae3c0cf801290b738052.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x015354106478dda69c4aae3c0cf801290b738052"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0x08bf75d17046412ae08c95b6106993f714487872",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 37,
+          "pnl": "3489405.072584",
+          "roi": "1.7476605241",
+          "vlm": "4326378.5700000003"
+        }
+      },
+      "account_value_at_observation": "2550190.5998069998",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "1144.413105",
+      "funding_rows": 168,
+      "net_with_funding": "1144.413105",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-195.233065"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "593.192809"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2524.631665"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "2753.086456"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-116.026158"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-3318.497318"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-1096.741284"
+        }
+      ],
+      "fills_file": "hl_fills_0x08bf75d17046412ae08c95b6106993f714487872.jsonl.gz",
+      "funding_file": "hl_funding_0x08bf75d17046412ae08c95b6106993f714487872.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x08bf75d17046412ae08c95b6106993f714487872"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0x0a776abbaae0e2161d0e131f57e605efbea4b99b",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 46,
+          "pnl": "2762799.8514060001",
+          "roi": "1.0607331812",
+          "vlm": "11480134.4100000001"
+        }
+      },
+      "account_value_at_observation": "6581199.1418450009",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "0",
+      "funding_rows": 0,
+      "net_with_funding": "0",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [],
+      "fills_file": "hl_fills_0x0a776abbaae0e2161d0e131f57e605efbea4b99b.jsonl.gz",
+      "funding_file": "hl_funding_0x0a776abbaae0e2161d0e131f57e605efbea4b99b.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x0a776abbaae0e2161d0e131f57e605efbea4b99b"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 9,
+          "pnl": "13183570.8353259992",
+          "roi": "1.0140805972",
+          "vlm": "0.0"
+        }
+      },
+      "account_value_at_observation": "35264186.8812839985",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "4138.663586",
+      "funding_rows": 168,
+      "net_with_funding": "4138.663586",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-706.042222"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "2145.226630"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "9130.095616"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "9956.281131"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-419.597799"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-12001.036911"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-3966.262859"
+        }
+      ],
+      "fills_file": "hl_fills_0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb.jsonl.gz",
+      "funding_file": "hl_funding_0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0x28cee4465f95720cb8464d56faea656751119040",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 81,
+          "pnl": "1481639.7798339999",
+          "roi": "1.9801072188",
+          "vlm": "583399.46"
+        }
+      },
+      "account_value_at_observation": "3753463.4726569997",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "12696.217177",
+      "funding_rows": 336,
+      "net_with_funding": "12696.217177",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "2682.375110"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "1906.477914"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "2027.918426"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "890.616826"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "1567.294081"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "1788.180260"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "1833.354560"
+        }
+      ],
+      "fills_file": "hl_fills_0x28cee4465f95720cb8464d56faea656751119040.jsonl.gz",
+      "funding_file": "hl_funding_0x28cee4465f95720cb8464d56faea656751119040.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x28cee4465f95720cb8464d56faea656751119040"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0x2d23b731e5f04996a2dfdbe434c7d922afdb5e00",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 40,
+          "pnl": "3176357.9550050003",
+          "roi": "1.5254151088",
+          "vlm": "63269003.4799999967"
+        }
+      },
+      "account_value_at_observation": "6347016.3644209988",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "0",
+      "funding_rows": 0,
+      "net_with_funding": "0",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [],
+      "fills_file": "hl_fills_0x2d23b731e5f04996a2dfdbe434c7d922afdb5e00.jsonl.gz",
+      "funding_file": "hl_funding_0x2d23b731e5f04996a2dfdbe434c7d922afdb5e00.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x2d23b731e5f04996a2dfdbe434c7d922afdb5e00"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0x5e9eadc22514f35af45de3ea4c3c9e56d21435ee",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 61,
+          "pnl": "1994801.571612",
+          "roi": "2.0995646478",
+          "vlm": "1217581.25"
+        }
+      },
+      "account_value_at_observation": "1421543.9582469999",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "634.628195",
+      "funding_rows": 168,
+      "net_with_funding": "634.628195",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "-108.265459"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "328.951915"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "1400.021058"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "1526.709448"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "-64.341691"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-1840.255034"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-608.192042"
+        }
+      ],
+      "fills_file": "hl_fills_0x5e9eadc22514f35af45de3ea4c3c9e56d21435ee.jsonl.gz",
+      "funding_file": "hl_funding_0x5e9eadc22514f35af45de3ea4c3c9e56d21435ee.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x5e9eadc22514f35af45de3ea4c3c9e56d21435ee"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0x6df99d59cdada18ade521e05edd5e6a2ec91b734",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 36,
+          "pnl": "3501582.0630129999",
+          "roi": "1.5599223419",
+          "vlm": "0.0"
+        }
+      },
+      "account_value_at_observation": "5308371.4932430005",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "0",
+      "funding_rows": 0,
+      "net_with_funding": "0",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [],
+      "fills_file": "hl_fills_0x6df99d59cdada18ade521e05edd5e6a2ec91b734.jsonl.gz",
+      "funding_file": "hl_funding_0x6df99d59cdada18ade521e05edd5e6a2ec91b734.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x6df99d59cdada18ade521e05edd5e6a2ec91b734"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0x837686cfda8a79adfb8465d39240c54166bf9a1e",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 79,
+          "pnl": "1496903.1592240001",
+          "roi": "0.801113488",
+          "vlm": "978036.5"
+        }
+      },
+      "account_value_at_observation": "3365431.3784889998",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "1438.644116",
+      "funding_rows": 1344,
+      "net_with_funding": "1438.644116",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "215.484244"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "524.815897"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "1144.258348"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "1109.704317"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "85.044121"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-1173.177445"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-467.485366"
+        }
+      ],
+      "fills_file": "hl_fills_0x837686cfda8a79adfb8465d39240c54166bf9a1e.jsonl.gz",
+      "funding_file": "hl_funding_0x837686cfda8a79adfb8465d39240c54166bf9a1e.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x837686cfda8a79adfb8465d39240c54166bf9a1e"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0xae6446c95cc4e455e9cf56f28757ab728d88e81e",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 75,
+          "pnl": "1571293.3667119998",
+          "roi": "0.1254780917",
+          "vlm": "185671299.1200000048"
+        }
+      },
+      "account_value_at_observation": "13084619.5292909984",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "0",
+      "funding_rows": 0,
+      "net_with_funding": "0",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [],
+      "fills_file": "hl_fills_0xae6446c95cc4e455e9cf56f28757ab728d88e81e.jsonl.gz",
+      "funding_file": "hl_funding_0xae6446c95cc4e455e9cf56f28757ab728d88e81e.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xae6446c95cc4e455e9cf56f28757ab728d88e81e"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0xb0a55f13d22f66e6d495ac98113841b2326e9540",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 62,
+          "pnl": "1993790.614941",
+          "roi": "0.0664596835",
+          "vlm": "178485002.3799999952"
+        }
+      },
+      "account_value_at_observation": "30000000.0",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "0",
+      "funding_rows": 0,
+      "net_with_funding": "0",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [],
+      "fills_file": "hl_fills_0xb0a55f13d22f66e6d495ac98113841b2326e9540.jsonl.gz",
+      "funding_file": "hl_funding_0xb0a55f13d22f66e6d495ac98113841b2326e9540.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xb0a55f13d22f66e6d495ac98113841b2326e9540"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0xb0fbfefc6c325964d0ffc3f909bdda80b8421326",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 89,
+          "pnl": "1344016.311128",
+          "roi": "1.8717928605",
+          "vlm": "1144677.8700000001"
+        }
+      },
+      "account_value_at_observation": "1916216.194252",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "4639.709580",
+      "funding_rows": 1570,
+      "net_with_funding": "4639.709580",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "928.556502"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "1037.094550"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "928.159643"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "566.695610"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "443.898963"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "271.202599"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "464.101713"
+        }
+      ],
+      "fills_file": "hl_fills_0xb0fbfefc6c325964d0ffc3f909bdda80b8421326.jsonl.gz",
+      "funding_file": "hl_funding_0xb0fbfefc6c325964d0ffc3f909bdda80b8421326.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xb0fbfefc6c325964d0ffc3f909bdda80b8421326"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0xb86dad6ceedd625cb860e6762516f9647f2ef2f3",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 87,
+          "pnl": "1384250.050478",
+          "roi": "0.5464736975",
+          "vlm": "0.0"
+        }
+      },
+      "account_value_at_observation": "5183243.3813450001",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "11530.845956",
+      "funding_rows": 168,
+      "net_with_funding": "11530.845956",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "2436.997658"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "1730.992102"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "1842.205822"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "807.426415"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "1423.726982"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "1624.407577"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "1665.089400"
+        }
+      ],
+      "fills_file": "hl_fills_0xb86dad6ceedd625cb860e6762516f9647f2ef2f3.jsonl.gz",
+      "funding_file": "hl_funding_0xb86dad6ceedd625cb860e6762516f9647f2ef2f3.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xb86dad6ceedd625cb860e6762516f9647f2ef2f3"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0xcf90cfecf74e631feea816d02e757c0c8e895c0e",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 51,
+          "pnl": "2298208.8597260001",
+          "roi": "0.7660694258",
+          "vlm": "18454871.6499999985"
+        }
+      },
+      "account_value_at_observation": "5298209.619899",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "15519.915310",
+      "funding_rows": 168,
+      "net_with_funding": "15519.915310",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "3389.857139"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "4058.762399"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "4262.308277"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "2198.461701"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "1557.017161"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "338.757484"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "-285.248851"
+        }
+      ],
+      "fills_file": "hl_fills_0xcf90cfecf74e631feea816d02e757c0c8e895c0e.jsonl.gz",
+      "funding_file": "hl_funding_0xcf90cfecf74e631feea816d02e757c0c8e895c0e.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xcf90cfecf74e631feea816d02e757c0c8e895c0e"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0xd7b19f8aaf5c9619bd5141945a73d2ca74984451",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 38,
+          "pnl": "3233861.3589700004",
+          "roi": "1.6836126652",
+          "vlm": "7165185.1499999994"
+        }
+      },
+      "account_value_at_observation": "9431977.2763659991",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "0",
+      "funding_rows": 0,
+      "net_with_funding": "0",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [],
+      "fills_file": "hl_fills_0xd7b19f8aaf5c9619bd5141945a73d2ca74984451.jsonl.gz",
+      "funding_file": "hl_funding_0xd7b19f8aaf5c9619bd5141945a73d2ca74984451.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xd7b19f8aaf5c9619bd5141945a73d2ca74984451"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0xe5ac6d42ac6e553a3541b09d322f864f6d7abbe3",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 94,
+          "pnl": "1287396.576357",
+          "roi": "1.5121066874",
+          "vlm": "2919491.71"
+        }
+      },
+      "account_value_at_observation": "8067765.812159",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "0",
+      "funding_rows": 0,
+      "net_with_funding": "0",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [],
+      "fills_file": "hl_fills_0xe5ac6d42ac6e553a3541b09d322f864f6d7abbe3.jsonl.gz",
+      "funding_file": "hl_funding_0xe5ac6d42ac6e553a3541b09d322f864f6d7abbe3.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xe5ac6d42ac6e553a3541b09d322f864f6d7abbe3"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0xfbe28a0bb38e52338dd5f1188cd22cebcdc3c8ea",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 82,
+          "pnl": "1453452.648481",
+          "roi": "1.3241718577",
+          "vlm": "17306.31"
+        }
+      },
+      "account_value_at_observation": "1049534.5505880001",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "2727.995384",
+      "funding_rows": 1848,
+      "net_with_funding": "2727.995384",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [
+        {
+          "day": "2026-11-16",
+          "net": "321.134066"
+        },
+        {
+          "day": "2026-11-17",
+          "net": "633.062579"
+        },
+        {
+          "day": "2026-11-18",
+          "net": "1052.107835"
+        },
+        {
+          "day": "2026-11-19",
+          "net": "1227.274851"
+        },
+        {
+          "day": "2026-11-20",
+          "net": "412.307399"
+        },
+        {
+          "day": "2026-11-21",
+          "net": "-1012.162000"
+        },
+        {
+          "day": "2026-11-22",
+          "net": "94.270654"
+        }
+      ],
+      "fills_file": "hl_fills_0xfbe28a0bb38e52338dd5f1188cd22cebcdc3c8ea.jsonl.gz",
+      "funding_file": "hl_funding_0xfbe28a0bb38e52338dd5f1188cd22cebcdc3c8ea.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xfbe28a0bb38e52338dd5f1188cd22cebcdc3c8ea"
+    },
+    {
+      "status": "NONE",
+      "rank": null,
+      "address": "0xfcf1dd2d209aeb1323dd9a0f2ea65187c84d6c8a",
+      "displayed_at_observation": {
+        "week": {
+          "rank": 91,
+          "pnl": "1327215.325675",
+          "roi": "0.1827758767",
+          "vlm": "4157071.1899999999"
+        }
+      },
+      "account_value_at_observation": "8588552.2691209987",
+      "fills": 0,
+      "fills_served": 0,
+      "closed_pnl": "0",
+      "fees": "0",
+      "realized_ex_funding": "0",
+      "funding": "0",
+      "funding_rows": 0,
+      "net_with_funding": "0",
+      "open_at_window_end": {},
+      "first_tx": null,
+      "last_tx": null,
+      "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+      "daily": [],
+      "fills_file": "hl_fills_0xfcf1dd2d209aeb1323dd9a0f2ea65187c84d6c8a.jsonl.gz",
+      "funding_file": "hl_funding_0xfcf1dd2d209aeb1323dd9a0f2ea65187c84d6c8a.jsonl.gz",
+      "pages": 384,
+      "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0xfcf1dd2d209aeb1323dd9a0f2ea65187c84d6c8a"
+    }
+  ],
+  "record_row": {
+    "status": "RECORD",
+    "rank": null,
+    "address": "0x9f976123e7c48952be487664b8130aad144b7f23",
+    "displayed_at_observation": {},
+    "account_value_at_observation": null,
+    "fills": 0,
+    "fills_served": 0,
+    "closed_pnl": "0",
+    "fees": "0",
+    "realized_ex_funding": "0",
+    "funding": "0",
+    "funding_rows": 0,
+    "net_with_funding": "0",
+    "open_at_window_end": {},
+    "first_tx": null,
+    "last_tx": null,
+    "coverage_reason": "zero fills served in the window: nothing settled under this address on the perp L1 as the tape served it",
+    "daily": [],
+    "fills_file": "hl_fills_0x9f976123e7c48952be487664b8130aad144b7f23.jsonl.gz",
+    "funding_file": "hl_funding_0x9f976123e7c48952be487664b8130aad144b7f23.jsonl.gz",
+    "pages": 384,
+    "event_id": "agent_record:arena:settled:2026-11-15:2026-12-01:0x9f976123e7c48952be487664b8130aad144b7f23",
+    "coverage": "NONE",
+    "run_files": [
+      {
+        "file": "run_PAPER_2026-10-23_pv_f1998cef7df0489e.ri",
+        "sha256": "598761ff5f99fea49ddcee34721a8c35711b7896deea752cabd784ecb6141699",
+        "root": "14ffd9c75c78491c1e175391c25284ad29e8d2d13fa17f58ca0e769883b47c9c",
+        "events": 2,
+        "cryptographically_signed": 0,
+        "mode": "PAPER"
+      },
+      {
+        "file": "run_PAPER_2026-10-23_pv_f1998cef7df0489e_both.ri",
+        "sha256": "8abb84a25d0809ae6bd56b383c41e2ae9e9951c25a3be697ac88e8f53a4dd13d",
+        "root": "2b5a846b714d578da06f71d3dc1e9e29c6d92e1358e0c76cbabf5f6f32adfc38",
+        "events": 5,
+        "cryptographically_signed": 0,
+        "mode": "PAPER"
+      },
+      {
+        "file": "run_LIVE_2026-10-24_pv_e1849abce514440c.ri",
+        "sha256": "126afbe5a4bb5116162919c6cd47cedcaa41d55805475ceb1b4167de13c9559a",
+        "root": "8777b0a1e37df424f804943eb6c2e37b6c9853d8e241e1daefd8b772a754ee95",
+        "events": 9,
+        "cryptographically_signed": 2,
+        "mode": "LIVE"
+      },
+      {
+        "file": "run_LIVE_2026-10-25_pv_aca51be96df9478c.ri",
+        "sha256": "4c03441d4c6224fb8fc2358eea2b5819ed34bd98dca0fa3cec38c3766ec80d1b",
+        "root": "c805f1240831a27f6ce924e7172e76f4cb19b4ca810ca71fd5815aea166605d9",
+        "events": 15,
+        "cryptographically_signed": 2,
+        "mode": "LIVE"
+      },
+      {
+        "file": "run_LIVE_2026-10-26_pv_e9e6406179d94a4f.ri",
+        "sha256": "a5d0793cd576f91571a0c447298d3461bd56079610f0014fc03b3f95e2898b60",
+        "root": "5215bc902440f8fcd925ec964d34fc699af5bb8ec3b7b9c06692e4b44ecc4e02",
+        "events": 15,
+        "cryptographically_signed": 2,
+        "mode": "LIVE"
+      },
+      {
+        "file": "run_LIVE_2026-10-27_pv_65cbfed9bef849b6.ri",
+        "sha256": "63b27168429f77bebd82a17444deae06c87ecf207aa9d850dccfad534677b5cd",
+        "root": "38d30373d605b94bdccfb42d4ead5177d2e5e06395ed315cd04e3bb32ad01a87",
+        "events": 15,
+        "cryptographically_signed": 2,
+        "mode": "LIVE"
+      }
+    ],
+    "tx_hashes": [
+      "0x1837ce1ecfbac89e19b1044760de0f02010000046abde770bc0079718ebea288",
+      "0x196062567a9bd2ce1ada0447520dbe020133003c159ef1a0bd290da9399facb8",
+      "0x239c825c5cb3130f251604474f72980203e30041f7b631e1c7652daf1bb6ecf9",
+      "0x3c12dbd58851fb603d8c044785525502033c00bb23551a32dfdb87284755d54a",
+      "0x8402a8c353e460c7857c04473db27f02010b00a8eee77f9927cb541612e83ab2",
+      "0x906ccd1d991bb21c91e604473de9e402041d0003341ed0ee34357870581f8c07",
+      "0xca0698b6303037accb800447638eca020961009bcb33567e6dcf4408ef341197",
+      "0xec47b0242615cdb9edc1044773c8a50201e80009c118ec8b90105b76e519a7a4"
+    ],
+    "explorer_urls": [
+      "https://app.hyperliquid.xyz/explorer/tx/0x1837ce1ecfbac89e19b1044760de0f02010000046abde770bc0079718ebea288",
+      "https://app.hyperliquid.xyz/explorer/tx/0x196062567a9bd2ce1ada0447520dbe020133003c159ef1a0bd290da9399facb8",
+      "https://app.hyperliquid.xyz/explorer/tx/0x239c825c5cb3130f251604474f72980203e30041f7b631e1c7652daf1bb6ecf9",
+      "https://app.hyperliquid.xyz/explorer/tx/0x3c12dbd58851fb603d8c044785525502033c00bb23551a32dfdb87284755d54a",
+      "https://app.hyperliquid.xyz/explorer/tx/0x8402a8c353e460c7857c04473db27f02010b00a8eee77f9927cb541612e83ab2",
+      "https://app.hyperliquid.xyz/explorer/tx/0x906ccd1d991bb21c91e604473de9e402041d0003341ed0ee34357870581f8c07",
+      "https://app.hyperliquid.xyz/explorer/tx/0xca0698b6303037accb800447638eca020961009bcb33567e6dcf4408ef341197",
+      "https://app.hyperliquid.xyz/explorer/tx/0xec47b0242615cdb9edc1044773c8a50201e80009c118ec8b90105b76e519a7a4"
+    ],
+    "settled_pairs_on_record": {
+      "PAPER": 1,
+      "LIVE": 4
+    }
+  },
+  "paper_rows": [],
+  "settled_rule": "SETTLED.md: realized_ex_funding = sum closedPnl - sum fee (fee includes builderFee); net_with_funding adds sum funding.usdc; positions open at the window's end are counted, never valued",
+  "arena_run": {
+    "file": "run_ARENA_2026-11-15_2026-12-01.ri",
+    "root": "a2d67c36ff6fbd23b707cd693fe1a21e52cf7956e22b920a5bbadfb41ef130c6",
+    "events": [
+      "agent_record:arena:boards:1794710961000",
+      "agent_record:arena:ranking:2026-11-15:2026-12-01",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x015354106478dda69c4aae3c0cf801290b738052",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x03ef8f736498047c3349bb2c18311d1bb4a79054",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x08bf75d17046412ae08c95b6106993f714487872",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x0a776abbaae0e2161d0e131f57e605efbea4b99b",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x1f250df59a777d61cb8bd043c12970f3afe4f925",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x28cee4465f95720cb8464d56faea656751119040",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x2d23b731e5f04996a2dfdbe434c7d922afdb5e00",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x2e30c32738a28833e3d85189c04895c25ee54cb5",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x325edd95bb016c36027ce3b9f7595af7094a9564",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x33b7e8a405bfc66107726ed68019d4d10dcbf0af",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x3440f23a87f1950e7a88cd248fd270e92d1132c5",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x399965e15d4e61ec3529cc98b7f7ebb93b733336",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x404ca2035b37bf2e83505134ebcf8d03babb5f03",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x418aa6bf98a2b2bc93779f810330d88cde488888",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x47f5a6397b79deaaca5c456503e7c1a49357b942",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x4fd04553468610e5a88a2cffa38e057c954312da",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x519c721de735f7c9e6146d167852e60d60496a47",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x54c5b295195ffa2613ab4f3893b29afdb8a49558",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x5bc43f38c2ddcd85857f218674cd384f172c3b0c",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x5e9eadc22514f35af45de3ea4c3c9e56d21435ee",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x6df99d59cdada18ade521e05edd5e6a2ec91b734",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x6ea486a3426563e23023125f18867117878f0ea7",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x72774e2fe1992d5da8c6e9cef73fd2ab980c0b98",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x77eeda199553e33b246e4b4666849b9ad0972902",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x7dacca323e44f168494c779bb5e7483c468ef410",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x833b99b27dac651d02080f5e220e929df891db06",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x837686cfda8a79adfb8465d39240c54166bf9a1e",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x8cc94dc843e1ea7a19805e0cca43001123512b6a",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x91a9cadcd7e36cbe8ff604cb634307d7b7643f70",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x9dead8fffcbf130e7658f672d2c081d91178d617",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0x9f976123e7c48952be487664b8130aad144b7f23",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xa20fb0c9e04063eec5be286e9269028d966646fa",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xab961d7c42bbcd454a54b342bd191a8f090219e6",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xacb66d1996501bcc82a0e7819c9e041599f5efbd",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xad59ed47c226987cf458a63428ca10887773ba81",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xae6446c95cc4e455e9cf56f28757ab728d88e81e",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xb0a55f13d22f66e6d495ac98113841b2326e9540",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xb0fbfefc6c325964d0ffc3f909bdda80b8421326",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xb37f083bad343a76361cd8f39afe7ecd6a0a66ca",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xb86dad6ceedd625cb860e6762516f9647f2ef2f3",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xbe19541903f64af97bcf8436f4d15bf3a56b8bd1",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xbfc79c444c41a74516bf31237ebf586a231480b4",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xc30c7ea910a71ce06ae840868b0c7e47616ba4c9",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xc5f033a47dde827133850ced50009c3802c989ba",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xceec48581b3145a575508719f45da07dc57fa7ce",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xcf90cfecf74e631feea816d02e757c0c8e895c0e",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xd7b19f8aaf5c9619bd5141945a73d2ca74984451",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xda26ab2a88881523ce002477fdee2f4ac9eb572a",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xe2ad376800c2da03d611700ffc1d013090733c8c",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xe5ac6d42ac6e553a3541b09d322f864f6d7abbe3",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xebe126adabe1a8f08d3ce53b45e7cc994ca14070",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xfb941d2344b72ea9101400392b818173772d0ddf",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xfbe28a0bb38e52338dd5f1188cd22cebcdc3c8ea",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xfce053a5e461683454bf37ad66d20344c0e3f4c0",
+      "agent_record:arena:settled:2026-11-15:2026-12-01:0xfcf1dd2d209aeb1323dd9a0f2ea65187c84d6c8a"
+    ],
+    "record_source_url": "https://github.com/reality-infrastructure/reality-infrastructure/tree/contract/agent-record/reference-implementation/rights_events/fixtures/agent_record",
+    "verify_command": "python -m rights_events.agent_arena --verify --run rights_events/fixtures/agent_record/<run file>"
+  }
+}

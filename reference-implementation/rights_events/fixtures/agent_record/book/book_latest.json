@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "copier": {
   "address": "0x9f976123e7c48952be487664b8130aad144b7f23",
   "c1_daily_net_bps": {},
@@ -32,9 +32,9 @@
   "pages": {
    "alignment": {
     "indexed": 0,
-    "lines": 360,
+    "lines": 384,
     "lost_pages": 0,
-    "pages": 360,
+    "pages": 384,
     "torn_fragments": 0,
     "unparsed": 0
    },
@@ -392,6 +392,28 @@
    "F7_beats_both_controls": false,
    "admitted": true,
    "day": "2026-11-30"
+  },
+  {
+   "C1": {
+    "episodes": 5,
+    "sum_net_bps": -258.79750246432366
+   },
+   "F4": {
+    "episodes": 69,
+    "sum_net_bps": -2266.489771873894
+   },
+   "F6": {
+    "episodes": 0,
+    "sum_net_bps": 0.0
+   },
+   "F6_beats_both_controls": false,
+   "F7": {
+    "episodes": 0,
+    "sum_net_bps": 0.0
+   },
+   "F7_beats_both_controls": false,
+   "admitted": true,
+   "day": "2026-12-01"
   }
  ],
  "endpoint": "https://raw.githubusercontent.com/reality-infrastructure/reality-infrastructure/contract/agent-record/reference-implementation/rights_events/fixtures/agent_record/book/book_latest.json",
@@ -425,9 +447,9 @@
   ],
   "cohort_date": "2026-11-03",
   "excluded_record": [],
-  "feed_as_of": "2026-11-30",
-  "feed_file": "feed_2026-11-30.json",
-  "feed_sha256": "57375c9b5c376e4bfb4b47d079043c523db2c157a136404a787f03e5ac66842d",
+  "feed_as_of": "2026-12-01",
+  "feed_file": "feed_2026-12-01.json",
+  "feed_sha256": "f1bf646374641035440faa49c8a080f7eb8b9621d29330e5f84a28e03566bd26",
   "n_keep_rows": 25,
   "what": "R146: the leader list of F6 = the arena's KEEP set of the newest completed cohort, the RECORD row excluded (the record does not follow itself), sorted; refreshed once per completed cohort",
   "window": {
@@ -442,7 +464,7 @@
  },
  "kind": "agent_record_book",
  "ledger": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "counts": {
    "ALIVE": 4,
    "CANDIDATE": 0,
@@ -467,21 +489,22 @@
    "2026-11-17",
    "2026-11-18",
    "2026-11-29",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
-  "forward_rows": 236,
+  "forward_rows": 252,
   "k": 4,
   "note": "forward rows read from the pinned marks"
  },
  "ledger_f7": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "counts": {
    "ALIVE": 6,
    "CANDIDATE": 0,
    "PROMOTED": 0,
    "RETIRED": 0
   },
-  "forward_rows": 264,
+  "forward_rows": 275,
   "k": 5
  },
  "per_coin": [
@@ -664,19 +687,20 @@
   "2026-11-17": "marks_2026-11-17.jsonl",
   "2026-11-18": "marks_2026-11-18.jsonl",
   "2026-11-29": "marks_2026-11-29.jsonl",
-  "2026-11-30": "marks_2026-11-30.jsonl"
+  "2026-11-30": "marks_2026-11-30.jsonl",
+  "2026-12-01": "marks_2026-12-01.jsonl"
  },
  "relist": {
   "cohort": "2026-11-03",
-  "feed_file": "feed_2026-11-30.json",
-  "feed_sha256": "57375c9b5c376e4bfb4b47d079043c523db2c157a136404a787f03e5ac66842d",
+  "feed_file": "feed_2026-12-01.json",
+  "feed_sha256": "f1bf646374641035440faa49c8a080f7eb8b9621d29330e5f84a28e03566bd26",
   "n_rows": {
    "cohort": 70,
    "next_cohort": 70
   },
   "new_in_next_cohort": 69,
   "next_cohort": "2026-11-15",
-  "next_cohort_arena_as_of": "2026-11-30",
+  "next_cohort_arena_as_of": "2026-12-01",
   "next_window": {
    "complete": true,
    "days": 7,
@@ -929,8 +953,8 @@
    ],
    "cohort_date": "2026-11-03",
    "excluded_record": [],
-   "feed_file": "feed_2026-11-30.json",
-   "feed_sha256": "57375c9b5c376e4bfb4b47d079043c523db2c157a136404a787f03e5ac66842d"
+   "feed_file": "feed_2026-12-01.json",
+   "feed_sha256": "f1bf646374641035440faa49c8a080f7eb8b9621d29330e5f84a28e03566bd26"
   },
   "one_variable": "the list (R145): F6 = F4 with the KEEP set as its leaders; nothing else differs",
   "parameters": {
@@ -955,7 +979,7 @@
    "pages_index": {
     "file": "pages_index.jsonl",
     "rows": 12636,
-    "sha256": "bdd19b89f860a7d3f3c5c12d7e465524401ccd7f5aab589e1a1775b72792bd58"
+    "sha256": "e39c864d03400ae227e208525d535e39e5b763f8d7398f79117838dd01b2994b"
    },
    "tape": [
     {
@@ -1050,8 +1074,14 @@
     },
     {
      "file": "tape_MIDS_2026-12-01.jsonl",
-     "rows": 77,
-     "sha256": "6c72866b9902a267f5450cad9373e575f79f147bca960eed15b93a588c876cdb",
+     "rows": 16271,
+     "sha256": "a66cfc910be959b8932f318f3873098f3703b9890f56223b9e81cfdb9149df14",
+     "unparsed_lines": 0
+    },
+    {
+     "file": "tape_MIDS_2026-12-02.jsonl",
+     "rows": 81,
+     "sha256": "df103abb6140a4ea769be88d5d16ea92567ea9e6557128b014fa445ca2fb97f0",
      "unparsed_lines": 0
     }
    ]
@@ -1059,8 +1089,8 @@
   "window": {
    "t0_day": "2026-11-16",
    "t0_ms": 1794787200000,
-   "t1_day": "2026-11-30",
-   "t1_ms": 1796083199999,
+   "t1_day": "2026-12-01",
+   "t1_ms": 1796169599999,
    "tape_days": [
     "2026-11-16",
     "2026-11-17",
@@ -1077,20 +1107,21 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ]
   }
  },
  "replay_files": {
-  "marks": "marks_F6_2026-11-03_as_of_2026-11-30.jsonl",
-  "marks_f7": "marks_F7_2026-11-03_as_of_2026-11-30.jsonl",
-  "signals": "signals_F6_2026-11-03_as_of_2026-11-30.jsonl"
+  "marks": "marks_F6_2026-11-03_as_of_2026-12-01.jsonl",
+  "marks_f7": "marks_F7_2026-11-03_as_of_2026-12-01.jsonl",
+  "signals": "signals_F6_2026-11-03_as_of_2026-12-01.jsonl"
  },
  "replay_totals": {
-  "C1_episodes": 26,
-  "C1_sum_net_bps": -1389.2172186481398,
-  "F4_episodes": 338,
-  "F4_sum_net_bps": -12711.796817304848,
+  "C1_episodes": 31,
+  "C1_sum_net_bps": -1648.0147211124633,
+  "F4_episodes": 407,
+  "F4_sum_net_bps": -14978.286589178742,
   "F7_episodes": 0,
   "F7_episodes_on_void_days_not_counted": 0,
   "F7_signals_in_tape_holes": 0,
@@ -1103,7 +1134,8 @@
    "2026-11-17",
    "2026-11-18",
    "2026-11-29",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "days_F6_beats_both_controls": 0,
   "days_F7_beats_both_controls": 0,

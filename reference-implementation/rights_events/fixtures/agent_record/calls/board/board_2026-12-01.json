@@ -1,0 +1,77 @@
+{
+ "kind": "proof_of_outcome_call_board",
+ "day": "2026-12-01",
+ "resolution_sha256": "fb214857cb2b3834d877a1b47aec365ee28316af6abd46da06b5fcbf4b69079c",
+ "tape_pins": {
+  "tape_MIDS_2026-12-01.jsonl": "a66cfc910be959b8932f318f3873098f3703b9890f56223b9e81cfdb9149df14",
+  "tape_MIDS_2026-12-02.jsonl": "df103abb6140a4ea769be88d5d16ea92567ea9e6557128b014fa445ca2fb97f0"
+ },
+ "settled_calls_sha256": "0581207422084ff1896a37f0ffce820f59ba29529561967704930ef43e722622",
+ "rows": [
+  {
+   "leg": "CB_bar_coinflip",
+   "mode": "PAPER",
+   "type": "BAR",
+   "control": null,
+   "RESOLVED": 126,
+   "LOSS_RATE": 0.5079,
+   "GAP": null,
+   "RIGHT": 62,
+   "WRONG": 64,
+   "UNRESOLVED": 0,
+   "LATE": 12,
+   "DUPLICATE": 0,
+   "SLOW": 6,
+   "registered": 144
+  },
+  {
+   "leg": "CM_market_coinflip",
+   "mode": "PAPER",
+   "type": "MARKET",
+   "control": null,
+   "RESOLVED": 0,
+   "LOSS_RATE": null,
+   "GAP": null,
+   "RIGHT": 0,
+   "WRONG": 0,
+   "UNRESOLVED": 0,
+   "LATE": 0,
+   "DUPLICATE": 0,
+   "SLOW": 0,
+   "registered": 0
+  },
+  {
+   "leg": "L1_bar_continuation",
+   "mode": "PAPER",
+   "type": "BAR",
+   "control": "CB_bar_coinflip",
+   "RESOLVED": 126,
+   "LOSS_RATE": 0.5317,
+   "GAP": null,
+   "RIGHT": 59,
+   "WRONG": 67,
+   "UNRESOLVED": 0,
+   "LATE": 12,
+   "DUPLICATE": 0,
+   "SLOW": 6,
+   "registered": 144
+  },
+  {
+   "leg": "L2_market_favorite",
+   "mode": "PAPER",
+   "type": "MARKET",
+   "control": "CM_market_coinflip",
+   "RESOLVED": 0,
+   "LOSS_RATE": null,
+   "GAP": null,
+   "RIGHT": 0,
+   "WRONG": 0,
+   "UNRESOLVED": 0,
+   "LATE": 0,
+   "DUPLICATE": 0,
+   "SLOW": 0,
+   "registered": 0
+  }
+ ],
+ "what_is_not_claimed": "Two numbers per leg per day, RESOLVED and LOSS RATE (and GAP for a live leg), from pre-registered calls against pinned prints; nothing else is scored."
+}
