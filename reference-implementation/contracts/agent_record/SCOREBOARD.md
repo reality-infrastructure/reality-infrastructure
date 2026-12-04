@@ -2281,3 +2281,16 @@ the go (a hand-off), then search (P12).
 | Live leg | Day 42 (2026-12-02): no live leg — the standing go released by the operator's word (A42 R178); flat. |
 
 **Income row (R81), 2026-12-03 after A17.35:** 0 USD a day against 165. Nothing on the chain.
+
+### A17.36 — Day 43 (2026-12-03): the channel publishes hourly (`a051432f`, 00:15:48Z on 12-04; the two publishes A17.35 missed are on the branch now), health holds (manifest 36 min old); 152 episodes, sum −2 487.2 bps (funding excluded); F4:ZEC and F4:NEAR beat both controls (reader runs ZEC 1, NEAR 2; ledger 1 and 1); F4:BTC RETIRED by rule (R106), F7:BTC in the book's ledger; no CANDIDATE (the copy line RETIRED BY WORD, A42); arena graded, both cohorts unchanged, screen REFUSED (S91); feed unchanged; book run (0 replay episodes); call board CB 0.5159 on 126, L1 0 resolved; L1 registered 132 for 12-04; L2 favorite unchanged 22.43; maker L4M −69.888 on 215 filled; HALT maker legs 0 of 24 h, taker legs 24 of 24 h; L4M and L5M stay RETIRED, the thesis CLOSED (R190); door OPEN 0 of 20; F13 recurs (12-02 84 → 96 rows); R152 missed, 22 days late; R72 names the hand; no live leg (A42 R178)
+
+| gate | evidence |
+|---|---|
+| Preflight | Python 3.11.18; HEAD `b893d97`; `marker.py`, `families.json` hold; `forward.py` = `b33b9282…`, not POO_DAILY's pin `6fd373b8…` (as A17.12–A17.35); 39 passed (23 + 6 + 10). |
+| Channel | `a051432` (00:15:48Z on 12-04), 26 commits after `07c25aa`, incl. 23:15:09Z (12-02) and 00:15:39Z (12-03) not seen at A17.35's read; 678 files, 0 sha mismatches; health holds (manifest 36 min, mtime 5 s, both services active); 15 478 tape rows in 24 h, 2 isolated null rows, longest gap 15.3 s, no hole over 15 min. |
+| Reading | 152 episodes, sum −2 487.2 bps; **F4:ZEC +1 219.8 on 19 and F4:NEAR +257.1 on 12 above both controls**; reader runs NEAR 2, ZEC 1 (31 pass-line days); **F13 recurs: the channel's `marks_2026-12-02` is now 96 rows (`2be24b56…`), not A17.35's 84-row pin**; ledger 21 days (`6617d964…`), **F4:BTC RETIRED 2026-12-03 (R106)**, 4 ALIVE / 2 RETIRED, all RETIRED BY WORD (A42). |
+| Arena / feed | cohort 2 FULL 28 / PARTIAL 1 / NONE 40, cohort 3 FULL 51 / NONE 18 (unchanged), both `--verify` OK; screen REFUSED (S91); feed unchanged (cohort 3 KEEP 46 / DROP 24); AI board 15 rows, 0 not graded; door `OPEN 0 of 20`, 0 rows. |
+| Calls / L2 / book | board 12-03: CB 0.5159 on 126, L1 0 (0 registered for 12-03); **12-04 registered 288: CB 132, L1 132**. Book `verify OK`: F6 / F7 replay 0 episodes; **F7:BTC RETIRED (R106)**; copier row ALIVE on 0 pairs past its kill date (F10); `STARLINK: not ready (0 of 7 pairs)`. L2 favorite 22.43 USDC (date 2027-06-25 as printed); fill skipped (no register); maker L4M −69.888 on 215 filled (hit 0.391 vs p 0.567), CMM +13.423; L5M −14.267 on 65; shots L4M RETIRED (2200), L5M RETIRED (644); Thesis: CLOSED (R190). HALT: maker legs 0 of 24 h; L2F, L3T, CMF 24 of 24 h (A43.1). |
+| Live leg | Day 43 (2026-12-03): no live leg — the standing go released by the operator's word (A42 R178); flat. |
+
+**Income row (R81), 2026-12-04 after A17.36:** 0 USD a day against 165. Nothing on the chain.

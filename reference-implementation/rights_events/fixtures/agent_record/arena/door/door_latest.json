@@ -1,6 +1,6 @@
 {
   "kind": "proof_of_outcome_door",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "endpoint": "https://raw.githubusercontent.com/reality-infrastructure/reality-infrastructure/contract/agent-record/reference-implementation/rights_events/fixtures/agent_record/arena/door/door_latest.json",
   "columns": [
     "RANK",
@@ -106,39 +106,141 @@
     },
     {
       "cohort_date": "2026-11-03",
-      "arena_file": "arena_2026-11-03_2026-12-01.json",
-      "capture_file": "capture_ARENA_2026-11-03_2026-12-01.json",
-      "capture_sha256": "b28363a1c1ae8ea2e43cafc4aa4f356e7ce853527861e82f281c7abfe778c024",
-      "arena_as_of": "2026-12-01",
+      "arena_file": "arena_2026-11-03_2026-12-03.json",
+      "capture_file": "capture_ARENA_2026-11-03_2026-12-03.json",
+      "capture_sha256": "6e1e0e283654a7fa4c42e21c93042deac9065a2074da68fc54abc0e4a9f1663f",
+      "arena_as_of": "2026-12-03",
       "window": {
         "t0_date": "2026-11-04",
         "t1_date": "2026-11-10",
         "complete": true
       },
       "addresses": 70,
-      "fills_files_on_branch": 0,
-      "pages_on_branch": false,
-      "census": null,
-      "board_under_r195": null,
-      "not_computed": "pages not on the branch (0 of 70 fills files); the census and the trips are not computed"
+      "fills_files_on_branch": 70,
+      "pages_on_branch": true,
+      "census": {
+        "fill_rows": 5926697,
+        "distinct_tids": 5465363,
+        "crossings": 252877,
+        "addresses_with_a_crossing": 27,
+        "largest_pairs": [
+          {
+            "addresses": [
+              "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+              "0xf5d81a135f756ca16544e53c20fc20643ec3ad53"
+            ],
+            "crossings": 68143
+          },
+          {
+            "addresses": [
+              "0x936cf4fb95c30ce83f658b5bbb247e4bb381bb0f",
+              "0xf5d81a135f756ca16544e53c20fc20643ec3ad53"
+            ],
+            "crossings": 36302
+          },
+          {
+            "addresses": [
+              "0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36",
+              "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00"
+            ],
+            "crossings": 13623
+          },
+          {
+            "addresses": [
+              "0x5b5d51203a0f9079f8aeb098a6523a13f298c060",
+              "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00"
+            ],
+            "crossings": 13257
+          },
+          {
+            "addresses": [
+              "0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36",
+              "0xf5d81a135f756ca16544e53c20fc20643ec3ad53"
+            ],
+            "crossings": 12955
+          }
+        ]
+      },
+      "board_under_r195": {
+        "what": "the cohort's FULL board rows read by R195's words; not rows of the door: none of these addresses enrolled",
+        "full_rows": 28,
+        "trips_opened_and_closed_in_window": 52,
+        "would_read_keep": 1,
+        "addresses": [
+          "0xdf954bbe619273a56e0cfa90dad8382195dc7d72"
+        ]
+      }
     },
     {
       "cohort_date": "2026-11-15",
-      "arena_file": "arena_2026-11-15_2026-12-01.json",
-      "capture_file": "capture_ARENA_2026-11-15_2026-12-01.json",
-      "capture_sha256": "c243a3f063fb95248e712d959158a3309a890cd9b7e5a84c4d549c5dc52ef8c0",
-      "arena_as_of": "2026-12-01",
+      "arena_file": "arena_2026-11-15_2026-12-03.json",
+      "capture_file": "capture_ARENA_2026-11-15_2026-12-03.json",
+      "capture_sha256": "2db030e35ab977b1dc2d7d810b1e51d467657d5eb528894db807a28b93215868",
+      "arena_as_of": "2026-12-03",
       "window": {
         "t0_date": "2026-11-16",
         "t1_date": "2026-11-22",
         "complete": true
       },
       "addresses": 70,
-      "fills_files_on_branch": 0,
-      "pages_on_branch": false,
-      "census": null,
-      "board_under_r195": null,
-      "not_computed": "pages not on the branch (0 of 70 fills files); the census and the trips are not computed"
+      "fills_files_on_branch": 70,
+      "pages_on_branch": true,
+      "census": {
+        "fill_rows": 816345,
+        "distinct_tids": 810592,
+        "crossings": 5751,
+        "addresses_with_a_crossing": 41,
+        "largest_pairs": [
+          {
+            "addresses": [
+              "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
+              "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66"
+            ],
+            "crossings": 1548
+          },
+          {
+            "addresses": [
+              "0x399965e15d4e61ec3529cc98b7f7ebb93b733336",
+              "0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1"
+            ],
+            "crossings": 714
+          },
+          {
+            "addresses": [
+              "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
+              "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af"
+            ],
+            "crossings": 703
+          },
+          {
+            "addresses": [
+              "0x4fd04553468610e5a88a2cffa38e057c954312da",
+              "0x7dacca323e44f168494c779bb5e7483c468ef410"
+            ],
+            "crossings": 675
+          },
+          {
+            "addresses": [
+              "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
+              "0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c"
+            ],
+            "crossings": 265
+          }
+        ]
+      },
+      "board_under_r195": {
+        "what": "the cohort's FULL board rows read by R195's words; not rows of the door: none of these addresses enrolled",
+        "full_rows": 51,
+        "trips_opened_and_closed_in_window": 68,
+        "would_read_keep": 5,
+        "addresses": [
+          "0x325edd95bb016c36027ce3b9f7595af7094a9564",
+          "0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1",
+          "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
+          "0x77eeda199553e33b246e4b4666849b9ad0972902",
+          "0xbfc79c444c41a74516bf31237ebf586a231480b4"
+        ]
+      }
     }
   ],
   "kill_line": {
