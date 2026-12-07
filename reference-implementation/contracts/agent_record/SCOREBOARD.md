@@ -2320,3 +2320,16 @@ the go (a hand-off), then search (P12).
 | Live leg | Day 45 (2026-12-05): no live leg — the standing go released by the operator's word (A42 R178); flat. |
 
 **Income row (R81), 2026-12-06 after A17.38:** 0 USD a day against 165. Nothing on the chain.
+
+### A17.39 — POO SENSOR — Day 46 (2026-12-06): the channel has published nothing since `eb15922e` (12:14:23Z on 12-04), no file for 12-05 or 12-06; health fails (manifest 60 h 37 min old, tape ends 12:07:02Z on 12-04); 0 episodes, VOID by health; reader counts 12-06 empty, every run 0; no CANDIDATE (the copy line RETIRED BY WORD, A42); ledger 22 days, k 4, ZEC 2, SOL 1; arena VOID (S85), screen not run; feed unchanged; book run (0 replay episodes); call board 12-06: 0 resolved, CB 126 unresolved; L1 registered 0 for 12-07; L2 favorite unchanged 22.43; fill, maker and pulled skipped; HALT all six legs 24 of 24 h; L4M and L5M stay RETIRED, the thesis CLOSED (R190); door OPEN 0 of 20; R152 missed, 25 days late; R72 names the sensor; no live leg (A42 R178)
+
+| gate | evidence |
+|---|---|
+| Preflight | Python 3.13.18; HEAD `99beeac`; `marker.py`, `families.json` hold; `forward.py` = `b33b9282…`, not POO_DAILY's pin `6fd373b8…` (as A17.12–A17.38); 39 passed (23 + 6 + 10). |
+| Channel | **`eb15922` (12:14:23Z on 12-04) is still the last publish: 0 commits since A17.38, 60 h 33 min silent, the third run on the same head**; 679 files, 0 sha mismatches, manifest byte-equal to A17.38's; **health fails: manifest 60 h 37 min old**; **0 tape rows in the 24 h before the read; no tape, marks, signals or `l2tape` file for 12-05 or 12-06**. |
+| Reading | **VOID by health: 0 episodes**; the reader counts 12-06 as an empty pass-line day, every run 0 (34 pass-line days); pooled numbers unchanged; ledger 22 days (`a52acaca…`), 4 ALIVE / 2 RETIRED, k 4, ZEC 2, SOL 1, all RETIRED BY WORD (A42); no marks or signals pinned (none exist). |
+| Arena / feed | **arena VOID (S85: pages 61 h 23 min old)**, nothing graded; screen not run; feed unchanged; AI board 13 rows, 2 record rows not graded; door `OPEN 0 of 20`, 0 rows. |
+| Calls / L2 / book | board 12-06: 0 resolved on every leg, CB 126 unresolved (no tape); **12-07 registered 144: CB 132, L1 0**. Book `verify OK`: F6 / F7 replay 0 episodes; copier row ALIVE on 0 pairs past its kill date (F10); `STARLINK: not ready (0 of 7 pairs)`. L2 favorite 22.43 USDC (date 2027-07-26 as printed); fill, maker, pulled skipped (no register, no `l2tape`); shots unchanged, L4M and L5M RETIRED; Thesis: CLOSED (R190). **HALT: all six legs 24 of 24 h.** |
+| Live leg | Day 46 (2026-12-06): no live leg — the standing go released by the operator's word (A42 R178); flat. |
+
+**Income row (R81), 2026-12-07 after A17.39:** 0 USD a day against 165. Nothing on the chain.
